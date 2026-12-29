@@ -103,7 +103,7 @@ tr:last-child td{border-bottom:0}
 .capa{position:fixed;inset:0;background:#0A0B0C;z-index:20}
 .capa .flota{position:absolute;top:calc(8px + env(safe-area-inset-top,0px));right:calc(8px + env(safe-area-inset-right,0px));display:flex;gap:8px;z-index:3}
 .capa .x{min-width:44px;min-height:44px;border-radius:12px;border:0;background:rgba(18,20,23,.74);color:#fff;font-size:22px;cursor:pointer;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
-.capa .tit{position:absolute;top:calc(8px + env(safe-area-inset-top,0px));left:calc(8px + env(safe-area-inset-left,0px));max-width:calc(100% - 130px);z-index:3;pointer-events:none;background:rgba(18,20,23,.74);color:#fff;border-radius:12px;padding:0 12px;min-height:44px;display:flex;align-items:center;font-weight:700;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.capa .tit{position:absolute;top:calc(8px + env(safe-area-inset-top,0px));left:calc(8px + env(safe-area-inset-left,0px));max-width:calc(100% - 190px);z-index:3;pointer-events:none;background:rgba(18,20,23,.74);color:#fff;border-radius:12px;padding:0 12px;min-height:44px;display:flex;align-items:center;font-weight:700;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .capa .tit small{font-weight:500;opacity:.8;margin-left:8px;transition:opacity .6s}
 .capa iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#8a8a88}
 .capa .lienzo{position:absolute;inset:0;overflow:hidden;background:#fff;touch-action:none;cursor:grab}
@@ -339,10 +339,17 @@ function vStand(s, of) {
 // ⛶: pantalla completa de verdad solo donde el navegador la deja (ordenador); en el iPhone no sale
 function aparte(f) { return PC ? '<button class="x pcv" aria-label="Pantalla completa" title="Pantalla completa">⛶</button>' : ''; }   // claude.ai no deja abrir los ficheros en otra pestaña (iPhone, 29-dic: «Este archivo no se puede abrir aquí»)
 // visor de planos: la hoja entera al abrir; pellizco o rueda para ampliar, arrastre para mover, doble toque alterna entera ↔ ×2,5
-function lienzo(c) {
-  const im = c.querySelector('img'), P = new Map(); let s = 1, x = 0, y = 0, fit = 1, ult = 0, prev = null;
+function lienzo(c, girar) {
+  const im = c.querySelector('img'), P = new Map(), src0 = im.src, base = new Image(); let s = 1, x = 0, y = 0, fit = 1, ult = 0, prev = null;
+  let giro = null, actual = false, rotSrc = null;                       // giro: null = automático (la hoja sigue a la pantalla)
+  base.src = src0;
+  const rotada = () => { if (!rotSrc) { const cv = document.createElement('canvas'), q = cv.getContext('2d'); cv.width = base.naturalHeight; cv.height = base.naturalWidth;
+    q.translate(cv.width, 0); q.rotate(Math.PI / 2); q.drawImage(base, 0, 0); rotSrc = cv.toDataURL('image/jpeg', 0.9); } return rotSrc; };
   const pinta = () => { im.style.transform = `translate(${x}px,${y}px) scale(${s})`; };
-  const ajusta = () => { if (!im.naturalWidth) return; const W = c.clientWidth, H = c.clientHeight; im.style.width = im.naturalWidth + 'px';
+  const ajusta = () => { if (!im.naturalWidth || !base.naturalWidth) return; const W = c.clientWidth, H = c.clientHeight;
+    const quiere = giro ?? ((W < H) !== (base.naturalWidth < base.naturalHeight));   // hoja apaisada en pantalla vertical (o al revés): se gira
+    if (quiere !== actual) { actual = quiere; im.src = quiere ? rotada() : src0; return; }
+    im.style.width = im.naturalWidth + 'px';
     fit = Math.min(W / im.naturalWidth, H / im.naturalHeight); s = fit; x = (W - im.naturalWidth * s) / 2; y = (H - im.naturalHeight * s) / 2; pinta(); };
   const lim = () => { const W = c.clientWidth, H = c.clientHeight, w = im.naturalWidth * s, h = im.naturalHeight * s;
     x = w <= W ? (W - w) / 2 : Math.min(0, Math.max(W - w, x)); y = h <= H ? (H - h) / 2 : Math.min(0, Math.max(H - h, y)); };
@@ -357,8 +364,9 @@ function lienzo(c) {
   const fin = e => { P.delete(e.pointerId); prev = P.size ? estado() : null; };
   c.addEventListener('pointerup', fin); c.addEventListener('pointercancel', fin);
   c.addEventListener('wheel', e => { e.preventDefault(); const [px, py] = rel(e); zoom(Math.exp(-e.deltaY / 300), px, py); }, { passive: false });
-  im.complete ? ajusta() : im.addEventListener('load', ajusta);
-  new ResizeObserver(ajusta).observe(c);
+  im.addEventListener('load', ajusta); base.addEventListener('load', ajusta); if (im.complete && base.complete) ajusta();
+  if (girar) girar.onclick = () => { giro = !actual; ajusta(); };
+  const ro = new ResizeObserver(ajusta); ro.observe(c);
 }
 function abrir(html) { capa.innerHTML = html; capa.hidden = false; document.body.style.overflow = 'hidden'; capa.querySelector('.x').focus(); }
 function cerrar() { if (document.fullscreenElement === capa) document.exitFullscreen().catch(() => {}); capa.hidden = true; capa.innerHTML = ''; document.body.style.overflow = ''; }
@@ -368,14 +376,14 @@ app.addEventListener('click', e => {
     window.MONTAJE_OFFLINE(e.target.closest('#guardar'), document.getElementById('guardar-n'), [...new Set(fs)]); return; }
   const v = e.target.closest('[data-visor]'), hj = e.target.closest('[data-hoja]');
   if (v) { const of = v.dataset.of; abrir(`<iframe src="${esc(v.dataset.visor)}" title="Visor 3D"></iframe><div class="tit">Visor · ${esc(OF.find(o => o[0] === of)?.[1] || '')}<small>arrastra para girar · dos dedos para mover</small></div><div class="flota">${aparte(v.dataset.visor)}<button class="x" aria-label="Cerrar">×</button></div>`); if (v.dataset.pc) completa(capa); }
-  if (hj) { abrir(`<div class="lienzo"><img src="${esc(hj.dataset.hoja)}" alt="${esc(hj.dataset.t)}" draggable="false"></div><div class="tit">${esc(hj.dataset.t)}<small>pellizca o doble toque para ampliar</small></div><div class="flota">${aparte(hj.dataset.hoja)}<button class="x" aria-label="Cerrar">×</button></div>`);
-    lienzo(capa.querySelector('.lienzo')); }
+  if (hj) { abrir(`<div class="lienzo"><img src="${esc(hj.dataset.hoja)}" alt="${esc(hj.dataset.t)}" draggable="false"></div><div class="tit">${esc(hj.dataset.t)}<small>pellizca o doble toque para ampliar</small></div><div class="flota"><button class="x gir" aria-label="Girar el plano" title="Girar el plano">⟳</button>${aparte(hj.dataset.hoja)}<button class="x" aria-label="Cerrar">×</button></div>`);
+    lienzo(capa.querySelector('.lienzo'), capa.querySelector('.gir')); }
   if (v || hj) setTimeout(() => { const t = capa.querySelector('.tit small'); if (t) t.style.opacity = 0; }, 2800);
 });
 const PC = !!document.fullscreenEnabled;
 function completa(el) { if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); else el.requestFullscreen?.().catch(() => {}); }
 const bpc = document.getElementById('pc'); bpc.hidden = !PC; bpc.onclick = () => completa(document.documentElement);
-capa.addEventListener('click', e => { if (e.target.closest('.ap')) return; if (e.target.closest('.pcv')) return completa(capa); if (e.target.closest('.x')) cerrar(); });
+capa.addEventListener('click', e => { if (e.target.closest('.ap, .gir')) return; if (e.target.closest('.pcv')) return completa(capa); if (e.target.closest('.x')) cerrar(); });
 addEventListener('keydown', e => { if (e.key === 'Escape' && !capa.hidden) cerrar(); });
 
 function ruta() {
