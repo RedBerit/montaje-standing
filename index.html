@@ -294,15 +294,16 @@ function reparto(fid, sel) {
 
 const LEY = {
   pintura: [['#F4F3F0', 'En color: se pinta'], ['#4E4E4C', 'Gris: rotulado o no se pinta']],
-  electricidad: [['#FFB01F', 'Focos'], ['#1FB25A', 'Enchufe de pared'], ['#00B8D4', 'Enchufe de suelo'], ['#E53935', 'Cuadro'], ['#2F7BFF', 'TV (translúcida: enchufe detrás)']],
+  electricidad: [['#FFB01F', 'Focos'], ['#1FB25A', 'Enchufe de pared'], ['#00B8D4', 'Enchufe de suelo'], ['#E53935', 'Cuadro'], ['#C2185B', 'Toma de 400 V'], ['#2F7BFF', 'TV (translúcida: enchufe detrás)']],
   rotulacion: [['#E6B541', 'Con su arte: se rotula'], ['#C9C8C4', 'Translúcido: el mueble que lleva la pieza'], ['#8E8E8C', 'Gris: el resto']],
   montaje: []
 };
 
 function bloqueVisor(s, of) {
+  if (of === 'mobiliario' && s.visor_sm) return `<p class="nota">El visor 3D de este stand va sin muebles: el mobiliario, en el listado de reparto y en su plano.</p>`;
   const v = s.visor[of === 'mobiliario' ? 'montaje' : of];
   if (!v) return `<p class="nota">Este stand aún no tiene visor 3D: vale el plano firmado.</p>`;
-  return `<p><button class="btn" data-visor="${esc(v.f)}" data-of="${of}">Abrir el visor 3D <small>${num(v.kb / 1024)} MB</small></button>${PC ? ` <button class="btn sec" data-visor="${esc(v.f)}" data-of="${of}" data-pc="1">⛶ Pantalla completa</button>` : ''}</p>${LEY[of]?.length ? `<div class="leyenda">${LEY[of].map(([c, t]) => `<span><i style="background:${c}"></i>${t}</span>`).join('')}</div>` : ''}`;
+  return `<p><button class="btn" data-visor="${esc(v.f)}" data-of="${of}">Abrir el visor 3D <small>${num(v.kb / 1024)} MB</small></button>${PC ? ` <button class="btn sec" data-visor="${esc(v.f)}" data-of="${of}" data-pc="1">⛶ Pantalla completa</button>` : ''}</p>${LEY[of]?.length ? `<div class="leyenda">${LEY[of].map(([c, t]) => `<span><i style="background:${c}"></i>${t}</span>`).join('')}</div>` : ''}<p class="nota">${s.visor_sm ? 'Visor sin muebles, sacado del plano: los mismos focos, enchufes y cuadro. Si algo no coincide, manda el plano.' : 'El visor es orientativo. Si no coincide con el plano, manda el plano.'}</p>`;
 }
 
 function bloqueHojas(s, ofs) {

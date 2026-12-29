@@ -1,5 +1,5 @@
 {
-"generado": "2026-12-29 19:54",
+"generado": "2026-12-29 22:15",
 "ferias": [
 {
 "id": "enomaq27",
@@ -105,7 +105,24 @@
 "fecha": "2026-12-29"
 }
 ],
-"visor": {},
+"visor": {
+"montaje": {
+"f": "visores/enomaq27-actylab-montaje.html",
+"kb": 241
+},
+"pintura": {
+"f": "visores/enomaq27-actylab-pintura.html",
+"kb": 195
+},
+"rotulacion": {
+"f": "visores/enomaq27-actylab-rotulacion.html",
+"kb": 241
+},
+"electricidad": {
+"f": "visores/enomaq27-actylab-electricidad.html",
+"kb": 195
+}
+},
 "rot": [
 {
 "pieza": "Cartela",
@@ -194,7 +211,9 @@
 "uds": 25.6
 }
 ],
-"avisos": []
+"avisos": [],
+"visor_sm": true,
+"visor_fecha": "2026-12-29"
 },
 {
 "id": "enomaq27-ais-vision",
@@ -277,7 +296,24 @@
 "fecha": "2026-12-29"
 }
 ],
-"visor": {},
+"visor": {
+"montaje": {
+"f": "visores/enomaq27-ais-vision-montaje.html",
+"kb": 4503
+},
+"pintura": {
+"f": "visores/enomaq27-ais-vision-pintura.html",
+"kb": 760
+},
+"rotulacion": {
+"f": "visores/enomaq27-ais-vision-rotulacion.html",
+"kb": 3820
+},
+"electricidad": {
+"f": "visores/enomaq27-ais-vision-electricidad.html",
+"kb": 761
+}
+},
 "rot": [],
 "est": [
 {
@@ -349,7 +385,9 @@
 "uds": 2.0
 }
 ],
-"avisos": []
+"avisos": [],
+"visor_sm": true,
+"visor_fecha": "2026-12-29"
 },
 {
 "id": "enomaq27-atec",
@@ -408,7 +446,24 @@
 "fecha": "2026-12-29"
 }
 ],
-"visor": {},
+"visor": {
+"montaje": {
+"f": "visores/enomaq27-atec-montaje.html",
+"kb": 999
+},
+"pintura": {
+"f": "visores/enomaq27-atec-pintura.html",
+"kb": 257
+},
+"rotulacion": {
+"f": "visores/enomaq27-atec-rotulacion.html",
+"kb": 999
+},
+"electricidad": {
+"f": "visores/enomaq27-atec-electricidad.html",
+"kb": 257
+}
+},
 "rot": [
 {
 "pieza": "Almacen cara al stand",
@@ -525,7 +580,9 @@
 "uds": 2.0
 }
 ],
-"avisos": []
+"avisos": [],
+"visor_sm": true,
+"visor_fecha": "2026-12-29"
 },
 {
 "id": "enomaq27-bercalsa",
@@ -536,7 +593,7 @@
 "modelo": "madera",
 "ancho": 6.0,
 "fondo": 4.0,
-"altura": 2.4,
+"altura": 2.44,
 "muros": "S",
 "cuadro": "SE",
 "moqueta": "naranja",
@@ -624,7 +681,24 @@
 "fecha": "2026-12-29"
 }
 ],
-"visor": {},
+"visor": {
+"montaje": {
+"f": "visores/enomaq27-bercalsa-montaje.html",
+"kb": 1471
+},
+"pintura": {
+"f": "visores/enomaq27-bercalsa-pintura.html",
+"kb": 284
+},
+"rotulacion": {
+"f": "visores/enomaq27-bercalsa-rotulacion.html",
+"kb": 442
+},
+"electricidad": {
+"f": "visores/enomaq27-bercalsa-electricidad.html",
+"kb": 284
+}
+},
 "rot": [
 {
 "pieza": "Cartela",
@@ -700,7 +774,9 @@
 }
 ],
 "acab": [],
-"avisos": []
+"avisos": [],
+"visor_sm": true,
+"visor_fecha": "2026-12-29"
 },
 {
 "id": "enomaq27-bevzero",
@@ -759,7 +835,24 @@
 "fecha": "2026-12-29"
 }
 ],
-"visor": {},
+"visor": {
+"montaje": {
+"f": "visores/enomaq27-bevzero-montaje.html",
+"kb": 1109
+},
+"pintura": {
+"f": "visores/enomaq27-bevzero-pintura.html",
+"kb": 166
+},
+"rotulacion": {
+"f": "visores/enomaq27-bevzero-rotulacion.html",
+"kb": 1109
+},
+"electricidad": {
+"f": "visores/enomaq27-bevzero-electricidad.html",
+"kb": 167
+}
+},
 "rot": [
 {
 "pieza": "Frontal",
@@ -860,7 +953,9 @@
 "uds": 2.0
 }
 ],
-"avisos": []
+"avisos": [],
+"visor_sm": true,
+"visor_fecha": "2026-12-29"
 },
 {
 "id": "enomaq27-biek-kapa",
@@ -943,7 +1038,24 @@
 "fecha": "2026-12-29"
 }
 ],
-"visor": {},
+"visor": {
+"montaje": {
+"f": "visores/enomaq27-biek-kapa-montaje.html",
+"kb": 822
+},
+"pintura": {
+"f": "visores/enomaq27-biek-kapa-pintura.html",
+"kb": 224
+},
+"rotulacion": {
+"f": "visores/enomaq27-biek-kapa-rotulacion.html",
+"kb": 822
+},
+"electricidad": {
+"f": "visores/enomaq27-biek-kapa-electricidad.html",
+"kb": 224
+}
+},
 "rot": [
 {
 "pieza": "Cartela",
@@ -1072,7 +1184,9 @@
 "uds": 2.0
 }
 ],
-"avisos": []
+"avisos": [],
+"visor_sm": true,
+"visor_fecha": "2026-12-29"
 },
 {
 "id": "enomaq27-clc",
@@ -1171,7 +1285,24 @@
 "fecha": "2026-12-29"
 }
 ],
-"visor": {},
+"visor": {
+"montaje": {
+"f": "visores/enomaq27-clc-montaje.html",
+"kb": 257
+},
+"pintura": {
+"f": "visores/enomaq27-clc-pintura.html",
+"kb": 237
+},
+"rotulacion": {
+"f": "visores/enomaq27-clc-rotulacion.html",
+"kb": 257
+},
+"electricidad": {
+"f": "visores/enomaq27-clc-electricidad.html",
+"kb": 237
+}
+},
 "rot": [],
 "est": [
 {
@@ -1255,7 +1386,9 @@
 "uds": 2.0
 }
 ],
-"avisos": []
+"avisos": [],
+"visor_sm": true,
+"visor_fecha": "2026-12-29"
 },
 {
 "id": "enomaq27-dobot",
@@ -1314,7 +1447,24 @@
 "fecha": "2026-12-29"
 }
 ],
-"visor": {},
+"visor": {
+"montaje": {
+"f": "visores/enomaq27-dobot-montaje.html",
+"kb": 935
+},
+"pintura": {
+"f": "visores/enomaq27-dobot-pintura.html",
+"kb": 196
+},
+"rotulacion": {
+"f": "visores/enomaq27-dobot-rotulacion.html",
+"kb": 814
+},
+"electricidad": {
+"f": "visores/enomaq27-dobot-electricidad.html",
+"kb": 196
+}
+},
 "rot": [
 {
 "pieza": "Almacen cara de la puerta",
@@ -1423,7 +1573,9 @@
 "uds": 2.0
 }
 ],
-"avisos": []
+"avisos": [],
+"visor_sm": true,
+"visor_fecha": "2026-12-29"
 },
 {
 "id": "enomaq27-donaldson",
@@ -1509,19 +1661,19 @@
 "visor": {
 "montaje": {
 "f": "visores/enomaq27-donaldson-montaje.html",
-"kb": 2267
+"kb": 1889
 },
 "pintura": {
 "f": "visores/enomaq27-donaldson-pintura.html",
-"kb": 1065
+"kb": 1050
 },
 "rotulacion": {
 "f": "visores/enomaq27-donaldson-rotulacion.html",
-"kb": 1346
+"kb": 1769
 },
 "electricidad": {
 "f": "visores/enomaq27-donaldson-electricidad.html",
-"kb": 1065
+"kb": 1051
 }
 },
 "rot": [
@@ -1637,7 +1789,8 @@
 }
 ],
 "avisos": [],
-"visor_fecha": "2026-12-02"
+"visor_sm": true,
+"visor_fecha": "2026-12-29"
 },
 {
 "id": "enomaq27-enoveneta",
@@ -1704,7 +1857,24 @@
 "fecha": "2026-12-29"
 }
 ],
-"visor": {},
+"visor": {
+"montaje": {
+"f": "visores/enomaq27-enoveneta-montaje.html",
+"kb": 238
+},
+"pintura": {
+"f": "visores/enomaq27-enoveneta-pintura.html",
+"kb": 238
+},
+"rotulacion": {
+"f": "visores/enomaq27-enoveneta-rotulacion.html",
+"kb": 238
+},
+"electricidad": {
+"f": "visores/enomaq27-enoveneta-electricidad.html",
+"kb": 239
+}
+},
 "rot": [],
 "est": [
 {
@@ -1764,7 +1934,9 @@
 "uds": 2.0
 }
 ],
-"avisos": []
+"avisos": [],
+"visor_sm": true,
+"visor_fecha": "2026-12-29"
 },
 {
 "id": "enomaq27-foss-iberia",
@@ -1874,19 +2046,19 @@
 "visor": {
 "montaje": {
 "f": "visores/enomaq27-foss-iberia-montaje.html",
-"kb": 5113
+"kb": 760
 },
 "pintura": {
 "f": "visores/enomaq27-foss-iberia-pintura.html",
-"kb": 1305
+"kb": 220
 },
 "rotulacion": {
 "f": "visores/enomaq27-foss-iberia-rotulacion.html",
-"kb": 2011
+"kb": 761
 },
 "electricidad": {
 "f": "visores/enomaq27-foss-iberia-electricidad.html",
-"kb": 1306
+"kb": 221
 }
 },
 "rot": [
@@ -2013,6 +2185,7 @@
 ],
 "acab": [],
 "avisos": [],
+"visor_sm": true,
 "visor_fecha": "2026-12-29"
 },
 {
@@ -2096,7 +2269,24 @@
 "fecha": "2026-12-29"
 }
 ],
-"visor": {},
+"visor": {
+"montaje": {
+"f": "visores/enomaq27-foss-iberia-aceituna-montaje.html",
+"kb": 795
+},
+"pintura": {
+"f": "visores/enomaq27-foss-iberia-aceituna-pintura.html",
+"kb": 219
+},
+"rotulacion": {
+"f": "visores/enomaq27-foss-iberia-aceituna-rotulacion.html",
+"kb": 795
+},
+"electricidad": {
+"f": "visores/enomaq27-foss-iberia-aceituna-electricidad.html",
+"kb": 220
+}
+},
 "rot": [
 {
 "pieza": "Cartela",
@@ -2221,7 +2411,9 @@
 "uds": 16.6
 }
 ],
-"avisos": []
+"avisos": [],
+"visor_sm": true,
+"visor_fecha": "2026-12-29"
 },
 {
 "id": "enomaq27-ihress",
@@ -2304,7 +2496,24 @@
 "fecha": "2026-12-29"
 }
 ],
-"visor": {},
+"visor": {
+"montaje": {
+"f": "visores/enomaq27-ihress-montaje.html",
+"kb": 1324
+},
+"pintura": {
+"f": "visores/enomaq27-ihress-pintura.html",
+"kb": 615
+},
+"rotulacion": {
+"f": "visores/enomaq27-ihress-rotulacion.html",
+"kb": 1324
+},
+"electricidad": {
+"f": "visores/enomaq27-ihress-electricidad.html",
+"kb": 616
+}
+},
 "rot": [
 {
 "pieza": "Almacen cara a la calle l",
@@ -2437,7 +2646,9 @@
 "uds": 1.0
 }
 ],
-"avisos": []
+"avisos": [],
+"visor_sm": true,
+"visor_fecha": "2026-12-29"
 },
 {
 "id": "enomaq27-inoxpa",
@@ -2515,19 +2726,19 @@
 "visor": {
 "montaje": {
 "f": "visores/enomaq27-inoxpa-montaje.html",
-"kb": 4818
+"kb": 1689
 },
 "pintura": {
 "f": "visores/enomaq27-inoxpa-pintura.html",
-"kb": 1124
+"kb": 1061
 },
 "rotulacion": {
 "f": "visores/enomaq27-inoxpa-rotulacion.html",
-"kb": 1655
+"kb": 1569
 },
 "electricidad": {
 "f": "visores/enomaq27-inoxpa-electricidad.html",
-"kb": 1125
+"kb": 1062
 }
 },
 "rot": [
@@ -2659,6 +2870,7 @@
 }
 ],
 "avisos": [],
+"visor_sm": true,
 "visor_fecha": "2026-12-29"
 },
 {
@@ -2726,7 +2938,24 @@
 "fecha": "2026-12-29"
 }
 ],
-"visor": {},
+"visor": {
+"montaje": {
+"f": "visores/enomaq27-intrafluid-montaje.html",
+"kb": 1215
+},
+"pintura": {
+"f": "visores/enomaq27-intrafluid-pintura.html",
+"kb": 216
+},
+"rotulacion": {
+"f": "visores/enomaq27-intrafluid-rotulacion.html",
+"kb": 1215
+},
+"electricidad": {
+"f": "visores/enomaq27-intrafluid-electricidad.html",
+"kb": 216
+}
+},
 "rot": [],
 "est": [
 {
@@ -2790,7 +3019,9 @@
 "uds": 1.1
 }
 ],
-"avisos": []
+"avisos": [],
+"visor_sm": true,
+"visor_fecha": "2026-12-29"
 },
 {
 "id": "enomaq27-kete-group",
@@ -2865,7 +3096,24 @@
 "fecha": "2026-12-29"
 }
 ],
-"visor": {},
+"visor": {
+"montaje": {
+"f": "visores/enomaq27-kete-group-montaje.html",
+"kb": 1819
+},
+"pintura": {
+"f": "visores/enomaq27-kete-group-pintura.html",
+"kb": 1078
+},
+"rotulacion": {
+"f": "visores/enomaq27-kete-group-rotulacion.html",
+"kb": 1612
+},
+"electricidad": {
+"f": "visores/enomaq27-kete-group-electricidad.html",
+"kb": 1078
+}
+},
 "rot": [
 {
 "pieza": "Lateral",
@@ -2970,7 +3218,9 @@
 "uds": 1.0
 }
 ],
-"avisos": []
+"avisos": [],
+"visor_sm": true,
+"visor_fecha": "2026-12-29"
 },
 {
 "id": "enomaq27-markas",
@@ -3061,7 +3311,24 @@
 "fecha": "2026-12-29"
 }
 ],
-"visor": {},
+"visor": {
+"montaje": {
+"f": "visores/enomaq27-markas-montaje.html",
+"kb": 711
+},
+"pintura": {
+"f": "visores/enomaq27-markas-pintura.html",
+"kb": 255
+},
+"rotulacion": {
+"f": "visores/enomaq27-markas-rotulacion.html",
+"kb": 712
+},
+"electricidad": {
+"f": "visores/enomaq27-markas-electricidad.html",
+"kb": 255
+}
+},
 "rot": [
 {
 "pieza": "Mostrador",
@@ -3206,7 +3473,9 @@
 "uds": 1.4
 }
 ],
-"avisos": []
+"avisos": [],
+"visor_sm": true,
+"visor_fecha": "2026-12-29"
 },
 {
 "id": "enomaq27-mecyplastec",
@@ -3273,7 +3542,24 @@
 "fecha": "2026-12-29"
 }
 ],
-"visor": {},
+"visor": {
+"montaje": {
+"f": "visores/enomaq27-mecyplastec-montaje.html",
+"kb": 1447
+},
+"pintura": {
+"f": "visores/enomaq27-mecyplastec-pintura.html",
+"kb": 181
+},
+"rotulacion": {
+"f": "visores/enomaq27-mecyplastec-rotulacion.html",
+"kb": 1448
+},
+"electricidad": {
+"f": "visores/enomaq27-mecyplastec-electricidad.html",
+"kb": 181
+}
+},
 "rot": [
 {
 "pieza": "Almacen cara al stand",
@@ -3386,7 +3672,9 @@
 "uds": 2.0
 }
 ],
-"avisos": []
+"avisos": [],
+"visor_sm": true,
+"visor_fecha": "2026-12-29"
 },
 {
 "id": "enomaq27-mureco",
@@ -3453,7 +3741,24 @@
 "fecha": "2026-12-29"
 }
 ],
-"visor": {},
+"visor": {
+"montaje": {
+"f": "visores/enomaq27-mureco-montaje.html",
+"kb": 924
+},
+"pintura": {
+"f": "visores/enomaq27-mureco-pintura.html",
+"kb": 288
+},
+"rotulacion": {
+"f": "visores/enomaq27-mureco-rotulacion.html",
+"kb": 545
+},
+"electricidad": {
+"f": "visores/enomaq27-mureco-electricidad.html",
+"kb": 289
+}
+},
 "rot": [
 {
 "pieza": "Franja de logotipos",
@@ -3541,7 +3846,9 @@
 }
 ],
 "acab": [],
-"avisos": []
+"avisos": [],
+"visor_sm": true,
+"visor_fecha": "2026-12-29"
 },
 {
 "id": "enomaq27-orisha",
@@ -3640,7 +3947,24 @@
 "fecha": "2026-12-29"
 }
 ],
-"visor": {},
+"visor": {
+"montaje": {
+"f": "visores/enomaq27-orisha-montaje.html",
+"kb": 7867
+},
+"pintura": {
+"f": "visores/enomaq27-orisha-pintura.html",
+"kb": 5806
+},
+"rotulacion": {
+"f": "visores/enomaq27-orisha-rotulacion.html",
+"kb": 7053
+},
+"electricidad": {
+"f": "visores/enomaq27-orisha-electricidad.html",
+"kb": 5807
+}
+},
 "rot": [
 {
 "pieza": "Almacen 1 testero calle a",
@@ -3753,7 +4077,9 @@
 "uds": 1.0
 }
 ],
-"avisos": []
+"avisos": [],
+"visor_sm": true,
+"visor_fecha": "2026-12-29"
 },
 {
 "id": "enomaq27-safi",
@@ -3868,7 +4194,24 @@
 "fecha": "2026-12-29"
 }
 ],
-"visor": {},
+"visor": {
+"montaje": {
+"f": "visores/enomaq27-safi-montaje.html",
+"kb": 2104
+},
+"pintura": {
+"f": "visores/enomaq27-safi-pintura.html",
+"kb": 1084
+},
+"rotulacion": {
+"f": "visores/enomaq27-safi-rotulacion.html",
+"kb": 1948
+},
+"electricidad": {
+"f": "visores/enomaq27-safi-electricidad.html",
+"kb": 1084
+}
+},
 "rot": [],
 "est": [
 {
@@ -3948,7 +4291,9 @@
 "uds": 56.4
 }
 ],
-"avisos": []
+"avisos": [],
+"visor_sm": true,
+"visor_fecha": "2026-12-29"
 },
 {
 "id": "enomaq27-saher",
@@ -4023,7 +4368,24 @@
 "fecha": "2026-12-29"
 }
 ],
-"visor": {},
+"visor": {
+"montaje": {
+"f": "visores/enomaq27-saher-montaje.html",
+"kb": 3132
+},
+"pintura": {
+"f": "visores/enomaq27-saher-pintura.html",
+"kb": 179
+},
+"rotulacion": {
+"f": "visores/enomaq27-saher-rotulacion.html",
+"kb": 3132
+},
+"electricidad": {
+"f": "visores/enomaq27-saher-electricidad.html",
+"kb": 179
+}
+},
 "rot": [
 {
 "pieza": "Almacen 3 cara de la puerta",
@@ -4132,7 +4494,9 @@
 "uds": 3.0
 }
 ],
-"avisos": []
+"avisos": [],
+"visor_sm": true,
+"visor_fecha": "2026-12-29"
 },
 {
 "id": "enomaq27-sefiltra",
@@ -4255,7 +4619,24 @@
 "fecha": "2026-12-29"
 }
 ],
-"visor": {},
+"visor": {
+"montaje": {
+"f": "visores/enomaq27-sefiltra-montaje.html",
+"kb": 2499
+},
+"pintura": {
+"f": "visores/enomaq27-sefiltra-pintura.html",
+"kb": 684
+},
+"rotulacion": {
+"f": "visores/enomaq27-sefiltra-rotulacion.html",
+"kb": 2499
+},
+"electricidad": {
+"f": "visores/enomaq27-sefiltra-electricidad.html",
+"kb": 684
+}
+},
 "rot": [],
 "est": [
 {
@@ -4351,7 +4732,9 @@
 "uds": 2.2
 }
 ],
-"avisos": []
+"avisos": [],
+"visor_sm": true,
+"visor_fecha": "2026-12-29"
 },
 {
 "id": "enomaq27-sraml",
@@ -4442,7 +4825,24 @@
 "fecha": "2026-12-29"
 }
 ],
-"visor": {},
+"visor": {
+"montaje": {
+"f": "visores/enomaq27-sraml-montaje.html",
+"kb": 1887
+},
+"pintura": {
+"f": "visores/enomaq27-sraml-pintura.html",
+"kb": 1558
+},
+"rotulacion": {
+"f": "visores/enomaq27-sraml-rotulacion.html",
+"kb": 1767
+},
+"electricidad": {
+"f": "visores/enomaq27-sraml-electricidad.html",
+"kb": 1559
+}
+},
 "rot": [],
 "est": [
 {
@@ -4510,7 +4910,9 @@
 "uds": 21.2
 }
 ],
-"avisos": []
+"avisos": [],
+"visor_sm": true,
+"visor_fecha": "2026-12-29"
 },
 {
 "id": "enomaq27-tecnilab",
@@ -4585,7 +4987,24 @@
 "fecha": "2026-12-29"
 }
 ],
-"visor": {},
+"visor": {
+"montaje": {
+"f": "visores/enomaq27-tecnilab-montaje.html",
+"kb": 2877
+},
+"pintura": {
+"f": "visores/enomaq27-tecnilab-pintura.html",
+"kb": 1102
+},
+"rotulacion": {
+"f": "visores/enomaq27-tecnilab-rotulacion.html",
+"kb": 2757
+},
+"electricidad": {
+"f": "visores/enomaq27-tecnilab-electricidad.html",
+"kb": 1102
+}
+},
 "rot": [],
 "est": [
 {
@@ -4653,7 +5072,9 @@
 "uds": 2.0
 }
 ],
-"avisos": []
+"avisos": [],
+"visor_sm": true,
+"visor_fecha": "2026-12-29"
 },
 {
 "id": "enomaq27-ubscode",
@@ -4728,7 +5149,24 @@
 "fecha": "2026-12-29"
 }
 ],
-"visor": {},
+"visor": {
+"montaje": {
+"f": "visores/enomaq27-ubscode-montaje.html",
+"kb": 1325
+},
+"pintura": {
+"f": "visores/enomaq27-ubscode-pintura.html",
+"kb": 182
+},
+"rotulacion": {
+"f": "visores/enomaq27-ubscode-rotulacion.html",
+"kb": 1187
+},
+"electricidad": {
+"f": "visores/enomaq27-ubscode-electricidad.html",
+"kb": 183
+}
+},
 "rot": [
 {
 "pieza": "Almacen 2 cara izquierda",
@@ -4857,7 +5295,9 @@
 "uds": 17.1
 }
 ],
-"avisos": []
+"avisos": [],
+"visor_sm": true,
+"visor_fecha": "2026-12-29"
 },
 {
 "id": "smagua27-porteca",
@@ -7490,9 +7930,197 @@
 }
 ],
 "control": {
-"version": 1,
-"fecha": "2026-12-29 19:55",
+"version": 2,
+"fecha": "2026-12-29 22:16",
 "versiones": [
+{
+"n": 2,
+"fecha": "2026-12-29 22:16",
+"cambios": [
+{
+"feria": "enomaq27",
+"marca": "ACTYLAB",
+"id": "enomaq27-actylab",
+"oficio": "montaje",
+"texto": "Visor 3D nuevo (del 29/12)"
+},
+{
+"feria": "enomaq27",
+"marca": "AIS VISION",
+"id": "enomaq27-ais-vision",
+"oficio": "montaje",
+"texto": "Visor 3D nuevo (del 29/12)"
+},
+{
+"feria": "enomaq27",
+"marca": "ATEC",
+"id": "enomaq27-atec",
+"oficio": "montaje",
+"texto": "Visor 3D nuevo (del 29/12)"
+},
+{
+"feria": "enomaq27",
+"marca": "BERCALSA",
+"id": "enomaq27-bercalsa",
+"oficio": "montaje",
+"texto": "Visor 3D nuevo (del 29/12)"
+},
+{
+"feria": "enomaq27",
+"marca": "BEVZERO",
+"id": "enomaq27-bevzero",
+"oficio": "montaje",
+"texto": "Visor 3D nuevo (del 29/12)"
+},
+{
+"feria": "enomaq27",
+"marca": "BIEK KAPA",
+"id": "enomaq27-biek-kapa",
+"oficio": "montaje",
+"texto": "Visor 3D nuevo (del 29/12)"
+},
+{
+"feria": "enomaq27",
+"marca": "CLC",
+"id": "enomaq27-clc",
+"oficio": "montaje",
+"texto": "Visor 3D nuevo (del 29/12)"
+},
+{
+"feria": "enomaq27",
+"marca": "DOBOT",
+"id": "enomaq27-dobot",
+"oficio": "montaje",
+"texto": "Visor 3D nuevo (del 29/12)"
+},
+{
+"feria": "enomaq27",
+"marca": "DONALDSON",
+"id": "enomaq27-donaldson",
+"oficio": "montaje",
+"texto": "Visor 3D actualizado (del 29/12)"
+},
+{
+"feria": "enomaq27",
+"marca": "ENOVENETA",
+"id": "enomaq27-enoveneta",
+"oficio": "montaje",
+"texto": "Visor 3D nuevo (del 29/12)"
+},
+{
+"feria": "enomaq27",
+"marca": "FOSS IBERIA",
+"id": "enomaq27-foss-iberia",
+"oficio": "montaje",
+"texto": "Visor 3D actualizado (del 29/12)"
+},
+{
+"feria": "enomaq27",
+"marca": "FOSS IBERIA (ACEITUNA)",
+"id": "enomaq27-foss-iberia-aceituna",
+"oficio": "montaje",
+"texto": "Visor 3D nuevo (del 29/12)"
+},
+{
+"feria": "enomaq27",
+"marca": "IHRESS",
+"id": "enomaq27-ihress",
+"oficio": "montaje",
+"texto": "Visor 3D nuevo (del 29/12)"
+},
+{
+"feria": "enomaq27",
+"marca": "INOXPA",
+"id": "enomaq27-inoxpa",
+"oficio": "montaje",
+"texto": "Visor 3D actualizado (del 29/12)"
+},
+{
+"feria": "enomaq27",
+"marca": "INTRAFLUID",
+"id": "enomaq27-intrafluid",
+"oficio": "montaje",
+"texto": "Visor 3D nuevo (del 29/12)"
+},
+{
+"feria": "enomaq27",
+"marca": "KETE GROUP",
+"id": "enomaq27-kete-group",
+"oficio": "montaje",
+"texto": "Visor 3D nuevo (del 29/12)"
+},
+{
+"feria": "enomaq27",
+"marca": "MARKAS",
+"id": "enomaq27-markas",
+"oficio": "montaje",
+"texto": "Visor 3D nuevo (del 29/12)"
+},
+{
+"feria": "enomaq27",
+"marca": "MECYPLASTEC",
+"id": "enomaq27-mecyplastec",
+"oficio": "montaje",
+"texto": "Visor 3D nuevo (del 29/12)"
+},
+{
+"feria": "enomaq27",
+"marca": "MURECO",
+"id": "enomaq27-mureco",
+"oficio": "montaje",
+"texto": "Visor 3D nuevo (del 29/12)"
+},
+{
+"feria": "enomaq27",
+"marca": "ORISHA",
+"id": "enomaq27-orisha",
+"oficio": "montaje",
+"texto": "Visor 3D nuevo (del 29/12)"
+},
+{
+"feria": "enomaq27",
+"marca": "SAFI",
+"id": "enomaq27-safi",
+"oficio": "montaje",
+"texto": "Visor 3D nuevo (del 29/12)"
+},
+{
+"feria": "enomaq27",
+"marca": "SAHER",
+"id": "enomaq27-saher",
+"oficio": "montaje",
+"texto": "Visor 3D nuevo (del 29/12)"
+},
+{
+"feria": "enomaq27",
+"marca": "SEFILTRA",
+"id": "enomaq27-sefiltra",
+"oficio": "montaje",
+"texto": "Visor 3D nuevo (del 29/12)"
+},
+{
+"feria": "enomaq27",
+"marca": "SRAML",
+"id": "enomaq27-sraml",
+"oficio": "montaje",
+"texto": "Visor 3D nuevo (del 29/12)"
+},
+{
+"feria": "enomaq27",
+"marca": "TECNILAB",
+"id": "enomaq27-tecnilab",
+"oficio": "montaje",
+"texto": "Visor 3D nuevo (del 29/12)"
+},
+{
+"feria": "enomaq27",
+"marca": "UBSCODE",
+"id": "enomaq27-ubscode",
+"oficio": "montaje",
+"texto": "Visor 3D nuevo (del 29/12)"
+}
+]
+},
 {
 "n": 1,
 "fecha": "2026-12-29 19:55",
