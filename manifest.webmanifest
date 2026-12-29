@@ -9,7 +9,7 @@
   "standalone"
  ],
  "orientation": "any",
- "background_color": "#16181B",
+ "background_color": "#FFFFFF",
  "theme_color": "#16181B",
  "icons": [
   {
@@ -23,7 +23,7 @@
    "type": "image/png"
   },
   {
-   "src": "icono-512.png",
+   "src": "icono-mascara.png",
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "maskable"

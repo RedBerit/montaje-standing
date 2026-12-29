@@ -107,7 +107,9 @@ tr:last-child td{border-bottom:0}
 .capa .tit small{font-weight:500;opacity:.8;margin-left:8px;transition:opacity .6s}
 .capa iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#8a8a88}
 .capa .lienzo{position:absolute;inset:0;overflow:hidden;background:#fff;touch-action:none;cursor:grab}
-.capa .lienzo img{position:absolute;left:0;top:0;transform-origin:0 0;max-width:none;user-select:none;-webkit-user-select:none;-webkit-user-drag:none}
+.capa .pag{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:44px;height:64px;border:0;border-radius:12px;background:rgba(18,20,23,.55);color:#fff;font-size:34px;line-height:1;cursor:pointer}
+.capa .pag.ant{left:calc(6px + env(safe-area-inset-left,0px))}.capa .pag.sig{right:calc(6px + env(safe-area-inset-right,0px))}
+.capa .lienzo img{transition:opacity .15s;position:absolute;left:0;top:0;transform-origin:0 0;max-width:none;user-select:none;-webkit-user-select:none;-webkit-user-drag:none}
 .ver{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--gold);border-radius:12px;padding:14px 16px;margin:16px 0 4px;text-decoration:none}
 .ver b{font-size:18px}.ver span{color:var(--mut);font-size:14px}.ver em{font-style:normal;margin-left:auto;font-weight:700;font-size:14px;white-space:nowrap}
 .nuevo{display:inline-block;background:var(--gold);color:var(--goldink);border-radius:999px;padding:2px 9px;font-size:12px;font-weight:700;width:fit-content}
@@ -302,7 +304,7 @@ function bloqueVisor(s, of) {
 function bloqueHojas(s, ofs) {
   const hs = s.hojas.filter(h => ofs.includes(h.oficio));
   if (!hs.length) return '';
-  return `<h2>Planos</h2><div class="hojas">${hs.map(h => `<button class="hoja" data-hoja="${esc(h.f)}" data-t="${esc(h.titulo)}"><img loading="lazy" src="${esc(h.f)}" alt="${esc(h.titulo)}"><span>${esc(h.titulo)}${h.fecha ? ' <span class="nota">· ' + fCorta(h.fecha) + '</span>' : ''}</span></button>`).join('')}</div>`;
+  return `<h2>Planos</h2><div class="hojas">${hs.map(h => `<button class="hoja" data-hoja="${esc(h.f)}" data-st="${esc(s.id)}" data-i="${s.hojas.indexOf(h)}"><img loading="lazy" src="${esc(h.f)}" alt="${esc(h.titulo)}"><span>${esc(h.titulo)}${h.fecha ? ' <span class="nota">· ' + fCorta(h.fecha) + '</span>' : ''}</span></button>`).join('')}</div>`;
 }
 
 function tabla(filas, cab) { return `<table><thead><tr>${cab.map((c, i) => `<th${i === cab.length - 1 ? ' class="n"' : ''}>${c}</th>`).join('')}</tr></thead><tbody>${filas.join('')}</tbody></table>`; }
@@ -339,52 +341,72 @@ function vStand(s, of) {
 // ⛶: pantalla completa de verdad solo donde el navegador la deja (ordenador); en el iPhone no sale
 function aparte(f) { return PC ? '<button class="x pcv" aria-label="Pantalla completa" title="Pantalla completa">⛶</button>' : ''; }   // claude.ai no deja abrir los ficheros en otra pestaña (iPhone, 29-dic: «Este archivo no se puede abrir aquí»)
 // visor de planos: la hoja entera al abrir; pellizco o rueda para ampliar, arrastre para mover, doble toque alterna entera ↔ ×2,5
-function lienzo(c, girar) {
-  const im = c.querySelector('img'), P = new Map(), src0 = im.src, base = new Image(); let s = 1, x = 0, y = 0, fit = 1, ult = 0, prev = null;
-  let giro = null, actual = false, rotSrc = null;                       // giro: null = automático (la hoja sigue a la pantalla)
-  base.src = src0;
+// visor de planos como DOCUMENTO: todas las hojas del stand en orden; deslizar (o ‹ ›) pasa de hoja cuando la hoja está entera;
+// pellizco o rueda para ampliar, arrastre para mover, doble toque alterna entera ↔ ×2,5; la hoja se gira sola si no casa con la pantalla
+function lienzo(c, girar, hojas, i0, alCambiar) {
+  const im = c.querySelector('img'), P = new Map(); let s = 1, x = 0, y = 0, fit = 1, ult = 0, prev = null, arr = null;
+  let i = i0, base = null, src0 = '', giro = null, actual = false, rotSrc = null;   // giro: null = automático
   const rotada = () => { if (!rotSrc) { const cv = document.createElement('canvas'), q = cv.getContext('2d'); cv.width = base.naturalHeight; cv.height = base.naturalWidth;
     q.translate(cv.width, 0); q.rotate(Math.PI / 2); q.drawImage(base, 0, 0); rotSrc = cv.toDataURL('image/jpeg', 0.9); } return rotSrc; };
   const pinta = () => { im.style.transform = `translate(${x}px,${y}px) scale(${s})`; };
-  const ajusta = () => { if (!im.naturalWidth || !base.naturalWidth) return; const W = c.clientWidth, H = c.clientHeight;
-    const quiere = giro ?? ((W < H) !== (base.naturalWidth < base.naturalHeight));   // hoja apaisada en pantalla vertical (o al revés): se gira
+  const ajusta = () => { if (!base || !base.naturalWidth || !im.naturalWidth) return; const W = c.clientWidth, H = c.clientHeight;
+    const quiere = giro ?? ((W < H) !== (base.naturalWidth < base.naturalHeight));
     if (quiere !== actual) { actual = quiere; im.src = quiere ? rotada() : src0; return; }
     im.style.width = im.naturalWidth + 'px';
-    fit = Math.min(W / im.naturalWidth, H / im.naturalHeight); s = fit; x = (W - im.naturalWidth * s) / 2; y = (H - im.naturalHeight * s) / 2; pinta(); };
+    fit = Math.min(W / im.naturalWidth, H / im.naturalHeight); s = fit; x = (W - im.naturalWidth * s) / 2; y = (H - im.naturalHeight * s) / 2; pinta(); im.style.opacity = 1; };
+  const cargar = k => { if (k < 0 || k >= hojas.length) return false;
+    i = k; src0 = hojas[i].f; rotSrc = null; actual = false; giro = null; im.style.opacity = 0;
+    base = new Image(); base.onload = ajusta; base.src = src0; im.src = src0; alCambiar(i);
+    for (const j of [i - 1, i + 1]) if (hojas[j]) new Image().src = hojas[j].f;        // la anterior y la siguiente, ya cargadas
+    return true; };
+  im.addEventListener('load', ajusta);
   const lim = () => { const W = c.clientWidth, H = c.clientHeight, w = im.naturalWidth * s, h = im.naturalHeight * s;
     x = w <= W ? (W - w) / 2 : Math.min(0, Math.max(W - w, x)); y = h <= H ? (H - h) / 2 : Math.min(0, Math.max(H - h, y)); };
   const zoom = (k, px, py) => { const n = Math.min(fit * 8, Math.max(fit, s * k)); x = px - (px - x) * n / s; y = py - (py - y) * n / s; s = n; lim(); pinta(); };
   const rel = e => { const r = c.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
   const estado = () => { const p = [...P.values()]; return p.length > 1 ? { m: [(p[0][0] + p[1][0]) / 2, (p[0][1] + p[1][1]) / 2], d: Math.hypot(p[0][0] - p[1][0], p[0][1] - p[1][1]) } : { m: p[0], d: 0 }; };
   c.addEventListener('pointerdown', e => { c.setPointerCapture(e.pointerId); P.set(e.pointerId, rel(e)); prev = estado();
-    if (P.size === 1) { const t = Date.now(); if (t - ult < 300) { const [px, py] = rel(e); zoom(s > fit * 1.2 ? fit / s : 2.5, px, py); } ult = t; } });
+    arr = P.size === 1 && s <= fit * 1.02 ? { p: rel(e), x } : null;                  // hoja entera: el arrastre lateral pasa de hoja
+    if (P.size === 1) { const t = Date.now(); if (t - ult < 300) { arr = null; const [px, py] = rel(e); zoom(s > fit * 1.2 ? fit / s : 2.5, px, py); } ult = t; } });
   c.addEventListener('pointermove', e => { if (!P.has(e.pointerId)) return; P.set(e.pointerId, rel(e)); const a = estado();
+    if (arr && P.size === 1) { x = arr.x + a.m[0] - arr.p[0]; pinta(); prev = a; return; }
+    arr = null;
     if (prev && a.d && prev.d) zoom(a.d / prev.d, a.m[0], a.m[1]);
     if (prev) { x += a.m[0] - prev.m[0]; y += a.m[1] - prev.m[1]; lim(); pinta(); } prev = a; });
-  const fin = e => { P.delete(e.pointerId); prev = P.size ? estado() : null; };
+  const fin = e => { const q = P.get(e.pointerId); P.delete(e.pointerId); prev = P.size ? estado() : null;
+    if (arr && q) { const dx = q[0] - arr.p[0], dy = q[1] - arr.p[1]; arr = null;
+      if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) && cargar(i + (dx < 0 ? 1 : -1))) return;
+      lim(); pinta(); } };
   c.addEventListener('pointerup', fin); c.addEventListener('pointercancel', fin);
   c.addEventListener('wheel', e => { e.preventDefault(); const [px, py] = rel(e); zoom(Math.exp(-e.deltaY / 300), px, py); }, { passive: false });
-  im.addEventListener('load', ajusta); base.addEventListener('load', ajusta); if (im.complete && base.complete) ajusta();
   if (girar) girar.onclick = () => { giro = !actual; ajusta(); };
   const ro = new ResizeObserver(ajusta); ro.observe(c);
+  cargar(i0);
+  return { ir: d => cargar(i + d) };
 }
+let docActual = null;
 function abrir(html) { capa.innerHTML = html; capa.hidden = false; document.body.style.overflow = 'hidden'; capa.querySelector('.x').focus(); }
-function cerrar() { if (document.fullscreenElement === capa) document.exitFullscreen().catch(() => {}); capa.hidden = true; capa.innerHTML = ''; document.body.style.overflow = ''; }
+function cerrar() { docActual = null; if (document.fullscreenElement === capa) document.exitFullscreen().catch(() => {}); capa.hidden = true; capa.innerHTML = ''; document.body.style.overflow = ''; }
 
 app.addEventListener('click', e => {
   if (e.target.closest('#guardar')) { const fs = ['datos.json', ...D.stands.flatMap(s => [...s.hojas.map(h => h.f), ...Object.values(s.visor).map(v => v.f)])];
     window.MONTAJE_OFFLINE(e.target.closest('#guardar'), document.getElementById('guardar-n'), [...new Set(fs)]); return; }
   const v = e.target.closest('[data-visor]'), hj = e.target.closest('[data-hoja]');
   if (v) { const of = v.dataset.of; abrir(`<iframe src="${esc(v.dataset.visor)}" title="Visor 3D"></iframe><div class="tit">Visor · ${esc(OF.find(o => o[0] === of)?.[1] || '')}<small>arrastra para girar · dos dedos para mover</small></div><div class="flota">${aparte(v.dataset.visor)}<button class="x" aria-label="Cerrar">×</button></div>`); if (v.dataset.pc) completa(capa); }
-  if (hj) { abrir(`<div class="lienzo"><img src="${esc(hj.dataset.hoja)}" alt="${esc(hj.dataset.t)}" draggable="false"></div><div class="tit">${esc(hj.dataset.t)}<small>pellizca o doble toque para ampliar</small></div><div class="flota"><button class="x gir" aria-label="Girar el plano" title="Girar el plano">⟳</button>${aparte(hj.dataset.hoja)}<button class="x" aria-label="Cerrar">×</button></div>`);
-    lienzo(capa.querySelector('.lienzo'), capa.querySelector('.gir')); }
+  if (hj) { const st = D.stands.find(z => z.id === hj.dataset.st), hs = st.hojas;
+    abrir(`<div class="lienzo"><img alt="Hoja de plano" draggable="false"></div><div class="tit"><span class="tt"></span><small>desliza para pasar de hoja · pellizca para ampliar</small></div><div class="flota"><button class="x gir" aria-label="Girar el plano" title="Girar el plano">⟳</button>${aparte('')}<button class="x" aria-label="Cerrar">×</button></div><button class="pag ant" aria-label="Hoja anterior">‹</button><button class="pag sig" aria-label="Hoja siguiente">›</button>`);
+    const tt = capa.querySelector('.tt'), ant = capa.querySelector('.ant'), sig = capa.querySelector('.sig');
+    docActual = lienzo(capa.querySelector('.lienzo'), capa.querySelector('.gir'), hs, +hj.dataset.i, k => {
+      tt.textContent = `${k + 1}/${hs.length} · ${hs[k].titulo}`; ant.hidden = k === 0; sig.hidden = k === hs.length - 1; });
+    ant.onclick = () => docActual.ir(-1); sig.onclick = () => docActual.ir(1); }
   if (v || hj) setTimeout(() => { const t = capa.querySelector('.tit small'); if (t) t.style.opacity = 0; }, 2800);
 });
 const PC = !!document.fullscreenEnabled;
 function completa(el) { if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); else el.requestFullscreen?.().catch(() => {}); }
 const bpc = document.getElementById('pc'); bpc.hidden = !PC; bpc.onclick = () => completa(document.documentElement);
 capa.addEventListener('click', e => { if (e.target.closest('.ap, .gir')) return; if (e.target.closest('.pcv')) return completa(capa); if (e.target.closest('.x')) cerrar(); });
-addEventListener('keydown', e => { if (e.key === 'Escape' && !capa.hidden) cerrar(); });
+addEventListener('keydown', e => { if (capa.hidden) return; if (e.key === 'Escape') cerrar();
+  if (docActual && capa.querySelector('.lienzo')) { if (e.key === 'ArrowRight') docActual.ir(1); if (e.key === 'ArrowLeft') docActual.ir(-1); } });
 
 function ruta() {
   cerrar(); scrollTo(0, 0);
