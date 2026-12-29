@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Montaje standING</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#16181B">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Montaje">
+<link rel="apple-touch-icon" href="icono-180.png">
+<link rel="icon" href="icono-192.png">
+<meta property="og:title" content="Montaje standING">
+<meta property="og:description" content="Planos, visores y listados por oficio y por stand">
+<meta property="og:image" content="https://redberit.github.io/montaje-standing/miniatura.png">
+<meta property="og:url" content="https://redberit.github.io/montaje-standing/">
+<script>
+if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+window.MONTAJE_OFFLINE = async (btn, nota, ficheros) => {
+  const todos = [...ficheros, ...["https://cdn.jsdelivr.net/npm/three@0.167.0/build/three.module.js", "https://cdn.jsdelivr.net/npm/three@0.167.0/examples/jsm/controls/OrbitControls.js"]]; let n = 0, mal = 0; btn.disabled = true;
+  try {
+    const c = await caches.open('montaje-ficheros');
+    for (const f of todos) {
+      let ok = false;
+      for (let i = 0; i < 3 && !ok; i++) { try { const r = await fetch(f, { cache: 'reload' }); if (!r.ok) throw 0; await c.put(f, r); ok = true; } catch (_) { await new Promise(x => setTimeout(x, 800)); } }
+      if (!ok) mal++;
+      n++; nota.textContent = `Guardando ${n} de ${todos.length}…`;
+    }
+    nota.textContent = mal ? `Guardados ${n - mal} de ${todos.length}. Vuelve a pulsar con mejor cobertura.` : `Todo guardado (${todos.length} ficheros): ya funciona sin cobertura.`;
+  } catch (_) { nota.textContent = 'Este navegador no deja guardar. Ábrela desde el icono de la pantalla de inicio.'; }
+  btn.disabled = false;
+};
+</script>
+
+<link rel="artifact-thumbnail" href="miniatura.png">
+<meta name="claude:search" content="App de montaje de stands para compartir por enlace: portada por ferias y, en cada feria, la información de cada stand separada por oficio (montaje, pintura, electricidad, rotulación y mobiliario). Muestra planos del montador, visores 3D resaltados por oficio y listados de reparto de mobiliario por pabellón. Pensada para el móvil, con tarjetas grandes y fondo claro u oscuro.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Indie+Flower&display=swap">
+<style>
+:root{--bg:#F5F4F0;--card:#FFFFFF;--ink:#16181B;--mut:#5C5F65;--line:#DEDCD5;--band:#16181B;--bandink:#F5F4F0;--gold:#E6B541;--goldink:#16181B;--soft:#ECEAE3;--amb:#B87400;--warn:#9A3B12;--warnbg:#FBEDE4}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111214;--card:#1A1C1F;--ink:#ECEBE6;--mut:#A3A5AA;--line:#2D3034;--band:#0A0B0C;--bandink:#ECEBE6;--gold:#E6B541;--goldink:#16181B;--soft:#232528;--amb:#F2A93B;--warn:#F2A07A;--warnbg:#2B1D16;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#111214;--card:#1A1C1F;--ink:#ECEBE6;--mut:#A3A5AA;--line:#2D3034;--band:#0A0B0C;--bandink:#ECEBE6;--gold:#E6B541;--goldink:#16181B;--soft:#232528;--amb:#F2A93B;--warn:#F2A07A;--warnbg:#2B1D16;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Montserrat,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit}
+a{color:inherit}
+header{background:var(--band);color:var(--bandink);padding:calc(14px + env(safe-area-inset-top,0px)) 16px 14px;position:sticky;top:0;z-index:5}
+.top{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:12px}
+.logo{font-weight:800;font-size:20px;letter-spacing:-.01em;text-decoration:none;white-space:nowrap}
+.logo i{font-family:"Indie Flower",cursive;font-style:normal;color:var(--gold);font-weight:400;font-size:24px}
+.logo small{font-weight:500;font-size:14px;opacity:.7;margin-left:6px}
+.pc{flex:none;min-width:44px;min-height:44px;border-radius:10px;border:0;background:#2A2C30;color:#fff;font-size:20px;cursor:pointer}
+.logo{flex:none}
+.miga{flex:1 1 0;margin-left:auto;font-size:14px;opacity:.8;text-align:right;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+main{max-width:1100px;margin:0 auto;padding:18px 16px 60px}
+h1{font-size:clamp(26px,6vw,40px);line-height:1.08;margin:6px 0 4px;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:19px;margin:28px 0 10px}
+.sub{color:var(--mut);margin:0 0 14px}
+.nota{font-size:13px;color:var(--mut)}
+.ferias{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px;margin-top:18px}
+.feria{display:flex;flex-direction:column;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-decoration:none;min-height:150px}
+.feria b{font-size:26px;letter-spacing:-.02em}
+.rol b .k{width:14px;height:14px;vertical-align:3px}.rol{border-top:5px solid var(--of)}
+.feria .f{color:var(--mut);font-size:15px}
+.feria .n{margin-top:auto;display:flex;gap:8px;flex-wrap:wrap}
+.pill{display:inline-flex;align-items:center;gap:6px;background:var(--soft);border-radius:999px;padding:4px 10px;font-size:13px;font-weight:600}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 8px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{text-decoration:none;flex:none;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-weight:600;font-size:15px;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.chip[aria-pressed="true"]{background:var(--gold);color:var(--goldink);border-color:var(--gold)}
+.chip:focus-visible,.btn:focus-visible,.hoja:focus-visible,.stand:focus-visible,.feria:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.chips.pab .chip{min-height:38px;font-size:14px;padding:0 13px}
+.lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:12px;margin-top:10px}
+.stand{display:flex;flex-direction:column;gap:4px;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;cursor:pointer;text-decoration:none}
+.stand b{font-size:19px;letter-spacing:-.01em}
+.stand .u{color:var(--mut);font-size:14px;font-weight:600}
+.stand .r{font-size:15px}
+.stand .vac{color:var(--mut);font-style:italic}
+.ficha{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:14px 0}
+.ficha div{background:var(--card);padding:10px 12px}
+.ficha small{display:block;color:var(--mut);font-size:12px;font-weight:600}
+.ficha span{font-weight:700;font-size:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 20px;border-radius:12px;border:0;background:var(--ink);color:var(--bg);font-weight:700;font-size:16px;cursor:pointer;text-decoration:none}
+.btn.sec{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+p:has(> .btn){display:flex;flex-wrap:wrap;gap:10px}
+.capa a.x{display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+.btn small{font-weight:500;opacity:.7;font-size:13px}
+.aviso{background:var(--warnbg);color:var(--warn);border-radius:12px;padding:12px 14px;font-weight:600;margin:12px 0}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;color:var(--mut);font-weight:700;background:var(--soft)}
+td.n,th.n{text-align:right;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+.hojas{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:12px}
+.hoja{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0;overflow:hidden;cursor:pointer;text-align:left}
+.hoja img{display:block;width:100%;aspect-ratio:1.414;object-fit:contain;background:#fff}
+.hoja span{display:block;padding:8px 12px;font-weight:600;font-size:14px}
+.leyenda{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;margin:8px 0}
+.leyenda i{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:6px}
+.capa{position:fixed;inset:0;background:#0A0B0C;z-index:20}
+.capa .flota{position:absolute;top:calc(8px + env(safe-area-inset-top,0px));right:calc(8px + env(safe-area-inset-right,0px));display:flex;gap:8px;z-index:3}
+.capa .x{min-width:44px;min-height:44px;border-radius:12px;border:0;background:rgba(18,20,23,.74);color:#fff;font-size:22px;cursor:pointer;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.capa .tit{position:absolute;top:calc(8px + env(safe-area-inset-top,0px));left:calc(8px + env(safe-area-inset-left,0px));max-width:calc(100% - 130px);z-index:3;pointer-events:none;background:rgba(18,20,23,.74);color:#fff;border-radius:12px;padding:0 12px;min-height:44px;display:flex;align-items:center;font-weight:700;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.capa .tit small{font-weight:500;opacity:.8;margin-left:8px;transition:opacity .6s}
+.capa iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#8a8a88}
+.capa .lienzo{position:absolute;inset:0;overflow:hidden;background:#fff;touch-action:none;cursor:grab}
+.capa .lienzo img{position:absolute;left:0;top:0;transform-origin:0 0;max-width:none;user-select:none;-webkit-user-select:none;-webkit-user-drag:none}
+.ver{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--gold);border-radius:12px;padding:14px 16px;margin:16px 0 4px;text-decoration:none}
+.ver b{font-size:18px}.ver span{color:var(--mut);font-size:14px}.ver em{font-style:normal;margin-left:auto;font-weight:700;font-size:14px;white-space:nowrap}
+.nuevo{display:inline-block;background:var(--gold);color:var(--goldink);border-radius:999px;padding:2px 9px;font-size:12px;font-weight:700;width:fit-content}
+.version{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 16px 12px;margin:12px 0}
+.version h3{font-size:16px;margin:10px 0 4px}.version h3 small{color:var(--mut);font-weight:500;margin-left:8px}
+.version ul{margin:4px 0 8px;padding-left:0;list-style:none}.version li{padding:3px 0 3px 20px;position:relative;font-size:15px}
+.version li::before{content:"";position:absolute;left:2px;top:.6em;width:10px;height:10px;border-radius:50%;background:var(--of)}
+.version .st{font-weight:700;margin-top:8px;display:block}
+.busca{position:relative;margin:4px 0 6px}
+.busca input{width:100%;min-height:50px;font:inherit;font-size:16px;padding:0 16px 0 46px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.busca input:focus-visible{outline:3px solid var(--gold);outline-offset:1px}
+.busca svg{position:absolute;left:15px;top:50%;transform:translateY(-50%);width:20px;height:20px;stroke:var(--mut);fill:none;stroke-width:2.2;pointer-events:none}
+.res-n{color:var(--mut);font-size:14px;margin:8px 0 0}
+.of-montaje{--of:var(--ink)}.of-pintura{--of:#2F6F62}.of-electricidad{--of:var(--amb)}.of-rotulacion{--of:#7A3E9D}.of-mobiliario{--of:#3D5A80}
+.k{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--of)}
+@media (max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:7.5em}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7em;color:var(--mut);font-size:12px;font-weight:700}.stack td.n{text-align:left}}
+@media (prefers-reduced-motion:no-preference){.stand,.feria,.hoja{transition:transform .12s}.stand:active,.feria:active,.hoja:active{transform:scale(.985)}}
+</style>
+</head>
+<body>
+<header><div class="top"><a class="logo" href="#">stand<i>ing</i><small>montaje</small></a><div class="miga" id="miga"></div><button class="pc" id="pc" hidden aria-label="Pantalla completa" title="Pantalla completa">⛶</button></div></header>
+<main id="app"><p class="sub">Cargando los stands…</p></main>
+<div id="capa" class="capa" hidden></div>
+<script>
+{
+const OF = [['montaje','Montaje'],['pintura','Pintura'],['electricidad','Electricidad'],['rotulacion','Rotulación'],['mobiliario','Mobiliario']];
+const MES = ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+const app = document.getElementById('app'), miga = document.getElementById('miga'), capa = document.getElementById('capa');
+let D = null, pabSel = {};
+const esc = t => String(t ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const num = n => n == null ? '' : String(+(+n).toFixed(2)).replace('.', ',');
+const fecha = (a, b) => { const x = a.split('-'), y = b.split('-'); return x[1] === y[1] ? `${+x[2]}–${+y[2]} ${MES[+x[1]-1]} ${x[0]}` : `${+x[2]} ${MES[+x[1]-1]} – ${+y[2]} ${MES[+y[1]-1]} ${x[0]}`; };
+const feria = id => D.ferias.find(f => f.id === id);
+const stands = f => D.stands.filter(s => s.feria === f);
+const pabs = f => [...new Set(stands(f).map(s => s.pab))].sort();
+const medida = s => `${num(s.ancho)} × ${num(s.fondo)} m`;
+const MODELO = {eco:'ECO', madera:'1D madera', 'diseño':'Diseño', retroiluminado:'1F retroiluminado', geotextil:'Geotextil'};
+
+const VER = () => D.control || { version: 0, fecha: D.generado, versiones: [] };
+const fechaHora = f => { const [d, h] = f.split(' '), x = d.split('-'); return `${+x[2]} ${MES[+x[1]-1]} ${x[0]}${h ? ', ' + h : ''}`; };
+const fCorta = iso => iso ? `${iso.slice(8, 10)}/${iso.slice(5, 7)}` : '—';
+function ultimoCambio(id) { for (const v of VER().versiones) if (v.cambios.some(c => c.id === id)) return v; return null; }
+function badge(id) { const v = ultimoCambio(id); return v && v.n > 1 && v.n === VER().version ? `<span class="nuevo">Cambió en la versión ${v.n}</span>` : ''; }
+function bandaVersion() { const V = VER(), u = V.versiones[0]; return `<a class="ver" href="#control"><b>Versión ${V.version}</b><span>${fechaHora(V.fecha)}${u ? ' · ' + u.cambios.length + ' cambios' : ''}</span><em>Control de cambios →</em></a>`; }
+let ferCtl = '';
+
+function vControl() {
+  miga.textContent = 'Control de cambios';
+  const V = VER(), ok = c => !ferCtl || c.feria === ferCtl;
+  let h = `<p class="sub" style="margin:0"><a href="#">← Ferias</a></p><h1>Control de cambios</h1><p class="sub">Versión ${V.version} · ${fechaHora(V.fecha)}. Cada vez que cambia un plano, el visor, la rotulación, la electricidad o el mobiliario en el ERP, sale aquí una versión nueva.</p>
+  <div class="chips" role="group" aria-label="Feria"><button class="chip" data-fc="" aria-pressed="${!ferCtl}">Todas</button>${D.ferias.map(f => `<button class="chip" data-fc="${f.id}" aria-pressed="${ferCtl === f.id}">${esc(f.nombre)}</button>`).join('')}</div>
+  <h2>Estado de la documentación</h2><table class="stack"><thead><tr><th>Stand</th><th>Planos</th><th>Visor 3D</th><th>Rotulación</th><th>Último cambio</th></tr></thead><tbody>${D.stands.filter(ok).map(s => {
+    const fs = s.hojas.map(x => x.fecha).filter(Boolean).sort(), p16 = s.hojas.length === 1 && s.hojas[0].titulo === 'Plano 16 firmado', u = ultimoCambio(s.id);
+    return `<tr><td data-l="Stand"><a href="#${s.id}-montaje"><b>${esc(s.marca)}</b></a><br><span class="nota">${esc(feria(s.feria).nombre)} · Pab. ${esc(s.pab.replace('P', ''))} · ${esc(s.ubic)}</span></td>
+      <td data-l="Planos">${p16 ? 'Solo plano 16 firmado' : s.hojas.length + ' hojas del montador'} · ${fCorta(fs[fs.length - 1])}</td><td data-l="Visor 3D">${s.visor_fecha ? 'Del ' + fCorta(s.visor_fecha) : 'Sin visor'}</td>
+      <td data-l="Rotulación">${s.rot.length ? s.rot.length + ' piezas OK' : 'Nada en imprenta'}</td><td data-l="Último cambio">${u ? 'Versión ' + u.n + ' · ' + fechaHora(u.fecha) : '—'}</td></tr>`; }).join('')}</tbody></table>
+  <h2>Versiones</h2>`;
+  for (const v of V.versiones) {
+    const cs = v.cambios.filter(ok); if (!cs.length) continue;
+    const grupos = {}; cs.forEach(c => (grupos[c.marca ? c.feria + '|' + c.marca : '|General'] ||= []).push(c));
+    h += `<div class="version"><h3>Versión ${v.n}<small>${fechaHora(v.fecha)} · ${cs.length} cambios</small></h3>${Object.entries(grupos).map(([k, l]) => { const [f, m] = k.split('|'), id = l[0].id;
+      return `<span class="st">${id ? `<a href="#${id}-${l[0].oficio}">${esc(m)}</a>` : esc(m)}${f ? ' <span class="nota">· ' + esc(feria(f)?.nombre || f) + '</span>' : ''}</span><ul>${l.map(c => `<li class="of-${c.oficio}">${esc(c.texto)}</li>`).join('')}</ul>`; }).join('')}</div>`;
+  }
+  app.innerHTML = h;
+  app.querySelectorAll('[data-fc]').forEach(b => b.onclick = () => { ferCtl = b.dataset.fc; vControl(); });
+}
+
+const norm = t => String(t ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+let qTxt = '', INDICE = null;
+function indice() {
+  if (INDICE) return INDICE;
+  const fer = id => feria(id)?.nombre || id, txt = l => l.map(x => x.concepto).join(' ');
+  INDICE = D.stands.map(s => ({ s, t: norm([s.marca, s.ubic, s.pab, 'pab ' + s.pab.replace('P', ''), 'pabellon ' + s.pab.replace('P', ''), fer(s.feria), MODELO[s.modelo] || s.modelo,
+    s.moqueta, s.pintura, txt(s.est), txt(s.ele), txt(s.acab), s.rot.map(r => r.pieza + ' ' + r.material).join(' '), txt(mob(s))].join(' ')) }));
+  const dentro = new Set(D.stands.map(s => s.feria + '|' + s.marca)), solo = {};
+  for (const r of D.reparto) { const k = r.feria + '|' + r.marca; if (dentro.has(k)) continue; (solo[k] ||= { r, c: [] }).c.push(r.concepto); }
+  for (const { r, c } of Object.values(solo)) INDICE.push({ m: r, t: norm([r.marca, r.ubic, r.pab, 'pab ' + r.pab.replace('P', ''), 'pabellon ' + r.pab.replace('P', ''), fer(r.feria), c.join(' ')].join(' ')) });
+  return INDICE;
+}
+function buscar(q, of) {
+  const ps = norm(q).split(/\s+/).filter(Boolean), hs = indice().filter(x => ps.every(p => x.t.includes(p))).slice(0, 40);
+  if (!hs.length) return `<p class="res-n">Nada coincide con «${esc(q)}».</p>`;
+  return `<p class="res-n">${hs.length === 40 ? 'Las 40 primeras' : hs.length + (hs.length === 1 ? ' resultado' : ' resultados')}</p><div class="lista">${hs.map(x => {
+    if (x.s) { const s = x.s, o = of || 'montaje', r = resumen(s, o);
+      return `<a class="stand" href="#${s.id}-${o}">${badge(s.id)}<span class="u">${esc(feria(s.feria).nombre)} · Pab. ${esc(s.pab.replace('P', ''))} · ${esc(s.ubic)}</span><b>${esc(s.marca)}</b><span class="r ${r ? '' : 'vac'}">${esc(r || 'Nada de este oficio en el ERP')}</span></a>`; }
+    const m = x.m; return `<a class="stand" href="#${m.feria}-mobiliario" data-pabir="${esc(m.feria)}|${esc(m.pab)}"><span class="u">${esc(feria(m.feria).nombre)} · Pab. ${esc(m.pab.replace('P', ''))} · ${esc(m.ubic)}</span><b>${esc(m.marca)}</b><span class="r vac">Solo en el reparto de mobiliario</span></a>`;
+  }).join('')}</div>`;
+}
+function conBuscador(of) {
+  const cuerpo = document.createElement('div'); while (app.firstChild) cuerpo.appendChild(app.firstChild);
+  app.innerHTML = `<div class="busca"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" enterkeyhint="search" autocomplete="off" placeholder="Buscar stand, pabellón, TV, lona…" aria-label="Buscar"></div><div id="res" hidden></div>`;
+  app.appendChild(cuerpo);
+  const q = document.getElementById('q'), res = document.getElementById('res');
+  const pinta = () => { qTxt = q.value; const v = qTxt.trim(); res.hidden = !v; cuerpo.hidden = !!v; res.innerHTML = v ? buscar(v, of) : ''; };
+  q.value = qTxt; q.addEventListener('input', pinta); pinta();
+  res.addEventListener('click', e => { const a = e.target.closest('a'); if (!a) return; if (a.dataset.pabir) { const [f, p] = a.dataset.pabir.split('|'); pabSel[f] = p; } qTxt = ''; });
+}
+
+function mob(s) { return D.reparto.filter(r => r.feria === s.feria && r.marca === s.marca); }
+
+function resumen(s, of) {
+  if (of === 'montaje') return `${MODELO[s.modelo] || s.modelo || ''} · ${medida(s)}${s.altura ? ' · ' + num(s.altura) + ' m de alto' : ''}`;
+  if (of === 'pintura') { const t = [s.pintura && 'Color: ' + s.pintura, ...s.acab.map(a => `${num(a.uds)} × ${a.concepto}`)].filter(Boolean); return t.length ? t.join(' · ') : null; }
+  if (of === 'electricidad') return s.ele.length ? s.ele.filter(e => !/Suministro/.test(e.concepto)).map(e => `${num(e.uds)} × ${e.concepto}`).join(' · ') : null;
+  if (of === 'rotulacion') return s.rot.length ? `${s.rot.length} piezas listas para montar` : null;
+  if (of === 'mobiliario') { const m = mob(s); return m.length ? m.map(r => `${num(r.uds)} × ${r.concepto}`).join(' · ') : null; }
+}
+
+const DESC = { montaje: 'Planos del montador, visor 3D y material de estructura', pintura: 'Qué se pinta y en qué color, resaltado en el visor',
+  electricidad: 'Cuadro, enchufes, focos y TV, con sus cotas', rotulacion: 'Piezas en imprenta, medida, material y dónde va cada una',
+  mobiliario: 'Listado de reparto por pabellón y por stand' };
+const conOficio = (of, f) => D.stands.filter(s => (!f || s.feria === f) && resumen(s, of));
+let ferRol = '';
+
+function portada() {
+  miga.textContent = '';
+  app.innerHTML = `<h1>Montaje de stands</h1><p class="sub">Elige tu oficio. Solo sale lo que está confirmado: plano firmado y artes en imprenta.</p>${bandaVersion()}
+  <div class="ferias">${OF.map(([k, t]) => { const n = k === 'mobiliario' ? new Set(D.reparto.map(r => r.feria + r.marca)).size : conOficio(k).length;
+    return `<a class="feria rol of-${k}" href="#${k}"><b><span class="k"></span> ${t}</b><span class="f">${DESC[k]}</span>
+    <span class="n"><span class="pill">${n} ${n === 1 ? 'stand' : 'stands'}</span><span class="pill">${D.ferias.map(f => esc(f.nombre)).join(' · ')}</span></span></a>`; }).join('')}</div>
+  <h2>Ferias</h2><div class="lista">${D.ferias.map(f => `<a class="stand" href="#${f.id}"><b>${esc(f.nombre)} ${f.anyo}</b><span class="u">${fecha(f.inicio, f.fin)} · ${stands(f.id).length} stands · ${pabs(f.id).map(p => esc(p)).join(' · ')}</span></a>`).join('')}</div>
+  ${window.MONTAJE_OFFLINE ? '<h2>Sin cobertura</h2><p><button class="btn sec" id="guardar">Guardar todo en el móvil</button></p><p class="nota" id="guardar-n">Planos y visores quedan en el teléfono para el pabellón.</p>' : ''}
+  <p class="nota" style="margin-top:22px">Previo: siete stands de prueba. El mobiliario lista todos los stands con el plano firmado.</p>`;
+  conBuscador(null);
+}
+
+function vRol(of) {
+  const t = OF.find(o => o[0] === of)[1]; miga.textContent = t;
+  let h = `<p class="sub" style="margin:0"><a href="#">← Oficios</a></p><h1 class="of-${of}"><span class="k" style="width:16px;height:16px;vertical-align:4px"></span> ${t}</h1><p class="sub">${DESC[of]}</p>
+    <div class="chips" role="group" aria-label="Feria"><button class="chip" data-fr="" aria-pressed="${!ferRol}">Todas las ferias</button>${D.ferias.map(f => `<button class="chip" data-fr="${f.id}" aria-pressed="${ferRol === f.id}">${esc(f.nombre)}</button>`).join('')}</div>`;
+  for (const f of D.ferias.filter(f => !ferRol || f.id === ferRol)) {
+    h += `<h2>${esc(f.nombre)} ${f.anyo} <span class="nota">· ${fecha(f.inicio, f.fin)}</span></h2>`;
+    if (of === 'mobiliario') {
+      const n = new Set(D.reparto.filter(r => r.feria === f.id).map(r => r.marca)).size;
+      h += `<div class="lista"><a class="stand" href="#${f.id}-mobiliario"><b>Reparto de ${esc(f.nombre)}</b><span class="r">${n} ${n === 1 ? 'stand' : 'stands'} · total a cargar y reparto por pabellón</span></a></div>`;
+      continue;
+    }
+    const ls = stands(f.id);
+    h += `<div class="lista">${ls.map(s => { const r = resumen(s, of); return `<a class="stand" href="#${s.id}-${of}">${badge(s.id)}<span class="u">Pab. ${esc(s.pab.replace('P', ''))} · ${esc(s.ubic)}</span><b>${esc(s.marca)}</b><span class="r ${r ? '' : 'vac'}">${esc(r || 'Nada de este oficio en el ERP')}</span></a>`; }).join('')}</div>`;
+  }
+  app.innerHTML = h;
+  app.querySelectorAll('[data-fr]').forEach(b => b.onclick = () => { ferRol = b.dataset.fr; vRol(of); });
+  conBuscador(of);
+}
+
+function chipsOficio(base, of) {
+  return `<div class="chips" role="group" aria-label="Oficio">${OF.map(([k, t]) => `<a class="chip of-${k}" href="#${base}-${k}" aria-pressed="${k === of}"><span class="k"></span>${t}</a>`).join('')}</div>`;
+}
+
+function vFeria(fid, of) {
+  const f = feria(fid); miga.textContent = `${f.nombre} ${f.anyo}`;
+  const ps = of === 'mobiliario' ? [...new Set(D.reparto.filter(r => r.feria === fid).map(r => r.pab))].sort() : pabs(fid);
+  const sel = pabSel[fid] || '';
+  let h = `<h1>${esc(f.nombre)} ${f.anyo}</h1><p class="sub">${fecha(f.inicio, f.fin)}</p>${chipsOficio(fid, of)}
+    <div class="chips pab" role="group" aria-label="Pabellón"><button class="chip" data-pab="" aria-pressed="${!sel}">Todos</button>${ps.map(p => `<button class="chip" data-pab="${esc(p)}" aria-pressed="${sel === p}">Pab. ${esc(p.replace('P', ''))}</button>`).join('')}</div>`;
+  if (of === 'mobiliario') h += reparto(fid, sel);
+  else {
+    const ls = stands(fid).filter(s => !sel || s.pab === sel);
+    h += `<div class="lista">${ls.map(s => { const r = resumen(s, of); return `<a class="stand" href="#${s.id}-${of}">${badge(s.id)}<span class="u">Pab. ${esc(s.pab.replace('P', ''))} · ${esc(s.ubic)}</span><b>${esc(s.marca)}</b><span class="r ${r ? '' : 'vac'}">${esc(r || 'Nada de este oficio en el ERP')}</span></a>`; }).join('')}</div>`;
+  }
+  app.innerHTML = h;
+  app.querySelectorAll('[data-pab]').forEach(b => b.onclick = () => { pabSel[fid] = b.dataset.pab; vFeria(fid, of); });
+  conBuscador(of);
+}
+
+function reparto(fid, sel) {
+  const rs = D.reparto.filter(r => r.feria === fid && (!sel || r.pab === sel));
+  if (!rs.length) return `<p class="sub">No hay mobiliario apuntado en el ERP para estos stands.</p>`;
+  const tot = {}; rs.forEach(r => tot[r.concepto] = (tot[r.concepto] || 0) + r.uds);
+  const porPab = {}; rs.forEach(r => ((porPab[r.pab] ||= {})[r.marca] ||= { ubic: r.ubic, items: [] }).items.push(r));
+  let h = `<h2>A cargar${sel ? ' · Pab. ' + esc(sel.replace('P', '')) : ' · toda la feria'}</h2><table><thead><tr><th>Pieza</th><th class="n">Uds</th></tr></thead><tbody>${Object.entries(tot).sort((a, b) => b[1] - a[1]).map(([c, n]) => `<tr><td>${esc(c)}</td><td class="n"><b>${num(n)}</b></td></tr>`).join('')}</tbody></table>`;
+  for (const p of Object.keys(porPab).sort()) {
+    const ms = Object.entries(porPab[p]).sort((a, b) => a[1].ubic.localeCompare(b[1].ubic, 'es', { numeric: true }));
+    h += `<h2>Pabellón ${esc(p.replace('P', ''))} · reparto por stand</h2><table class="stack"><thead><tr><th>Stand</th><th>Ubicación</th><th>Lleva</th></tr></thead><tbody>${ms.map(([m, v]) => `<tr><td data-l="Stand"><b>${esc(m)}</b></td><td data-l="Ubicación">${esc(v.ubic)}</td><td data-l="Lleva">${v.items.map(i => `${num(i.uds)} × ${esc(i.concepto)}`).join('<br>')}</td></tr>`).join('')}</tbody></table>`;
+  }
+  return h;
+}
+
+const LEY = {
+  pintura: [['#F4F3F0', 'En color: se pinta'], ['#4E4E4C', 'Gris: rotulado o no se pinta']],
+  rotulacion: [['#E6B541', 'Con su arte: se rotula'], ['#8E8E8C', 'Gris: el resto']],
+  electricidad: [['#FFB01F', 'Ámbar: focos'], ['#2F7BFF', 'Azul: TV (enchufe detrás)'], ['#8E8E8C', 'Gris: el resto']],
+  montaje: []
+};
+
+function bloqueVisor(s, of) {
+  const v = s.visor[of === 'mobiliario' ? 'montaje' : of];
+  if (!v) return `<p class="nota">Este stand aún no tiene visor 3D: vale el plano firmado.</p>`;
+  return `<p><button class="btn" data-visor="${esc(v.f)}" data-of="${of}">Abrir el visor 3D <small>${num(v.kb / 1024)} MB</small></button>${PC ? ` <button class="btn sec" data-visor="${esc(v.f)}" data-of="${of}" data-pc="1">⛶ Pantalla completa</button>` : ''}</p>${LEY[of]?.length ? `<div class="leyenda">${LEY[of].map(([c, t]) => `<span><i style="background:${c}"></i>${t}</span>`).join('')}</div>` : ''}`;
+}
+
+function bloqueHojas(s, ofs) {
+  const hs = s.hojas.filter(h => ofs.includes(h.oficio));
+  if (!hs.length) return '';
+  return `<h2>Planos</h2><div class="hojas">${hs.map(h => `<button class="hoja" data-hoja="${esc(h.f)}" data-t="${esc(h.titulo)}"><img loading="lazy" src="${esc(h.f)}" alt="${esc(h.titulo)}"><span>${esc(h.titulo)}${h.fecha ? ' <span class="nota">· ' + fCorta(h.fecha) + '</span>' : ''}</span></button>`).join('')}</div>`;
+}
+
+function tabla(filas, cab) { return `<table><thead><tr>${cab.map((c, i) => `<th${i === cab.length - 1 ? ' class="n"' : ''}>${c}</th>`).join('')}</tr></thead><tbody>${filas.join('')}</tbody></table>`; }
+
+function vStand(s, of) {
+  const f = feria(s.feria); miga.textContent = `${f.nombre} ${f.anyo} · ${s.marca}`;
+  let h = `<p class="sub" style="margin:0"><a href="#${of}">← ${esc(OF.find(o => o[0] === of)[1])}</a> · <a href="#${s.feria}-${of}">${esc(f.nombre)} ${f.anyo}</a></p><h1>${esc(s.marca)}</h1><p class="sub">Pabellón ${esc(s.pab.replace('P', ''))} · ${esc(s.ubic)} · ${medida(s)}</p>${badge(s.id)}${chipsOficio(s.id, of)}`;
+  h += s.avisos.map(a => `<div class="aviso">⚠ ${esc(a)}</div>`).join('');
+  if (of === 'montaje') {
+    h += `<div class="ficha"><div><small>Modelo</small><span>${esc(MODELO[s.modelo] || s.modelo || '—')}</span></div><div><small>Medidas</small><span>${medida(s)}</span></div>
+      <div><small>Altura</small><span>${s.altura ? num(s.altura) + ' m' : '—'}</span></div><div><small>Paredes</small><span>${esc(s.muros || '—')}</span></div>
+      <div><small>Moqueta</small><span>${esc(s.moqueta || '—')}</span></div></div>`;
+    h += bloqueVisor(s, of);
+    if (s.est.length) h += `<h2>Material de estructura</h2>` + tabla(s.est.map(e => `<tr><td>${esc(e.concepto)}</td><td class="n">${num(e.uds)}</td></tr>`), ['Pieza', 'Uds']);
+    h += bloqueHojas(s, ['portada', 'montaje']);
+  } else if (of === 'pintura') {
+    h += `<div class="ficha"><div><small>Color</small><span>${esc(s.pintura || 'Sin color en el ERP')}</span></div></div>`;
+    if (s.acab.length) h += tabla(s.acab.map(e => `<tr><td>${esc(e.concepto)}</td><td class="n">${num(e.uds)}</td></tr>`), ['Qué se pinta', 'Uds']);
+    h += `<p class="nota">Lo rotulado no se pinta. Las tapas de los extremos van en el color de la tabla.</p>` + bloqueVisor(s, of) + bloqueHojas(s, ['pintura']);
+  } else if (of === 'electricidad') {
+    h += `<div class="ficha"><div><small>Horario</small><span>${esc(s.horario === 'certamen' ? 'De certamen' : s.horario || '—')}</span></div></div>`;
+    h += s.ele.length ? tabla(s.ele.map(e => `<tr><td>${esc(e.concepto)}</td><td class="n">${num(e.uds)}</td></tr>`), ['Material', 'Uds']) : `<p class="sub">Sin electricidad apuntada en el ERP.</p>`;
+    h += bloqueVisor(s, of) + bloqueHojas(s, ['electricidad']);
+  } else if (of === 'rotulacion') {
+    h += s.rot.length ? `<table class="stack"><thead><tr><th>Nº</th><th>Pieza</th><th>Material</th><th class="n">Medida (cm)</th></tr></thead><tbody>${s.rot.map((r, i) => `<tr><td data-l="Nº"><b>${i + 1}</b></td><td data-l="Pieza">${esc(r.pieza)}</td><td data-l="Material">${esc(r.material)}</td><td data-l="Medida" class="n">${num(r.w)} × ${num(r.h)}</td></tr>`).join('')}</tbody></table>` : `<p class="sub">Ninguna pieza en imprenta todavía.</p>`;
+    h += bloqueVisor(s, of) + bloqueHojas(s, ['rotulacion']);
+  } else {
+    const m = mob(s);
+    h += m.length ? tabla(m.map(r => `<tr><td>${esc(r.concepto)}</td><td class="n">${num(r.uds)}</td></tr>`), ['Pieza', 'Uds']) : `<p class="sub">Sin mobiliario apuntado en el ERP.</p>`;
+  }
+  app.innerHTML = h;
+}
+
+// ⛶: pantalla completa de verdad solo donde el navegador la deja (ordenador); en el iPhone no sale
+function aparte(f) { return PC ? '<button class="x pcv" aria-label="Pantalla completa" title="Pantalla completa">⛶</button>' : ''; }   // claude.ai no deja abrir los ficheros en otra pestaña (iPhone, 29-dic: «Este archivo no se puede abrir aquí»)
+// visor de planos: la hoja entera al abrir; pellizco o rueda para ampliar, arrastre para mover, doble toque alterna entera ↔ ×2,5
+function lienzo(c) {
+  const im = c.querySelector('img'), P = new Map(); let s = 1, x = 0, y = 0, fit = 1, ult = 0, prev = null;
+  const pinta = () => { im.style.transform = `translate(${x}px,${y}px) scale(${s})`; };
+  const ajusta = () => { if (!im.naturalWidth) return; const W = c.clientWidth, H = c.clientHeight; im.style.width = im.naturalWidth + 'px';
+    fit = Math.min(W / im.naturalWidth, H / im.naturalHeight); s = fit; x = (W - im.naturalWidth * s) / 2; y = (H - im.naturalHeight * s) / 2; pinta(); };
+  const lim = () => { const W = c.clientWidth, H = c.clientHeight, w = im.naturalWidth * s, h = im.naturalHeight * s;
+    x = w <= W ? (W - w) / 2 : Math.min(0, Math.max(W - w, x)); y = h <= H ? (H - h) / 2 : Math.min(0, Math.max(H - h, y)); };
+  const zoom = (k, px, py) => { const n = Math.min(fit * 8, Math.max(fit, s * k)); x = px - (px - x) * n / s; y = py - (py - y) * n / s; s = n; lim(); pinta(); };
+  const rel = e => { const r = c.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
+  const estado = () => { const p = [...P.values()]; return p.length > 1 ? { m: [(p[0][0] + p[1][0]) / 2, (p[0][1] + p[1][1]) / 2], d: Math.hypot(p[0][0] - p[1][0], p[0][1] - p[1][1]) } : { m: p[0], d: 0 }; };
+  c.addEventListener('pointerdown', e => { c.setPointerCapture(e.pointerId); P.set(e.pointerId, rel(e)); prev = estado();
+    if (P.size === 1) { const t = Date.now(); if (t - ult < 300) { const [px, py] = rel(e); zoom(s > fit * 1.2 ? fit / s : 2.5, px, py); } ult = t; } });
+  c.addEventListener('pointermove', e => { if (!P.has(e.pointerId)) return; P.set(e.pointerId, rel(e)); const a = estado();
+    if (prev && a.d && prev.d) zoom(a.d / prev.d, a.m[0], a.m[1]);
+    if (prev) { x += a.m[0] - prev.m[0]; y += a.m[1] - prev.m[1]; lim(); pinta(); } prev = a; });
+  const fin = e => { P.delete(e.pointerId); prev = P.size ? estado() : null; };
+  c.addEventListener('pointerup', fin); c.addEventListener('pointercancel', fin);
+  c.addEventListener('wheel', e => { e.preventDefault(); const [px, py] = rel(e); zoom(Math.exp(-e.deltaY / 300), px, py); }, { passive: false });
+  im.complete ? ajusta() : im.addEventListener('load', ajusta);
+  new ResizeObserver(ajusta).observe(c);
+}
+function abrir(html) { capa.innerHTML = html; capa.hidden = false; document.body.style.overflow = 'hidden'; capa.querySelector('.x').focus(); }
+function cerrar() { if (document.fullscreenElement === capa) document.exitFullscreen().catch(() => {}); capa.hidden = true; capa.innerHTML = ''; document.body.style.overflow = ''; }
+
+app.addEventListener('click', e => {
+  if (e.target.closest('#guardar')) { const fs = ['datos.json', ...D.stands.flatMap(s => [...s.hojas.map(h => h.f), ...Object.values(s.visor).map(v => v.f)])];
+    window.MONTAJE_OFFLINE(e.target.closest('#guardar'), document.getElementById('guardar-n'), [...new Set(fs)]); return; }
+  const v = e.target.closest('[data-visor]'), hj = e.target.closest('[data-hoja]');
+  if (v) { const of = v.dataset.of; abrir(`<iframe src="${esc(v.dataset.visor)}" title="Visor 3D"></iframe><div class="tit">Visor · ${esc(OF.find(o => o[0] === of)?.[1] || '')}<small>arrastra para girar · dos dedos para mover</small></div><div class="flota">${aparte(v.dataset.visor)}<button class="x" aria-label="Cerrar">×</button></div>`); if (v.dataset.pc) completa(capa); }
+  if (hj) { abrir(`<div class="lienzo"><img src="${esc(hj.dataset.hoja)}" alt="${esc(hj.dataset.t)}" draggable="false"></div><div class="tit">${esc(hj.dataset.t)}<small>pellizca o doble toque para ampliar</small></div><div class="flota">${aparte(hj.dataset.hoja)}<button class="x" aria-label="Cerrar">×</button></div>`);
+    lienzo(capa.querySelector('.lienzo')); }
+  if (v || hj) setTimeout(() => { const t = capa.querySelector('.tit small'); if (t) t.style.opacity = 0; }, 2800);
+});
+const PC = !!document.fullscreenEnabled;
+function completa(el) { if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); else el.requestFullscreen?.().catch(() => {}); }
+const bpc = document.getElementById('pc'); bpc.hidden = !PC; bpc.onclick = () => completa(document.documentElement);
+capa.addEventListener('click', e => { if (e.target.closest('.ap')) return; if (e.target.closest('.pcv')) return completa(capa); if (e.target.closest('.x')) cerrar(); });
+addEventListener('keydown', e => { if (e.key === 'Escape' && !capa.hidden) cerrar(); });
+
+function ruta() {
+  cerrar(); scrollTo(0, 0);
+  const h = location.hash.slice(1);
+  if (!h) return portada();
+  if (h === 'control') return vControl();
+  if (OF.some(o => o[0] === h)) return vRol(h);
+  const of = OF.map(o => o[0]).find(k => h.endsWith('-' + k)) || 'montaje';
+  const base = h.endsWith('-' + of) ? h.slice(0, -of.length - 1) : h;
+  const s = D.stands.find(x => x.id === base);
+  if (s) return vStand(s, of);
+  if (feria(base)) return vFeria(base, of);
+  portada();
+}
+
+fetch('datos.json').then(r => r.json()).then(d => { D = d; ruta(); addEventListener('hashchange', ruta); })
+  .catch(() => { app.innerHTML = '<p class="aviso">No se han podido cargar los datos. Vuelve a abrir el enlace.</p>'; });
+}
+</script>
+</body>
+</html>

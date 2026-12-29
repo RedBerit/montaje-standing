@@ -1,0 +1,3318 @@
+{
+"generado": "2026-12-29 04:20",
+"ferias": [
+{
+"id": "enomaq27",
+"nombre": "ENOMAQ",
+"inicio": "2027-01-26",
+"fin": "2027-01-28",
+"anyo": "2027"
+},
+{
+"id": "smagua27",
+"nombre": "SMAGUA",
+"inicio": "2027-02-16",
+"fin": "2027-02-18",
+"anyo": "2027"
+},
+{
+"id": "city360",
+"nombre": "CITY 360",
+"inicio": "2027-02-17",
+"fin": "2027-02-18",
+"anyo": "2027"
+}
+],
+"stands": [
+{
+"id": "enomaq27-donaldson",
+"feria": "enomaq27",
+"marca": "DONALDSON",
+"pab": "P4",
+"ubic": "C 9-11",
+"modelo": "madera",
+"ancho": 6.5,
+"fondo": 6.0,
+"altura": 2.8,
+"muros": "O",
+"cuadro": "O",
+"moqueta": "gris antracita",
+"pintura": "blanco",
+"horario": "certamen",
+"hojas": [
+{
+"f": "planos/enomaq27-donaldson-01.jpg",
+"oficio": "portada",
+"titulo": "Portada",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-donaldson-02.jpg",
+"oficio": "montaje",
+"titulo": "Muros, moqueta y almacén",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-donaldson-03.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · fondo",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-donaldson-04.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · costado sur",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-donaldson-05.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · costado norte",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-donaldson-06.jpg",
+"oficio": "electricidad",
+"titulo": "Electricidad",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-donaldson-07.jpg",
+"oficio": "electricidad",
+"titulo": "Electricidad · alzado de la tv",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-donaldson-08.jpg",
+"oficio": "rotulacion",
+"titulo": "Rotulación",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+}
+],
+"visor": {
+"montaje": {
+"f": "visores/enomaq27-donaldson-montaje.html",
+"kb": 2267
+},
+"pintura": {
+"f": "visores/enomaq27-donaldson-pintura.html",
+"kb": 1065
+},
+"rotulacion": {
+"f": "visores/enomaq27-donaldson-rotulacion.html",
+"kb": 1343
+},
+"electricidad": {
+"f": "visores/enomaq27-donaldson-electricidad.html",
+"kb": 1064
+}
+},
+"rot": [
+{
+"pieza": "Almacen cara de la puerta",
+"w": 100.0,
+"h": 280.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta"
+},
+{
+"pieza": "Almacen derecha",
+"w": 100.0,
+"h": 280.0,
+"material": "Lona frontlit",
+"estado": "ok imprenta"
+},
+{
+"pieza": "Almacen frente",
+"w": 202.0,
+"h": 280.0,
+"material": "Lona frontlit",
+"estado": "ok imprenta"
+},
+{
+"pieza": "Mostrador",
+"w": 100.0,
+"h": 100.0,
+"material": "Vinilo micropunto",
+"estado": "ok imprenta"
+},
+{
+"pieza": "Lateral derecha",
+"w": 199.0,
+"h": 280.0,
+"material": "Lona frontlit",
+"estado": "ok imprenta"
+},
+{
+"pieza": "Lateral izquierda",
+"w": 199.0,
+"h": 280.0,
+"material": "Lona frontlit",
+"estado": "ok imprenta"
+}
+],
+"est": [
+{
+"concepto": "Almacén 2 × 1 m",
+"uds": 1.0
+},
+{
+"concepto": "Moqueta gris antracita",
+"uds": 39.0
+},
+{
+"concepto": "Plancha 100 cm",
+"uds": 6.0
+},
+{
+"concepto": "H (columna)",
+"uds": 7.0
+},
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 2.0
+},
+{
+"concepto": "Panel de almacén 100 cm",
+"uds": 3.0
+},
+{
+"concepto": "Puerta de almacén 72 × 200",
+"uds": 1.0
+},
+{
+"concepto": "Rastrel aglomerado · 12 × 280",
+"uds": 8.0
+}
+],
+"ele": [
+{
+"concepto": "Cuadro 2,2 kW",
+"uds": 1.0
+},
+{
+"concepto": "Enchufe 230 V",
+"uds": 2.0
+},
+{
+"concepto": "TV 60\" en pared",
+"uds": 1.0
+},
+{
+"concepto": "Suministro eléctrico 2.200 W II · horario de certamen",
+"uds": 1.0
+},
+{
+"concepto": "Foco LED 30 W",
+"uds": 4.0
+}
+],
+"acab": [
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 2.0
+}
+],
+"avisos": [],
+"visor_fecha": "2026-12-02"
+},
+{
+"id": "enomaq27-inoxpa",
+"feria": "enomaq27",
+"marca": "INOXPA",
+"pab": "P4",
+"ubic": "A/10-12",
+"modelo": "eco",
+"ancho": 6.0,
+"fondo": 5.0,
+"altura": 2.44,
+"muros": "E",
+"cuadro": "E",
+"moqueta": "gris antracita",
+"pintura": null,
+"horario": "24 h",
+"hojas": [
+{
+"f": "planos/enomaq27-inoxpa-01.jpg",
+"oficio": "portada",
+"titulo": "Portada",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-inoxpa-02.jpg",
+"oficio": "montaje",
+"titulo": "Muros, moqueta y almacén",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-inoxpa-03.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · fondo",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-inoxpa-04.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · costados",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-inoxpa-05.jpg",
+"oficio": "electricidad",
+"titulo": "Electricidad",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-inoxpa-06.jpg",
+"oficio": "electricidad",
+"titulo": "Electricidad · alzado de la tv",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-inoxpa-07.jpg",
+"oficio": "rotulacion",
+"titulo": "Rotulación",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+}
+],
+"visor": {
+"montaje": {
+"f": "visores/enomaq27-inoxpa-montaje.html",
+"kb": 4818
+},
+"pintura": {
+"f": "visores/enomaq27-inoxpa-pintura.html",
+"kb": 1124
+},
+"rotulacion": {
+"f": "visores/enomaq27-inoxpa-rotulacion.html",
+"kb": 1632
+},
+"electricidad": {
+"f": "visores/enomaq27-inoxpa-electricidad.html",
+"kb": 1124
+}
+},
+"rot": [
+{
+"pieza": "Almacen cara al stand",
+"w": 202.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta"
+},
+{
+"pieza": "Almacen cara de la puerta",
+"w": 100.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta"
+},
+{
+"pieza": "Almacen cara sur",
+"w": 100.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta"
+},
+{
+"pieza": "Almacen pared lado norte del",
+"w": 199.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta"
+},
+{
+"pieza": "Almacen pared lado sur del",
+"w": 199.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta"
+},
+{
+"pieza": "Mostrador",
+"w": 103.0,
+"h": 102.0,
+"material": "Vinilo micropunto",
+"estado": "ok imprenta"
+},
+{
+"pieza": "Podium 100 frontal",
+"w": 100.0,
+"h": 100.0,
+"material": "Corte de vinilo",
+"estado": "ok imprenta"
+},
+{
+"pieza": "Podium 80 frontal",
+"w": 80.0,
+"h": 100.0,
+"material": "Corte de vinilo",
+"estado": "ok imprenta"
+}
+],
+"est": [
+{
+"concepto": "Almacén 2 × 1 m",
+"uds": 1.0
+},
+{
+"concepto": "Moqueta gris antracita",
+"uds": 30.0
+},
+{
+"concepto": "Rastrel aglomerado · 12 × 280",
+"uds": 8.0
+},
+{
+"concepto": "Plancha 100 cm",
+"uds": 6.0
+},
+{
+"concepto": "Panel de almacén 100 cm",
+"uds": 3.0
+},
+{
+"concepto": "Puerta de almacén 72 × 200",
+"uds": 1.0
+},
+{
+"concepto": "H (columna)",
+"uds": 7.0
+},
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 2.0
+}
+],
+"ele": [
+{
+"concepto": "Cuadro 3,3 kW",
+"uds": 1.0
+},
+{
+"concepto": "Enchufe 230 V",
+"uds": 5.0
+},
+{
+"concepto": "TV 60\"",
+"uds": 1.0
+},
+{
+"concepto": "Suministro eléctrico 3.300 W II · 24 h",
+"uds": 1.0
+},
+{
+"concepto": "Foco LED 30 W",
+"uds": 3.0
+}
+],
+"acab": [
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 2.0
+}
+],
+"avisos": [],
+"visor_fecha": "2026-12-29"
+},
+{
+"id": "enomaq27-foss-iberia",
+"feria": "enomaq27",
+"marca": "FOSS IBERIA",
+"pab": "P4",
+"ubic": "B/30-32",
+"modelo": "madera",
+"ancho": 7.0,
+"fondo": 6.0,
+"altura": 2.8,
+"muros": "E",
+"cuadro": "SE",
+"moqueta": "azul eléctrico",
+"pintura": "RAL 5002",
+"horario": "certamen",
+"hojas": [
+{
+"f": "planos/enomaq27-foss-iberia-01.jpg",
+"oficio": "portada",
+"titulo": "Portada",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-foss-iberia-02.jpg",
+"oficio": "montaje",
+"titulo": "Muros, moqueta, almacén y frontis",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-foss-iberia-03.jpg",
+"oficio": "montaje",
+"titulo": "Ensamblaje · arco calle b",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-foss-iberia-04.jpg",
+"oficio": "montaje",
+"titulo": "Ensamblaje · arco norte",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-foss-iberia-05.jpg",
+"oficio": "montaje",
+"titulo": "Ensamblaje · arco sur",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-foss-iberia-06.jpg",
+"oficio": "montaje",
+"titulo": "Ensamblaje · columnas",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-foss-iberia-07.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · fondo",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-foss-iberia-08.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · costado norte",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-foss-iberia-09.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · costado sur",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-foss-iberia-10.jpg",
+"oficio": "electricidad",
+"titulo": "Electricidad",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-foss-iberia-11.jpg",
+"oficio": "rotulacion",
+"titulo": "Rotulación",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+}
+],
+"visor": {
+"montaje": {
+"f": "visores/enomaq27-foss-iberia-montaje.html",
+"kb": 5113
+},
+"pintura": {
+"f": "visores/enomaq27-foss-iberia-pintura.html",
+"kb": 1305
+},
+"rotulacion": {
+"f": "visores/enomaq27-foss-iberia-rotulacion.html",
+"kb": 2011
+},
+"electricidad": {
+"f": "visores/enomaq27-foss-iberia-electricidad.html",
+"kb": 1305
+}
+},
+"rot": [
+{
+"pieza": "Cartela",
+"w": 200.0,
+"h": 50.0,
+"material": "Carton pluma 5 mm",
+"estado": "ok imprenta"
+},
+{
+"pieza": "Podium frente de los dos",
+"w": 200.0,
+"h": 100.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta"
+},
+{
+"pieza": "Logotipo",
+"w": 200.0,
+"h": 50.0,
+"material": "PVC 3mm RECORTADO BLANCO",
+"estado": "ok imprenta"
+},
+{
+"pieza": "Mostrador 1 cerveza",
+"w": 100.0,
+"h": 100.0,
+"material": "Vinilo micropunto",
+"estado": "ok imprenta"
+},
+{
+"pieza": "Mostrador 2 vinos",
+"w": 100.0,
+"h": 100.0,
+"material": "Vinilo micropunto",
+"estado": "ok imprenta"
+},
+{
+"pieza": "Mostrador 3 otras bebidas",
+"w": 100.0,
+"h": 100.0,
+"material": "Vinilo micropunto",
+"estado": "ok imprenta"
+},
+{
+"pieza": "Frontal",
+"w": 499.0,
+"h": 280.0,
+"material": "Lona frontlit",
+"estado": "ok imprenta"
+}
+],
+"est": [
+{
+"concepto": "Frontis con columnas",
+"uds": 1.0
+},
+{
+"concepto": "Almacén 2 × 1 m",
+"uds": 1.0
+},
+{
+"concepto": "Moqueta azul eléctrico",
+"uds": 42.0
+},
+{
+"concepto": "Rastrel aglomerado · 12 × 280",
+"uds": 9.0
+},
+{
+"concepto": "Plancha 100 cm (muros y paneles del almacén)",
+"uds": 10.0
+},
+{
+"concepto": "H (columna)",
+"uds": 7.0
+},
+{
+"concepto": "Tapa de 17 cm",
+"uds": 2.0
+},
+{
+"concepto": "Puerta de almacén 72 × 200",
+"uds": 1.0
+},
+{
+"concepto": "Columna de frontis 20 × 20",
+"uds": 2.0
+},
+{
+"concepto": "Arco de frontis 20 × 30 (600, 663 y 463)",
+"uds": 3.0
+}
+],
+"ele": [
+{
+"concepto": "Cuadro 2,2 kW",
+"uds": 1.0
+},
+{
+"concepto": "Enchufe 230 V",
+"uds": 4.0
+},
+{
+"concepto": "TV 60\" con soporte",
+"uds": 1.0
+},
+{
+"concepto": "Suministro eléctrico 2.200 W II · horario de certamen",
+"uds": 1.0
+},
+{
+"concepto": "Foco LED 30 W",
+"uds": 4.0
+}
+],
+"acab": [],
+"avisos": [],
+"visor_fecha": "2026-12-29"
+},
+{
+"id": "smagua27-porteca",
+"feria": "smagua27",
+"marca": "PORTECA",
+"pab": "P3",
+"ubic": "C-D/25-32",
+"modelo": "diseño",
+"ancho": 8.0,
+"fondo": 12.0,
+"altura": null,
+"muros": null,
+"cuadro": null,
+"moqueta": null,
+"pintura": null,
+"horario": null,
+"hojas": [
+{
+"f": "planos/smagua27-porteca-plano16.jpg",
+"oficio": "montaje",
+"titulo": "Plano 16 firmado",
+"w": 1321,
+"h": 1193,
+"fecha": "2026-10-27"
+}
+],
+"visor": {
+"montaje": {
+"f": "visores/smagua27-porteca-montaje.html",
+"kb": 7318
+},
+"pintura": {
+"f": "visores/smagua27-porteca-pintura.html",
+"kb": 1662
+},
+"rotulacion": {
+"f": "visores/smagua27-porteca-rotulacion.html",
+"kb": 2212
+},
+"electricidad": {
+"f": "visores/smagua27-porteca-electricidad.html",
+"kb": 1661
+}
+},
+"rot": [
+{
+"pieza": "Almacen trasera con puerta logo",
+"w": 95.2,
+"h": 104.9,
+"material": "Corte de Vinilo",
+"estado": "ok imprenta"
+},
+{
+"pieza": "Almacen trasera con puerta web",
+"w": 60.5,
+"h": 8.2,
+"material": "Corte de Vinilo",
+"estado": "ok imprenta"
+},
+{
+"pieza": "Almacen derecha",
+"w": 200.0,
+"h": 244.0,
+"material": "Lona frontlit",
+"estado": "ok imprenta"
+},
+{
+"pieza": "Almacen frente",
+"w": 302.0,
+"h": 244.0,
+"material": "Lona frontlit",
+"estado": "ok imprenta"
+},
+{
+"pieza": "Almacen izquierda",
+"w": 200.0,
+"h": 244.0,
+"material": "Lona frontlit",
+"estado": "ok imprenta"
+},
+{
+"pieza": "Mostrador",
+"w": 200.0,
+"h": 100.0,
+"material": "Vinilo micropunto",
+"estado": "ok imprenta"
+},
+{
+"pieza": "Aereo truss frente y fondo",
+"w": 400.0,
+"h": 100.0,
+"material": "Polipropileno Alveolar",
+"estado": "ok imprenta"
+},
+{
+"pieza": "Aereo truss lateral",
+"w": 400.0,
+"h": 100.0,
+"material": "Polipropileno Alveolar",
+"estado": "ok imprenta"
+}
+],
+"est": [],
+"ele": [],
+"acab": [],
+"avisos": [],
+"visor_fecha": "2026-12-21"
+},
+{
+"id": "smagua27-collados-gh",
+"feria": "smagua27",
+"marca": "COLLADOS GH",
+"pab": "P4",
+"ubic": "030-031",
+"modelo": "madera",
+"ancho": 5.0,
+"fondo": 4.0,
+"altura": 2.44,
+"muros": null,
+"cuadro": null,
+"moqueta": null,
+"pintura": null,
+"horario": null,
+"hojas": [
+{
+"f": "planos/smagua27-collados-gh-plano16.jpg",
+"oficio": "montaje",
+"titulo": "Plano 16 firmado",
+"w": 3534,
+"h": 3329,
+"fecha": "2026-12-22"
+}
+],
+"visor": {
+"montaje": {
+"f": "visores/smagua27-collados-gh-montaje.html",
+"kb": 3938
+},
+"pintura": {
+"f": "visores/smagua27-collados-gh-pintura.html",
+"kb": 1647
+},
+"rotulacion": {
+"f": "visores/smagua27-collados-gh-rotulacion.html",
+"kb": 2714
+},
+"electricidad": {
+"f": "visores/smagua27-collados-gh-electricidad.html",
+"kb": 1647
+}
+},
+"rot": [],
+"est": [],
+"ele": [],
+"acab": [],
+"avisos": [],
+"visor_fecha": "2026-12-11"
+},
+{
+"id": "city360-semac",
+"feria": "city360",
+"marca": "SEMAC",
+"pab": "P1",
+"ubic": "B-C/35-38",
+"modelo": "madera",
+"ancho": 6.0,
+"fondo": 8.0,
+"altura": 2.44,
+"muros": "N+O",
+"cuadro": "NO",
+"moqueta": "gris antracita",
+"pintura": null,
+"horario": null,
+"hojas": [
+{
+"f": "planos/city360-semac-plano16.jpg",
+"oficio": "montaje",
+"titulo": "Plano 16 firmado",
+"w": 1321,
+"h": 1193,
+"fecha": "2026-09-22"
+}
+],
+"visor": {},
+"rot": [
+{
+"pieza": "Almacen 1",
+"w": 200.0,
+"h": 244.0,
+"material": "Lona front-lit 450 g",
+"estado": "ok imprenta"
+},
+{
+"pieza": "Almacen 2",
+"w": 200.0,
+"h": 244.0,
+"material": "Carton Microcanal",
+"estado": "ok imprenta"
+},
+{
+"pieza": "Almacen 3",
+"w": 200.0,
+"h": 244.0,
+"material": "Lona front-lit 450 g",
+"estado": "ok imprenta"
+},
+{
+"pieza": "Almacen 4",
+"w": 200.0,
+"h": 244.0,
+"material": "Lona front-lit 450 g",
+"estado": "ok imprenta"
+},
+{
+"pieza": "Mostrador",
+"w": 100.0,
+"h": 100.0,
+"material": "Vinilo Micropunto",
+"estado": "ok imprenta"
+}
+],
+"est": [
+{
+"concepto": "Pared de madera 1D 2,44 m",
+"uds": 14.0
+},
+{
+"concepto": "Moqueta gris antracita",
+"uds": 48.0
+},
+{
+"concepto": "Almacén 2 × 2 m",
+"uds": 1.0
+}
+],
+"ele": [
+{
+"concepto": "Cuadro 2,2 kW",
+"uds": 1.0
+},
+{
+"concepto": "TV 60\"",
+"uds": 1.0
+}
+],
+"acab": [],
+"avisos": [
+"Exponen dos vehículos: una barredora y un eléctrico (preguntan acceso y horarios)"
+]
+},
+{
+"id": "city360-monrabal",
+"feria": "city360",
+"marca": "MONRABAL",
+"pab": "P1",
+"ubic": "C-D/7-8",
+"modelo": "eco",
+"ancho": 6.0,
+"fondo": 3.0,
+"altura": 2.44,
+"muros": "S+O(1 m)",
+"cuadro": "SO",
+"moqueta": "gris antracita",
+"pintura": null,
+"horario": null,
+"hojas": [
+{
+"f": "planos/city360-monrabal-plano16.jpg",
+"oficio": "montaje",
+"titulo": "Plano 16 firmado",
+"w": 1321,
+"h": 1193,
+"fecha": "2026-09-16"
+}
+],
+"visor": {},
+"rot": [
+{
+"pieza": "Frontal",
+"w": 583.0,
+"h": 244.0,
+"material": "Microcanal",
+"estado": "ok imprenta"
+},
+{
+"pieza": "Lateral interior",
+"w": 83.0,
+"h": 244.0,
+"material": "Microcanal",
+"estado": "ok imprenta"
+},
+{
+"pieza": "Lateral exterior",
+"w": 100.0,
+"h": 244.0,
+"material": "Microcanal",
+"estado": "ok imprenta"
+},
+{
+"pieza": "Mostrador",
+"w": 100.0,
+"h": 100.0,
+"material": "Vinilo Micropunto",
+"estado": "ok imprenta"
+}
+],
+"est": [
+{
+"concepto": "Pared modular ECO 2,44 m",
+"uds": 7.0
+},
+{
+"concepto": "Moqueta gris antracita",
+"uds": 18.0
+}
+],
+"ele": [
+{
+"concepto": "Cuadro 2,2 kW",
+"uds": 1.0
+}
+],
+"acab": [],
+"avisos": []
+}
+],
+"reparto": [
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "A/42",
+"marca": "AISMAR",
+"concepto": "Mostrador con puertas y cerradura",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "A/42",
+"marca": "AISMAR",
+"concepto": "Mesa nórdica",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "A/42",
+"marca": "AISMAR",
+"concepto": "Silla nórdica",
+"uds": 3.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "A/42",
+"marca": "AISMAR",
+"concepto": "Taburete nórdico",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "E/20-22",
+"marca": "AREI",
+"concepto": "Mostrador con puertas y cerradura",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "E/20-22",
+"marca": "AREI",
+"concepto": "Mesa nórdica",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "E/20-22",
+"marca": "AREI",
+"concepto": "Silla nórdica",
+"uds": 3.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "E/20-22",
+"marca": "AREI",
+"concepto": "Taburete nórdico",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "E/21",
+"marca": "ARQUISOCIAL",
+"concepto": "Mostrador con puertas y cerradura",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "E/21",
+"marca": "ARQUISOCIAL",
+"concepto": "Mesa nórdica",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "E/21",
+"marca": "ARQUISOCIAL",
+"concepto": "Silla nórdica",
+"uds": 3.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "E/21",
+"marca": "ARQUISOCIAL",
+"concepto": "Taburete nórdico",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "C/15",
+"marca": "AVANZA",
+"concepto": "Mostrador con puertas y cerradura",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "C/15",
+"marca": "AVANZA",
+"concepto": "Mesa nórdica",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "C/15",
+"marca": "AVANZA",
+"concepto": "Silla nórdica",
+"uds": 3.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "C/15",
+"marca": "AVANZA",
+"concepto": "Taburete nórdico",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "C/1",
+"marca": "CITYGEST",
+"concepto": "Mostrador con puertas y cerradura",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "C/1",
+"marca": "CITYGEST",
+"concepto": "Mesa nórdica",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "C/1",
+"marca": "CITYGEST",
+"concepto": "Silla nórdica",
+"uds": 3.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "C/1",
+"marca": "CITYGEST",
+"concepto": "Taburete nórdico",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P2",
+"ubic": "F/56",
+"marca": "CR CONFECCIONES",
+"concepto": "Mostrador con puertas y cerradura",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P2",
+"ubic": "F/56",
+"marca": "CR CONFECCIONES",
+"concepto": "Mesa nórdica",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P2",
+"ubic": "F/56",
+"marca": "CR CONFECCIONES",
+"concepto": "Silla nórdica",
+"uds": 3.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P2",
+"ubic": "F/56",
+"marca": "CR CONFECCIONES",
+"concepto": "Taburete nórdico",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "B/2",
+"marca": "DAHUA",
+"concepto": "Mostrador con puertas y cerradura",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "B/2",
+"marca": "DAHUA",
+"concepto": "Mesa nórdica",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "B/2",
+"marca": "DAHUA",
+"concepto": "Silla nórdica",
+"uds": 3.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "B/2",
+"marca": "DAHUA",
+"concepto": "Taburete nórdico",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P2",
+"ubic": "E-F/55-56",
+"marca": "DENIOS",
+"concepto": "Mostrador con puertas y cerradura",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P2",
+"ubic": "E-F/55-56",
+"marca": "DENIOS",
+"concepto": "Mesa nórdica",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P2",
+"ubic": "E-F/55-56",
+"marca": "DENIOS",
+"concepto": "Silla nórdica",
+"uds": 3.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P2",
+"ubic": "E-F/55-56",
+"marca": "DENIOS",
+"concepto": "Taburete nórdico",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "E/24-26",
+"marca": "DOCTOR MORGAN",
+"concepto": "Mostrador con puertas y cerradura",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "E/24-26",
+"marca": "DOCTOR MORGAN",
+"concepto": "Mesa nórdica",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "E/24-26",
+"marca": "DOCTOR MORGAN",
+"concepto": "Silla nórdica",
+"uds": 3.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "E/24-26",
+"marca": "DOCTOR MORGAN",
+"concepto": "Taburete nórdico",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "E/30",
+"marca": "FIKA",
+"concepto": "Mostrador con puertas y cerradura",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "E/30",
+"marca": "FIKA",
+"concepto": "Mesa nórdica",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "E/30",
+"marca": "FIKA",
+"concepto": "Silla nórdica",
+"uds": 3.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "E/30",
+"marca": "FIKA",
+"concepto": "Taburete nórdico",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "B/3",
+"marca": "LIBELIUM",
+"concepto": "Mostrador con puertas y cerradura",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "B/3",
+"marca": "LIBELIUM",
+"concepto": "Mesa nórdica",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "B/3",
+"marca": "LIBELIUM",
+"concepto": "Silla nórdica",
+"uds": 3.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "B/3",
+"marca": "LIBELIUM",
+"concepto": "Taburete nórdico",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "C-D/7-8",
+"marca": "MONRABAL",
+"concepto": "Mostrador con puertas y cerradura",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "C-D/7-8",
+"marca": "MONRABAL",
+"concepto": "Mesa nórdica",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "C-D/7-8",
+"marca": "MONRABAL",
+"concepto": "Silla nórdica",
+"uds": 3.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "C-D/7-8",
+"marca": "MONRABAL",
+"concepto": "Taburete nórdico",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "15",
+"marca": "NEALIS",
+"concepto": "Mostrador con puertas y cerradura",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "15",
+"marca": "NEALIS",
+"concepto": "Mesa nórdica",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "15",
+"marca": "NEALIS",
+"concepto": "Silla nórdica",
+"uds": 3.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "15",
+"marca": "NEALIS",
+"concepto": "Taburete nórdico",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "A/8",
+"marca": "NR",
+"concepto": "Mostrador con puertas y cerradura",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "A/8",
+"marca": "NR",
+"concepto": "Mesa nórdica",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "A/8",
+"marca": "NR",
+"concepto": "Silla nórdica",
+"uds": 3.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "A/8",
+"marca": "NR",
+"concepto": "Taburete nórdico",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "C/7",
+"marca": "OESIA NETWORKS",
+"concepto": "Mostrador con puertas y cerradura",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "C/7",
+"marca": "OESIA NETWORKS",
+"concepto": "Mesa nórdica",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "C/7",
+"marca": "OESIA NETWORKS",
+"concepto": "Silla nórdica",
+"uds": 3.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "C/7",
+"marca": "OESIA NETWORKS",
+"concepto": "Taburete nórdico",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "E/10",
+"marca": "PROMA",
+"concepto": "Mostrador con puertas y cerradura",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "E/10",
+"marca": "PROMA",
+"concepto": "Mesa nórdica",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "E/10",
+"marca": "PROMA",
+"concepto": "Silla nórdica",
+"uds": 3.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "E/10",
+"marca": "PROMA",
+"concepto": "Taburete nórdico",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "B/15",
+"marca": "PWACS",
+"concepto": "Mostrador con puertas y cerradura",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "B/15",
+"marca": "PWACS",
+"concepto": "Mesa nórdica",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "B/15",
+"marca": "PWACS",
+"concepto": "Silla nórdica",
+"uds": 4.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "B/15",
+"marca": "PWACS",
+"concepto": "Taburete nórdico",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "45",
+"marca": "RÓTULOS GONZÁLEZ",
+"concepto": "Mostrador con puertas y cerradura",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "45",
+"marca": "RÓTULOS GONZÁLEZ",
+"concepto": "Mesa nórdica",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "45",
+"marca": "RÓTULOS GONZÁLEZ",
+"concepto": "Silla nórdica",
+"uds": 3.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "45",
+"marca": "RÓTULOS GONZÁLEZ",
+"concepto": "Taburete nórdico",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "E/34",
+"marca": "SDC ESMAS",
+"concepto": "Mostrador con puertas y cerradura",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "E/34",
+"marca": "SDC ESMAS",
+"concepto": "Mesa nórdica",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "E/34",
+"marca": "SDC ESMAS",
+"concepto": "Silla nórdica",
+"uds": 3.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "E/34",
+"marca": "SDC ESMAS",
+"concepto": "Taburete nórdico",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "B-C/35-38",
+"marca": "SEMAC",
+"concepto": "Mostrador con puertas y cerradura",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "B-C/35-38",
+"marca": "SEMAC",
+"concepto": "Mesa nórdica",
+"uds": 2.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "B-C/35-38",
+"marca": "SEMAC",
+"concepto": "Silla nórdica",
+"uds": 8.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "B-C/35-38",
+"marca": "SEMAC",
+"concepto": "TV 60\"",
+"uds": 1.0,
+"cat": "audiovisual"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "A/3",
+"marca": "SICOMORO",
+"concepto": "Mostrador con puertas y cerradura",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "A/3",
+"marca": "SICOMORO",
+"concepto": "Mesa nórdica",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "A/3",
+"marca": "SICOMORO",
+"concepto": "Silla nórdica",
+"uds": 3.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "A/3",
+"marca": "SICOMORO",
+"concepto": "Taburete nórdico",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "E/38",
+"marca": "SOFTNEOS (ReservaPlay)",
+"concepto": "Mostrador con puertas y cerradura",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "E/38",
+"marca": "SOFTNEOS (ReservaPlay)",
+"concepto": "Mesa nórdica",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "E/38",
+"marca": "SOFTNEOS (ReservaPlay)",
+"concepto": "Silla nórdica",
+"uds": 3.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "E/38",
+"marca": "SOFTNEOS (ReservaPlay)",
+"concepto": "Taburete nórdico",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "A/31",
+"marca": "SORIGUE",
+"concepto": "Mostrador con puertas y cerradura",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "A/31",
+"marca": "SORIGUE",
+"concepto": "Mesa nórdica",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "A/31",
+"marca": "SORIGUE",
+"concepto": "Silla nórdica",
+"uds": 3.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "A/31",
+"marca": "SORIGUE",
+"concepto": "Taburete nórdico",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "31",
+"marca": "TECNOL",
+"concepto": "Mostrador con puertas y cerradura",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "31",
+"marca": "TECNOL",
+"concepto": "Mesa nórdica",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "31",
+"marca": "TECNOL",
+"concepto": "Silla nórdica",
+"uds": 3.0,
+"cat": "mobiliario"
+},
+{
+"feria": "city360",
+"pab": "P1",
+"ubic": "31",
+"marca": "TECNOL",
+"concepto": "Taburete nórdico",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "E 54-56",
+"marca": "ACTYLAB",
+"concepto": "Frigorífico grande",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "B/24-26",
+"marca": "AIS VISION",
+"concepto": "Mostrador madera blanco 2 m",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "B/24-26",
+"marca": "AIS VISION",
+"concepto": "Frigorífico pequeño",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "B/24-26",
+"marca": "AIS VISION",
+"concepto": "Estantería",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "B/24-26",
+"marca": "AIS VISION",
+"concepto": "Papelera",
+"uds": 2.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "E/8-10",
+"marca": "ATEC",
+"concepto": "Mostrador ECO 120 × 40 × 100 personalizado",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "E/8-10",
+"marca": "ATEC",
+"concepto": "Mesa redonda blanca 80 cm",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "E/8-10",
+"marca": "ATEC",
+"concepto": "Silla shell blanca",
+"uds": 3.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "073-074",
+"marca": "BERCALSA",
+"concepto": "Mesa redonda blanca 80 cm",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "073-074",
+"marca": "BERCALSA",
+"concepto": "Silla shell blanca",
+"uds": 4.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "073-074",
+"marca": "BERCALSA",
+"concepto": "Mesa alta",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "073-074",
+"marca": "BERCALSA",
+"concepto": "Taburete blanco",
+"uds": 3.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "073-074",
+"marca": "BERCALSA",
+"concepto": "Frigorífico grande",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "073-074",
+"marca": "BERCALSA",
+"concepto": "TV 50\"",
+"uds": 1.0,
+"cat": "audiovisual"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "A/49",
+"marca": "BEVZERO",
+"concepto": "Mesa nórdica",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "A/49",
+"marca": "BEVZERO",
+"concepto": "Silla nórdica",
+"uds": 3.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "A/49",
+"marca": "BEVZERO",
+"concepto": "Mostrador madera blanco 2 m",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "A/49",
+"marca": "BEVZERO",
+"concepto": "TV 50\" con pie móvil",
+"uds": 1.0,
+"cat": "audiovisual"
+},
+{
+"feria": "enomaq27",
+"pab": "P6",
+"ubic": "02-04",
+"marca": "BIEK KAPA",
+"concepto": "Mostrador blanco",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P6",
+"ubic": "02-04",
+"marca": "BIEK KAPA",
+"concepto": "Mesa redonda blanca 80 cm",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P6",
+"ubic": "02-04",
+"marca": "BIEK KAPA",
+"concepto": "Mesa de reunión blanca",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P6",
+"ubic": "02-04",
+"marca": "BIEK KAPA",
+"concepto": "Mesa alta",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P6",
+"ubic": "02-04",
+"marca": "BIEK KAPA",
+"concepto": "Silla shell blanca",
+"uds": 6.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P6",
+"ubic": "02-04",
+"marca": "BIEK KAPA",
+"concepto": "Frigorífico pequeño",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P6",
+"ubic": "02-04",
+"marca": "BIEK KAPA",
+"concepto": "Estantería cromada",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "044-046",
+"marca": "CLC",
+"concepto": "Mesa redonda blanca 80 cm",
+"uds": 2.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "044-046",
+"marca": "CLC",
+"concepto": "Silla shell blanca",
+"uds": 8.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "044-046",
+"marca": "CLC",
+"concepto": "Perchero de pie",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "044-046",
+"marca": "CLC",
+"concepto": "Papelera",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "044-046",
+"marca": "CLC",
+"concepto": "Frigorífico (formulario 8)",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "044-046",
+"marca": "CLC",
+"concepto": "Mostrador semicircular 2 m",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "066-067",
+"marca": "DOBOT",
+"concepto": "Mostrador con puertas y cerradura",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "066-067",
+"marca": "DOBOT",
+"concepto": "Mesa redonda blanca 80 cm",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "066-067",
+"marca": "DOBOT",
+"concepto": "Silla shell blanca",
+"uds": 4.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "066-067",
+"marca": "DOBOT",
+"concepto": "TV 55\" con soporte",
+"uds": 1.0,
+"cat": "audiovisual"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "066-067",
+"marca": "DOBOT",
+"concepto": "Frigorífico pequeño",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "C 9-11",
+"marca": "DONALDSON",
+"concepto": "Mostrador con puertas y cerradura",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "C 9-11",
+"marca": "DONALDSON",
+"concepto": "Mesa redonda blanca 80 cm",
+"uds": 2.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "C 9-11",
+"marca": "DONALDSON",
+"concepto": "Silla shell blanca",
+"uds": 6.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "C 9-11",
+"marca": "DONALDSON",
+"concepto": "TV 60\" en pared",
+"uds": 1.0,
+"cat": "audiovisual"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "C 30-34",
+"marca": "ENOVENETA",
+"concepto": "Mesa redonda blanca 80 cm",
+"uds": 2.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "C 30-34",
+"marca": "ENOVENETA",
+"concepto": "Silla shell blanca",
+"uds": 6.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "C 30-34",
+"marca": "ENOVENETA",
+"concepto": "Frigorífico pequeño",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "C 30-34",
+"marca": "ENOVENETA",
+"concepto": "Papelera",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "C 30-34",
+"marca": "ENOVENETA",
+"concepto": "Perchero de pie",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "C 30-34",
+"marca": "ENOVENETA",
+"concepto": "Estantería",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "B/30-32",
+"marca": "FOSS IBERIA",
+"concepto": "Pódium 100 × 100 × 100",
+"uds": 2.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "B/30-32",
+"marca": "FOSS IBERIA",
+"concepto": "Mostrador blanco 100 × 100 × 50",
+"uds": 3.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "B/30-32",
+"marca": "FOSS IBERIA",
+"concepto": "Taburete blanco",
+"uds": 3.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "B/30-32",
+"marca": "FOSS IBERIA",
+"concepto": "Silla shell blanca",
+"uds": 4.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "B/30-32",
+"marca": "FOSS IBERIA",
+"concepto": "Mesa redonda blanca 80 cm",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "B/30-32",
+"marca": "FOSS IBERIA",
+"concepto": "Perchero de pie",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "B/30-32",
+"marca": "FOSS IBERIA",
+"concepto": "Frigorífico pequeño",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "B/30-32",
+"marca": "FOSS IBERIA",
+"concepto": "TV 60\" con soporte",
+"uds": 1.0,
+"cat": "audiovisual"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "017-018",
+"marca": "FOSS IBERIA (ACEITUNA)",
+"concepto": "Mostrador blanco 100 × 100 × 50",
+"uds": 2.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "017-018",
+"marca": "FOSS IBERIA (ACEITUNA)",
+"concepto": "Taburete blanco",
+"uds": 2.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "017-018",
+"marca": "FOSS IBERIA (ACEITUNA)",
+"concepto": "Silla shell blanca",
+"uds": 3.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "017-018",
+"marca": "FOSS IBERIA (ACEITUNA)",
+"concepto": "Mesa redonda blanca 80 cm",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "017-018",
+"marca": "FOSS IBERIA (ACEITUNA)",
+"concepto": "Perchero de pie",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "L-M/35-40",
+"marca": "IHRESS",
+"concepto": "Mesa redonda blanca 80 cm",
+"uds": 2.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "L-M/35-40",
+"marca": "IHRESS",
+"concepto": "Silla shell blanca",
+"uds": 6.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "L-M/35-40",
+"marca": "IHRESS",
+"concepto": "Mostrador ECO 120 × 40 × 100 (falcon board, frontal 120 × 100; laterales 40 × 100 opcionales)",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "A/10-12",
+"marca": "INOXPA",
+"concepto": "Mostrador con puertas y cerradura",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "A/10-12",
+"marca": "INOXPA",
+"concepto": "Pódium 80 × 80 × 100",
+"uds": 3.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "A/10-12",
+"marca": "INOXPA",
+"concepto": "Pódium 100 × 100 × 100 reforzado",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "A/10-12",
+"marca": "INOXPA",
+"concepto": "Mesa redonda blanca 80 cm",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "A/10-12",
+"marca": "INOXPA",
+"concepto": "Taburete blanco",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "A/10-12",
+"marca": "INOXPA",
+"concepto": "Estantería",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "A/10-12",
+"marca": "INOXPA",
+"concepto": "Perchero de pie",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "A/10-12",
+"marca": "INOXPA",
+"concepto": "Frigorífico pequeño",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "A/10-12",
+"marca": "INOXPA",
+"concepto": "TV 60\"",
+"uds": 1.0,
+"cat": "audiovisual"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "A/10-12",
+"marca": "INOXPA",
+"concepto": "Silla shell blanca",
+"uds": 4.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "C/1",
+"marca": "INTRAFLUID",
+"concepto": "Mostrador ECO personalizado",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "C/1",
+"marca": "INTRAFLUID",
+"concepto": "Mesa nórdica",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "C/1",
+"marca": "INTRAFLUID",
+"concepto": "Silla nórdica",
+"uds": 3.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "C/1",
+"marca": "INTRAFLUID",
+"concepto": "Taburete blanco",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "C/1",
+"marca": "INTRAFLUID",
+"concepto": "Perchero de pie",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "C/1",
+"marca": "INTRAFLUID",
+"concepto": "Estantería",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "C/1",
+"marca": "INTRAFLUID",
+"concepto": "Frigorífico pequeño",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "N-O/39-42",
+"marca": "KETE GROUP",
+"concepto": "Mostrador con puertas y cerradura",
+"uds": 2.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "N-O/39-42",
+"marca": "KETE GROUP",
+"concepto": "Pódium 50 × 50 × 100",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "N-O/39-42",
+"marca": "KETE GROUP",
+"concepto": "Taburete blanco",
+"uds": 2.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "N-O/39-42",
+"marca": "KETE GROUP",
+"concepto": "Mesa redonda blanca 80 cm",
+"uds": 2.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "N-O/39-42",
+"marca": "KETE GROUP",
+"concepto": "Silla shell blanca",
+"uds": 6.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "N-O/39-42",
+"marca": "KETE GROUP",
+"concepto": "Estantería cromada",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "N-O/39-42",
+"marca": "KETE GROUP",
+"concepto": "TV 65\"",
+"uds": 1.0,
+"cat": "audiovisual"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "B/6-8",
+"marca": "MARKAS",
+"concepto": "Mostrador con puertas y cerradura",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "B/6-8",
+"marca": "MARKAS",
+"concepto": "Taburete blanco",
+"uds": 2.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "B/6-8",
+"marca": "MARKAS",
+"concepto": "Balda flotante blanca 110 × 26 (instalada)",
+"uds": 20.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "B/6-8",
+"marca": "MARKAS",
+"concepto": "Balda flotante blanca 30 × 26 (instalada)",
+"uds": 6.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "93",
+"marca": "MECYPLASTEC",
+"concepto": "Mesa nórdica",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "93",
+"marca": "MECYPLASTEC",
+"concepto": "Silla nórdica",
+"uds": 3.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "93",
+"marca": "MECYPLASTEC",
+"concepto": "Mostrador con puertas y cerradura",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "93",
+"marca": "MECYPLASTEC",
+"concepto": "Frigorífico pequeño",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "E-F/13-18",
+"marca": "MURECO",
+"concepto": "Mesa redonda blanca 80 cm",
+"uds": 4.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "E-F/13-18",
+"marca": "MURECO",
+"concepto": "Silla shell blanca",
+"uds": 12.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "E-F/13-18",
+"marca": "MURECO",
+"concepto": "Mesa alta blanca",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "E-F/13-18",
+"marca": "MURECO",
+"concepto": "Taburete blanco",
+"uds": 5.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "E-F/13-18",
+"marca": "MURECO",
+"concepto": "Estantería",
+"uds": 2.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "E-F/13-18",
+"marca": "MURECO",
+"concepto": "Frigorífico pequeño",
+"uds": 2.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "E-F/13-18",
+"marca": "MURECO",
+"concepto": "Mostrador sin puertas 2 m",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "E-F/13-18",
+"marca": "MURECO",
+"concepto": "TV 65\" con soporte",
+"uds": 1.0,
+"cat": "audiovisual"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "A-B 7-8",
+"marca": "ORISHA",
+"concepto": "Mostrador madera blanco 2 m",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "A-B 7-8",
+"marca": "ORISHA",
+"concepto": "Mesa nórdica",
+"uds": 2.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "A-B 7-8",
+"marca": "ORISHA",
+"concepto": "Silla nórdica",
+"uds": 6.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "A-B 7-8",
+"marca": "ORISHA",
+"concepto": "TV 75\" con soporte",
+"uds": 1.0,
+"cat": "audiovisual"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "A-B 7-8",
+"marca": "ORISHA",
+"concepto": "Estantería",
+"uds": 2.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "A-B 7-8",
+"marca": "ORISHA",
+"concepto": "Frigorífico pequeño",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "A-B 25-28",
+"marca": "PIERALISI",
+"concepto": "Mostrador curvo 2 m",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "A-B 25-28",
+"marca": "PIERALISI",
+"concepto": "Mesa redonda blanca 80 cm",
+"uds": 2.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "A-B 25-28",
+"marca": "PIERALISI",
+"concepto": "Silla nórdica",
+"uds": 6.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "A-B 25-28",
+"marca": "PIERALISI",
+"concepto": "Mesa alta blanca",
+"uds": 2.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "A-B 25-28",
+"marca": "PIERALISI",
+"concepto": "Taburete blanco",
+"uds": 9.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "A-B 25-28",
+"marca": "PIERALISI",
+"concepto": "Frigorífico pequeño",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "A-B 25-28",
+"marca": "PIERALISI",
+"concepto": "Estantería",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "C-D/17-22",
+"marca": "SAFI",
+"concepto": "Mostrador 200 × 50 × 100 h · frontal personalizado",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "C-D/17-22",
+"marca": "SAFI",
+"concepto": "Mesa alta nórdica",
+"uds": 2.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "C-D/17-22",
+"marca": "SAFI",
+"concepto": "Taburete nórdico",
+"uds": 6.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "C-D/17-22",
+"marca": "SAFI",
+"concepto": "Estantería",
+"uds": 2.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "C-D/17-22",
+"marca": "SAFI",
+"concepto": "Frigorífico grande",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "C-D/17-22",
+"marca": "SAFI",
+"concepto": "Perchero de pie",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "C-D/17-22",
+"marca": "SAFI",
+"concepto": "Papelera",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "C-D/17-22",
+"marca": "SAFI",
+"concepto": "TV 65\" anclada a la pared",
+"uds": 1.0,
+"cat": "audiovisual"
+},
+{
+"feria": "enomaq27",
+"pab": "P6",
+"ubic": "C-D/15-26",
+"marca": "SAHER",
+"concepto": "Mesa nórdica",
+"uds": 4.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P6",
+"ubic": "C-D/15-26",
+"marca": "SAHER",
+"concepto": "Silla nórdica",
+"uds": 12.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "B-C/21-26",
+"marca": "SEFILTRA",
+"concepto": "Mostrador en U · frontales personalizados",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "B-C/21-26",
+"marca": "SEFILTRA",
+"concepto": "Taburete blanco",
+"uds": 6.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "B-C/21-26",
+"marca": "SEFILTRA",
+"concepto": "Mesa redonda blanca 80 cm",
+"uds": 2.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "B-C/21-26",
+"marca": "SEFILTRA",
+"concepto": "Silla shell blanca",
+"uds": 6.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "B-C/21-26",
+"marca": "SEFILTRA",
+"concepto": "Estantería",
+"uds": 2.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "B-C/21-26",
+"marca": "SEFILTRA",
+"concepto": "Perchero de pie",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "B-C/21-26",
+"marca": "SEFILTRA",
+"concepto": "Frigorífico pequeño",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "A-B/45-48",
+"marca": "SRAML",
+"concepto": "Mesa redonda blanca 80 cm",
+"uds": 3.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "A-B/45-48",
+"marca": "SRAML",
+"concepto": "Silla shell blanca",
+"uds": 12.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "A-B/45-48",
+"marca": "SRAML",
+"concepto": "Estantería",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "A-B/45-48",
+"marca": "SRAML",
+"concepto": "Perchero de pie",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "A-B/45-48",
+"marca": "SRAML",
+"concepto": "Frigorífico pequeño",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P4",
+"ubic": "A-B/45-48",
+"marca": "SRAML",
+"concepto": "TV 65\" con soporte",
+"uds": 1.0,
+"cat": "audiovisual"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "C/12-14",
+"marca": "TECNILAB",
+"concepto": "Mostrador madera blanco 2 m",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "C/12-14",
+"marca": "TECNILAB",
+"concepto": "Mesa nórdica",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "C/12-14",
+"marca": "TECNILAB",
+"concepto": "Silla nórdica",
+"uds": 4.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "C/12-14",
+"marca": "TECNILAB",
+"concepto": "Perchero de pie",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "C/12-14",
+"marca": "TECNILAB",
+"concepto": "Frigorífico pequeño",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "C/12-14",
+"marca": "TECNILAB",
+"concepto": "Pódium 80 × 80 × 100 (3 del pedido + 1 del complemento 1, 21-dic)",
+"uds": 4.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "K-L/7-8",
+"marca": "UBSCODE",
+"concepto": "Mostrador ECO 120 × 40 × 100 personalizado",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "K-L/7-8",
+"marca": "UBSCODE",
+"concepto": "Mesa nórdica",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "K-L/7-8",
+"marca": "UBSCODE",
+"concepto": "Silla nórdica",
+"uds": 3.0,
+"cat": "mobiliario"
+},
+{
+"feria": "smagua27",
+"pab": "P3",
+"ubic": "H/1-3",
+"marca": "DEHOUST",
+"concepto": "Mesa blanca",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "smagua27",
+"pab": "P3",
+"ubic": "H/1-3",
+"marca": "DEHOUST",
+"concepto": "Silla shell blanca",
+"uds": 3.0,
+"cat": "mobiliario"
+},
+{
+"feria": "smagua27",
+"pab": "P3",
+"ubic": "H/1-3",
+"marca": "DEHOUST",
+"concepto": "Mostrador con puertas y cerradura",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "smagua27",
+"pab": "P3",
+"ubic": "H/1-3",
+"marca": "DEHOUST",
+"concepto": "TV 65\" anclada en pared",
+"uds": 1.0,
+"cat": "audiovisual"
+},
+{
+"feria": "smagua27",
+"pab": "P3",
+"ubic": "H/1-3",
+"marca": "DEHOUST",
+"concepto": "Frigorífico pequeño",
+"uds": 1.0,
+"cat": "mobiliario"
+}
+],
+"control": {
+"version": 1,
+"fecha": "2026-12-29 04:20",
+"versiones": [
+{
+"n": 1,
+"fecha": "2026-12-29 04:20",
+"cambios": [
+{
+"feria": "enomaq27",
+"marca": "DONALDSON",
+"id": "enomaq27-donaldson",
+"oficio": "montaje",
+"texto": "Entra en la app: 8 hojas de plano, visor 3D, 6 piezas de rotulación"
+},
+{
+"feria": "enomaq27",
+"marca": "INOXPA",
+"id": "enomaq27-inoxpa",
+"oficio": "montaje",
+"texto": "Entra en la app: 7 hojas de plano, visor 3D, 8 piezas de rotulación"
+},
+{
+"feria": "enomaq27",
+"marca": "FOSS IBERIA",
+"id": "enomaq27-foss-iberia",
+"oficio": "montaje",
+"texto": "Entra en la app: 11 hojas de plano, visor 3D, 7 piezas de rotulación"
+},
+{
+"feria": "smagua27",
+"marca": "PORTECA",
+"id": "smagua27-porteca",
+"oficio": "montaje",
+"texto": "Entra en la app: 1 hoja de plano, visor 3D, 8 piezas de rotulación"
+},
+{
+"feria": "smagua27",
+"marca": "COLLADOS GH",
+"id": "smagua27-collados-gh",
+"oficio": "montaje",
+"texto": "Entra en la app: 1 hoja de plano, visor 3D, 0 piezas de rotulación"
+},
+{
+"feria": "city360",
+"marca": "SEMAC",
+"id": "city360-semac",
+"oficio": "montaje",
+"texto": "Entra en la app: 1 hoja de plano, 5 piezas de rotulación"
+},
+{
+"feria": "city360",
+"marca": "MONRABAL",
+"id": "city360-monrabal",
+"oficio": "montaje",
+"texto": "Entra en la app: 1 hoja de plano, 4 piezas de rotulación"
+},
+{
+"feria": null,
+"marca": null,
+"id": null,
+"oficio": "mobiliario",
+"texto": "Reparto de mobiliario de 47 stands con el plano firmado"
+}
+]
+}
+]
+}
+}
