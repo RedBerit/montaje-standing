@@ -94,6 +94,9 @@ th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vert
 th{font-size:12px;color:var(--mut);font-weight:700;background:var(--soft)}
 td.n,th.n{text-align:right;white-space:nowrap}
 tr:last-child td{border-bottom:0}
+.arte{display:block;padding:0;border:1px solid var(--line);border-radius:8px;background:#fff;cursor:pointer;overflow:hidden;width:120px}
+.arte img{display:block;width:100%;max-height:120px;object-fit:contain}
+.rot td{vertical-align:middle}
 .hojas{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:12px}
 .hoja{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0;overflow:hidden;cursor:pointer;text-align:left}
 .hoja img{display:block;width:100%;aspect-ratio:1.414;object-fit:contain;background:#fff}
@@ -291,8 +294,8 @@ function reparto(fid, sel) {
 
 const LEY = {
   pintura: [['#F4F3F0', 'En color: se pinta'], ['#4E4E4C', 'Gris: rotulado o no se pinta']],
-  rotulacion: [['#E6B541', 'Con su arte: se rotula'], ['#8E8E8C', 'Gris: el resto']],
-  electricidad: [['#FFB01F', 'Ámbar: focos'], ['#2F7BFF', 'Azul: TV (enchufe detrás)'], ['#8E8E8C', 'Gris: el resto']],
+  electricidad: [['#FFB01F', 'Focos'], ['#1FB25A', 'Enchufe de pared'], ['#00B8D4', 'Enchufe de suelo'], ['#E53935', 'Cuadro'], ['#2F7BFF', 'TV (translúcida: enchufe detrás)']],
+  rotulacion: [['#E6B541', 'Con su arte: se rotula'], ['#C9C8C4', 'Translúcido: el mueble que lleva la pieza'], ['#8E8E8C', 'Gris: el resto']],
   montaje: []
 };
 
@@ -314,24 +317,24 @@ function vStand(s, of) {
   const f = feria(s.feria); miga.textContent = `${f.nombre} ${f.anyo} · ${s.marca}`;
   let h = `<p class="sub" style="margin:0"><a href="#${of}">← ${esc(OF.find(o => o[0] === of)[1])}</a> · <a href="#${s.feria}-${of}">${esc(f.nombre)} ${f.anyo}</a></p><h1>${esc(s.marca)}</h1><p class="sub">Pabellón ${esc(s.pab.replace('P', ''))} · ${esc(s.ubic)} · ${medida(s)}</p>${badge(s.id)}${chipsOficio(s.id, of)}`;
   h += s.avisos.map(a => `<div class="aviso">⚠ ${esc(a)}</div>`).join('');
+  h += bloqueVisor(s, of);                                              // lo primero, en todos los oficios (usuario, 29-dic)
   if (of === 'montaje') {
     h += `<div class="ficha"><div><small>Modelo</small><span>${esc(MODELO[s.modelo] || s.modelo || '—')}</span></div><div><small>Medidas</small><span>${medida(s)}</span></div>
       <div><small>Altura</small><span>${s.altura ? num(s.altura) + ' m' : '—'}</span></div><div><small>Paredes</small><span>${esc(s.muros || '—')}</span></div>
       <div><small>Moqueta</small><span>${esc(s.moqueta || '—')}</span></div></div>`;
-    h += bloqueVisor(s, of);
     if (s.est.length) h += `<h2>Material de estructura</h2>` + tabla(s.est.map(e => `<tr><td>${esc(e.concepto)}</td><td class="n">${num(e.uds)}</td></tr>`), ['Pieza', 'Uds']);
     h += bloqueHojas(s, ['portada', 'montaje']);
   } else if (of === 'pintura') {
     h += `<div class="ficha"><div><small>Color</small><span>${esc(s.pintura || 'Sin color en el ERP')}</span></div></div>`;
     if (s.acab.length) h += tabla(s.acab.map(e => `<tr><td>${esc(e.concepto)}</td><td class="n">${num(e.uds)}</td></tr>`), ['Qué se pinta', 'Uds']);
-    h += `<p class="nota">Lo rotulado no se pinta. Las tapas de los extremos van en el color de la tabla.</p>` + bloqueVisor(s, of) + bloqueHojas(s, ['pintura']);
+    h += `<p class="nota">Lo rotulado no se pinta. Las tapas de los extremos van en el color de la tabla.</p>` + bloqueHojas(s, ['pintura']);
   } else if (of === 'electricidad') {
     h += `<div class="ficha"><div><small>Horario</small><span>${esc(s.horario === 'certamen' ? 'De certamen' : s.horario || '—')}</span></div></div>`;
     h += s.ele.length ? tabla(s.ele.map(e => `<tr><td>${esc(e.concepto)}</td><td class="n">${num(e.uds)}</td></tr>`), ['Material', 'Uds']) : `<p class="sub">Sin electricidad apuntada en el ERP.</p>`;
-    h += bloqueVisor(s, of) + bloqueHojas(s, ['electricidad']);
+    h += bloqueHojas(s, ['electricidad']);
   } else if (of === 'rotulacion') {
-    h += s.rot.length ? `<table class="stack"><thead><tr><th>Nº</th><th>Pieza</th><th>Material</th><th class="n">Medida (cm)</th></tr></thead><tbody>${s.rot.map((r, i) => `<tr><td data-l="Nº"><b>${i + 1}</b></td><td data-l="Pieza">${esc(r.pieza)}</td><td data-l="Material">${esc(r.material)}</td><td data-l="Medida" class="n">${num(r.w)} × ${num(r.h)}</td></tr>`).join('')}</tbody></table>` : `<p class="sub">Ninguna pieza en imprenta todavía.</p>`;
-    h += bloqueVisor(s, of) + bloqueHojas(s, ['rotulacion']);
+    h += s.rot.length ? `<table class="stack rot"><thead><tr><th>Nº</th><th>Archivo impreso</th><th>Pieza</th><th>Material</th><th class="n">Medida (cm)</th></tr></thead><tbody>${s.rot.map((r, i) => `<tr><td data-l="Nº"><b>${i + 1}</b></td><td data-l="Archivo">${r.img ? `<button class="arte" data-arte="${i}" data-st="${esc(s.id)}" aria-label="Ver el archivo de ${esc(r.pieza)}"><img loading="lazy" src="${esc(r.img)}" alt=""></button>` : '<span class="nota">—</span>'}</td><td data-l="Pieza">${esc(r.pieza)}</td><td data-l="Material">${esc(r.material)}</td><td data-l="Medida" class="n">${num(r.w)} × ${num(r.h)}</td></tr>`).join('')}</tbody></table>` : `<p class="sub">Ninguna pieza en imprenta todavía.</p>`;
+    h += bloqueHojas(s, ['rotulacion']);
   } else {
     const m = mob(s);
     h += m.length ? tabla(m.map(r => `<tr><td>${esc(r.concepto)}</td><td class="n">${num(r.uds)}</td></tr>`), ['Pieza', 'Uds']) : `<p class="sub">Sin mobiliario apuntado en el ERP.</p>`;
@@ -390,18 +393,24 @@ function abrir(html) { capa.innerHTML = html; capa.hidden = false; document.body
 function cerrar() { docActual = null; if (document.fullscreenElement === capa) document.exitFullscreen().catch(() => {}); capa.hidden = true; capa.innerHTML = ''; document.body.style.overflow = ''; }
 
 app.addEventListener('click', e => {
-  if (e.target.closest('#guardar')) { const fs = ['datos.json', ...D.stands.flatMap(s => [...s.hojas.map(h => h.f), ...Object.values(s.visor).map(v => v.f)])];
+  if (e.target.closest('#guardar')) { const fs = ['datos.json', ...D.stands.flatMap(s => [...s.hojas.map(h => h.f), ...s.rot.filter(r => r.img).map(r => r.img), ...Object.values(s.visor).map(v => v.f)])];
     window.MONTAJE_OFFLINE(e.target.closest('#guardar'), document.getElementById('guardar-n'), [...new Set(fs)]); return; }
   const v = e.target.closest('[data-visor]'), hj = e.target.closest('[data-hoja]');
   if (v) { const of = v.dataset.of; abrir(`<iframe src="${esc(v.dataset.visor)}" title="Visor 3D"></iframe><div class="tit">Visor · ${esc(OF.find(o => o[0] === of)?.[1] || '')}<small>arrastra para girar · dos dedos para mover</small></div><div class="flota">${aparte(v.dataset.visor)}<button class="x" aria-label="Cerrar">×</button></div>`); if (v.dataset.pc) completa(capa); }
-  if (hj) { const st = D.stands.find(z => z.id === hj.dataset.st), hs = st.hojas;
-    abrir(`<div class="lienzo"><img alt="Hoja de plano" draggable="false"></div><div class="flota"><span class="x cnt tt"></span><button class="x gir" aria-label="Girar el plano" title="Girar el plano">⟳</button>${aparte('')}<button class="x" aria-label="Cerrar">×</button></div><button class="pag ant" aria-label="Hoja anterior">‹</button><button class="pag sig" aria-label="Hoja siguiente">›</button>`);
-    const tt = capa.querySelector('.tt'), ant = capa.querySelector('.ant'), sig = capa.querySelector('.sig');
-    docActual = lienzo(capa.querySelector('.lienzo'), capa.querySelector('.gir'), hs, +hj.dataset.i, k => {
-      tt.textContent = `${k + 1}/${hs.length}`; tt.title = hs[k].titulo; ant.hidden = k === 0; sig.hidden = k === hs.length - 1; });
-    ant.onclick = () => docActual.ir(-1); sig.onclick = () => docActual.ir(1); }
-  if (v || hj) setTimeout(() => { const t = capa.querySelector('.tit small'); if (t) t.style.opacity = 0; }, 2800);
+  const ar = e.target.closest('[data-arte]');
+  if (ar) { const st = D.stands.find(z => z.id === ar.dataset.st), hs = st.rot.filter(r => r.img).map(r => ({ f: r.img, titulo: r.pieza }));
+    const i0 = hs.findIndex(x => x.f === st.rot[+ar.dataset.arte].img); abrirDoc(hs, i0); return; }
+  if (hj) { const st = D.stands.find(z => z.id === hj.dataset.st); abrirDoc(st.hojas, +hj.dataset.i); }
+  if (v) setTimeout(() => { const t = capa.querySelector('.tit small'); if (t) t.style.opacity = 0; }, 2800);
 });
+// planos y artes de imprenta: un documento que se pasa con el dedo
+function abrirDoc(hs, i0) {
+  abrir(`<div class="lienzo"><img alt="Hoja" draggable="false"></div><div class="flota"><span class="x cnt tt"></span><button class="x gir" aria-label="Girar" title="Girar">⟳</button>${aparte('')}<button class="x" aria-label="Cerrar">×</button></div><button class="pag ant" aria-label="Anterior">‹</button><button class="pag sig" aria-label="Siguiente">›</button>`);
+  const tt = capa.querySelector('.tt'), ant = capa.querySelector('.ant'), sig = capa.querySelector('.sig');
+  docActual = lienzo(capa.querySelector('.lienzo'), capa.querySelector('.gir'), hs, Math.max(0, i0), k => {
+    tt.textContent = `${k + 1}/${hs.length}`; tt.title = hs[k].titulo; ant.hidden = k === 0; sig.hidden = k === hs.length - 1; });
+  ant.onclick = () => docActual.ir(-1); sig.onclick = () => docActual.ir(1);
+}
 const PC = !!document.fullscreenEnabled;
 function completa(el) { if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); else el.requestFullscreen?.().catch(() => {}); }
 const bpc = document.getElementById('pc'); bpc.hidden = !PC; bpc.onclick = () => completa(document.documentElement);

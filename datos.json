@@ -1,5 +1,5 @@
 {
-"generado": "2026-12-29 04:20",
+"generado": "2026-12-29 07:16",
 "ferias": [
 {
 "id": "enomaq27",
@@ -116,11 +116,11 @@
 },
 "rotulacion": {
 "f": "visores/enomaq27-donaldson-rotulacion.html",
-"kb": 1343
+"kb": 1346
 },
 "electricidad": {
 "f": "visores/enomaq27-donaldson-electricidad.html",
-"kb": 1064
+"kb": 1065
 }
 },
 "rot": [
@@ -129,42 +129,48 @@
 "w": 100.0,
 "h": 280.0,
 "material": "Carton microcanal",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/enomaq27-donaldson-arte-01.jpg"
 },
 {
 "pieza": "Almacen derecha",
 "w": 100.0,
 "h": 280.0,
 "material": "Lona frontlit",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/enomaq27-donaldson-arte-02.jpg"
 },
 {
 "pieza": "Almacen frente",
 "w": 202.0,
 "h": 280.0,
 "material": "Lona frontlit",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/enomaq27-donaldson-arte-03.jpg"
 },
 {
 "pieza": "Mostrador",
 "w": 100.0,
 "h": 100.0,
 "material": "Vinilo micropunto",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/enomaq27-donaldson-arte-04.jpg"
 },
 {
 "pieza": "Lateral derecha",
 "w": 199.0,
 "h": 280.0,
 "material": "Lona frontlit",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/enomaq27-donaldson-arte-05.jpg"
 },
 {
 "pieza": "Lateral izquierda",
 "w": 199.0,
 "h": 280.0,
 "material": "Lona frontlit",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/enomaq27-donaldson-arte-06.jpg"
 }
 ],
 "est": [
@@ -193,12 +199,12 @@
 "uds": 3.0
 },
 {
-"concepto": "Puerta de almacén 72 × 200",
-"uds": 1.0
-},
-{
 "concepto": "Rastrel aglomerado · 12 × 280",
 "uds": 8.0
+},
+{
+"concepto": "Puerta de almacén 72 × 200 · izquierda exterior",
+"uds": 1.0
 }
 ],
 "ele": [
@@ -316,11 +322,11 @@
 },
 "rotulacion": {
 "f": "visores/enomaq27-inoxpa-rotulacion.html",
-"kb": 1632
+"kb": 1655
 },
 "electricidad": {
 "f": "visores/enomaq27-inoxpa-electricidad.html",
-"kb": 1124
+"kb": 1125
 }
 },
 "rot": [
@@ -329,56 +335,64 @@
 "w": 202.0,
 "h": 244.0,
 "material": "Carton microcanal",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/enomaq27-inoxpa-arte-01.jpg"
 },
 {
 "pieza": "Almacen cara de la puerta",
 "w": 100.0,
 "h": 244.0,
 "material": "Carton microcanal",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/enomaq27-inoxpa-arte-02.jpg"
 },
 {
 "pieza": "Almacen cara sur",
 "w": 100.0,
 "h": 244.0,
 "material": "Carton microcanal",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/enomaq27-inoxpa-arte-03.jpg"
 },
 {
 "pieza": "Almacen pared lado norte del",
 "w": 199.0,
 "h": 244.0,
 "material": "Carton microcanal",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/enomaq27-inoxpa-arte-04.jpg"
 },
 {
 "pieza": "Almacen pared lado sur del",
 "w": 199.0,
 "h": 244.0,
 "material": "Carton microcanal",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/enomaq27-inoxpa-arte-05.jpg"
 },
 {
 "pieza": "Mostrador",
 "w": 103.0,
 "h": 102.0,
 "material": "Vinilo micropunto",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/enomaq27-inoxpa-arte-06.jpg"
 },
 {
 "pieza": "Podium 100 frontal",
 "w": 100.0,
 "h": 100.0,
 "material": "Corte de vinilo",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/enomaq27-inoxpa-arte-07.jpg"
 },
 {
 "pieza": "Podium 80 frontal",
 "w": 80.0,
 "h": 100.0,
 "material": "Corte de vinilo",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/enomaq27-inoxpa-arte-08.jpg"
 }
 ],
 "est": [
@@ -403,16 +417,16 @@
 "uds": 3.0
 },
 {
-"concepto": "Puerta de almacén 72 × 200",
-"uds": 1.0
-},
-{
 "concepto": "H (columna)",
 "uds": 7.0
 },
 {
 "concepto": "Tapa 17 cm · pintura blanca",
 "uds": 2.0
+},
+{
+"concepto": "Puerta de almacén 72 × 200 · izquierda exterior",
+"uds": 1.0
 }
 ],
 "ele": [
@@ -566,7 +580,7 @@
 },
 "electricidad": {
 "f": "visores/enomaq27-foss-iberia-electricidad.html",
-"kb": 1305
+"kb": 1306
 }
 },
 "rot": [
@@ -575,49 +589,56 @@
 "w": 200.0,
 "h": 50.0,
 "material": "Carton pluma 5 mm",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/enomaq27-foss-iberia-arte-01.jpg"
 },
 {
 "pieza": "Podium frente de los dos",
 "w": 200.0,
 "h": 100.0,
 "material": "Carton microcanal",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/enomaq27-foss-iberia-arte-02.jpg"
 },
 {
 "pieza": "Logotipo",
 "w": 200.0,
 "h": 50.0,
 "material": "PVC 3mm RECORTADO BLANCO",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/enomaq27-foss-iberia-arte-03.jpg"
 },
 {
 "pieza": "Mostrador 1 cerveza",
 "w": 100.0,
 "h": 100.0,
 "material": "Vinilo micropunto",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/enomaq27-foss-iberia-arte-04.jpg"
 },
 {
 "pieza": "Mostrador 2 vinos",
 "w": 100.0,
 "h": 100.0,
 "material": "Vinilo micropunto",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/enomaq27-foss-iberia-arte-05.jpg"
 },
 {
 "pieza": "Mostrador 3 otras bebidas",
 "w": 100.0,
 "h": 100.0,
 "material": "Vinilo micropunto",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/enomaq27-foss-iberia-arte-06.jpg"
 },
 {
 "pieza": "Frontal",
 "w": 499.0,
 "h": 280.0,
 "material": "Lona frontlit",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/enomaq27-foss-iberia-arte-07.jpg"
 }
 ],
 "est": [
@@ -650,16 +671,16 @@
 "uds": 2.0
 },
 {
-"concepto": "Puerta de almacén 72 × 200",
-"uds": 1.0
-},
-{
 "concepto": "Columna de frontis 20 × 20",
 "uds": 2.0
 },
 {
 "concepto": "Arco de frontis 20 × 30 (600, 663 y 463)",
 "uds": 3.0
+},
+{
+"concepto": "Puerta de almacén 72 × 200 · izquierda exterior",
+"uds": 1.0
 }
 ],
 "ele": [
@@ -720,11 +741,11 @@
 },
 "pintura": {
 "f": "visores/smagua27-porteca-pintura.html",
-"kb": 1662
+"kb": 1661
 },
 "rotulacion": {
 "f": "visores/smagua27-porteca-rotulacion.html",
-"kb": 2212
+"kb": 2225
 },
 "electricidad": {
 "f": "visores/smagua27-porteca-electricidad.html",
@@ -737,56 +758,64 @@
 "w": 95.2,
 "h": 104.9,
 "material": "Corte de Vinilo",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/smagua27-porteca-arte-01.jpg"
 },
 {
 "pieza": "Almacen trasera con puerta web",
 "w": 60.5,
 "h": 8.2,
 "material": "Corte de Vinilo",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/smagua27-porteca-arte-02.jpg"
 },
 {
 "pieza": "Almacen derecha",
 "w": 200.0,
 "h": 244.0,
 "material": "Lona frontlit",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/smagua27-porteca-arte-03.jpg"
 },
 {
 "pieza": "Almacen frente",
 "w": 302.0,
 "h": 244.0,
 "material": "Lona frontlit",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/smagua27-porteca-arte-04.jpg"
 },
 {
 "pieza": "Almacen izquierda",
 "w": 200.0,
 "h": 244.0,
 "material": "Lona frontlit",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/smagua27-porteca-arte-05.jpg"
 },
 {
 "pieza": "Mostrador",
 "w": 200.0,
 "h": 100.0,
 "material": "Vinilo micropunto",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/smagua27-porteca-arte-06.jpg"
 },
 {
 "pieza": "Aereo truss frente y fondo",
 "w": 400.0,
 "h": 100.0,
 "material": "Polipropileno Alveolar",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/smagua27-porteca-arte-07.jpg"
 },
 {
 "pieza": "Aereo truss lateral",
 "w": 400.0,
 "h": 100.0,
 "material": "Polipropileno Alveolar",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/smagua27-porteca-arte-08.jpg"
 }
 ],
 "est": [],
@@ -831,7 +860,7 @@
 },
 "rotulacion": {
 "f": "visores/smagua27-collados-gh-rotulacion.html",
-"kb": 2714
+"kb": 3339
 },
 "electricidad": {
 "f": "visores/smagua27-collados-gh-electricidad.html",
@@ -877,35 +906,40 @@
 "w": 200.0,
 "h": 244.0,
 "material": "Lona front-lit 450 g",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/city360-semac-arte-01.jpg"
 },
 {
 "pieza": "Almacen 2",
 "w": 200.0,
 "h": 244.0,
 "material": "Carton Microcanal",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/city360-semac-arte-02.jpg"
 },
 {
 "pieza": "Almacen 3",
 "w": 200.0,
 "h": 244.0,
 "material": "Lona front-lit 450 g",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/city360-semac-arte-03.jpg"
 },
 {
 "pieza": "Almacen 4",
 "w": 200.0,
 "h": 244.0,
 "material": "Lona front-lit 450 g",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/city360-semac-arte-04.jpg"
 },
 {
 "pieza": "Mostrador",
 "w": 100.0,
 "h": 100.0,
 "material": "Vinilo Micropunto",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/city360-semac-arte-05.jpg"
 }
 ],
 "est": [
@@ -969,28 +1003,32 @@
 "w": 583.0,
 "h": 244.0,
 "material": "Microcanal",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/city360-monrabal-arte-01.jpg"
 },
 {
 "pieza": "Lateral interior",
 "w": 83.0,
 "h": 244.0,
 "material": "Microcanal",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/city360-monrabal-arte-02.jpg"
 },
 {
 "pieza": "Lateral exterior",
 "w": 100.0,
 "h": 244.0,
 "material": "Microcanal",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/city360-monrabal-arte-03.jpg"
 },
 {
 "pieza": "Mostrador",
 "w": 100.0,
 "h": 100.0,
 "material": "Vinilo Micropunto",
-"estado": "ok imprenta"
+"estado": "ok imprenta",
+"img": "planos/city360-monrabal-arte-04.jpg"
 }
 ],
 "est": [
@@ -3248,9 +3286,106 @@
 }
 ],
 "control": {
-"version": 1,
-"fecha": "2026-12-29 04:20",
+"version": 2,
+"fecha": "2026-12-29 07:10",
 "versiones": [
+{
+"n": 2,
+"fecha": "2026-12-29 07:10",
+"cambios": [
+{
+"feria": "enomaq27",
+"marca": "DONALDSON",
+"id": "enomaq27-donaldson",
+"oficio": "montaje",
+"texto": "Hoja cambiada: Muros, moqueta y almacén"
+},
+{
+"feria": "enomaq27",
+"marca": "DONALDSON",
+"id": "enomaq27-donaldson",
+"oficio": "montaje",
+"texto": "Hoja cambiada: Alzados · fondo"
+},
+{
+"feria": "enomaq27",
+"marca": "DONALDSON",
+"id": "enomaq27-donaldson",
+"oficio": "montaje",
+"texto": "Hoja cambiada: Alzados · costado sur"
+},
+{
+"feria": "enomaq27",
+"marca": "DONALDSON",
+"id": "enomaq27-donaldson",
+"oficio": "montaje",
+"texto": "Estructura: entra «Puerta de almacén 72 × 200 · izquierda exterior» (1)"
+},
+{
+"feria": "enomaq27",
+"marca": "DONALDSON",
+"id": "enomaq27-donaldson",
+"oficio": "montaje",
+"texto": "Estructura: sale «Puerta de almacén 72 × 200»"
+},
+{
+"feria": "enomaq27",
+"marca": "INOXPA",
+"id": "enomaq27-inoxpa",
+"oficio": "montaje",
+"texto": "Hoja cambiada: Muros, moqueta y almacén"
+},
+{
+"feria": "enomaq27",
+"marca": "INOXPA",
+"id": "enomaq27-inoxpa",
+"oficio": "montaje",
+"texto": "Hoja cambiada: Alzados · costados"
+},
+{
+"feria": "enomaq27",
+"marca": "INOXPA",
+"id": "enomaq27-inoxpa",
+"oficio": "montaje",
+"texto": "Estructura: entra «Puerta de almacén 72 × 200 · izquierda exterior» (1)"
+},
+{
+"feria": "enomaq27",
+"marca": "INOXPA",
+"id": "enomaq27-inoxpa",
+"oficio": "montaje",
+"texto": "Estructura: sale «Puerta de almacén 72 × 200»"
+},
+{
+"feria": "enomaq27",
+"marca": "FOSS IBERIA",
+"id": "enomaq27-foss-iberia",
+"oficio": "montaje",
+"texto": "Hoja cambiada: Muros, moqueta, almacén y frontis"
+},
+{
+"feria": "enomaq27",
+"marca": "FOSS IBERIA",
+"id": "enomaq27-foss-iberia",
+"oficio": "montaje",
+"texto": "Hoja cambiada: Alzados · fondo"
+},
+{
+"feria": "enomaq27",
+"marca": "FOSS IBERIA",
+"id": "enomaq27-foss-iberia",
+"oficio": "montaje",
+"texto": "Estructura: entra «Puerta de almacén 72 × 200 · izquierda exterior» (1)"
+},
+{
+"feria": "enomaq27",
+"marca": "FOSS IBERIA",
+"id": "enomaq27-foss-iberia",
+"oficio": "montaje",
+"texto": "Estructura: sale «Puerta de almacén 72 × 200»"
+}
+]
+},
 {
 "n": 1,
 "fecha": "2026-12-29 04:20",
