@@ -1,5 +1,5 @@
 {
-"generado": "2026-12-29 07:16",
+"generado": "2026-12-29 19:31",
 "ferias": [
 {
 "id": "enomaq27",
@@ -226,7 +226,7 @@
 },
 {
 "concepto": "Foco LED 30 W",
-"uds": 4.0
+"uds": 3.0
 }
 ],
 "acab": [
@@ -702,7 +702,7 @@
 },
 {
 "concepto": "Foco LED 30 W",
-"uds": 4.0
+"uds": 5.0
 }
 ],
 "acab": [],
@@ -2191,7 +2191,7 @@
 "pab": "P4",
 "ubic": "044-046",
 "marca": "CLC",
-"concepto": "Mostrador semicircular 2 m",
+"concepto": "Mostrador recto blanco 2 m (sustituye al semicircular del pedido, sin existencias)",
 "uds": 1.0,
 "cat": "mobiliario"
 },
@@ -2630,6 +2630,42 @@
 {
 "feria": "enomaq27",
 "pab": "P8",
+"ubic": "A/33-37",
+"marca": "IPROMOR",
+"concepto": "Mesa redonda blanca 80 cm",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "A/33-37",
+"marca": "IPROMOR",
+"concepto": "Silla shell blanca",
+"uds": 3.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "A/33-37",
+"marca": "IPROMOR",
+"concepto": "Mesa alta blanca",
+"uds": 1.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
+"ubic": "A/33-37",
+"marca": "IPROMOR",
+"concepto": "Taburete blanco",
+"uds": 2.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P8",
 "ubic": "N-O/39-42",
 "marca": "KETE GROUP",
 "concepto": "Mostrador con puertas y cerradura",
@@ -2724,6 +2760,24 @@
 "marca": "MARKAS",
 "concepto": "Balda flotante blanca 30 × 26 (instalada)",
 "uds": 6.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "B/6-8",
+"marca": "MARKAS",
+"concepto": "Balda LACK blanca 110 × 26 × 5 · 3 por fila larga y 2 en la del medio",
+"uds": 16.0,
+"cat": "mobiliario"
+},
+{
+"feria": "enomaq27",
+"pab": "P5",
+"ubic": "B/6-8",
+"marca": "MARKAS",
+"concepto": "Balda LACK blanca 30 × 26 × 5 · remate de la fila del medio",
+"uds": 2.0,
 "cat": "mobiliario"
 },
 {
@@ -3286,9 +3340,134 @@
 }
 ],
 "control": {
-"version": 2,
-"fecha": "2026-12-29 07:10",
+"version": 3,
+"fecha": "2026-12-29 19:32",
 "versiones": [
+{
+"n": 3,
+"fecha": "2026-12-29 19:32",
+"cambios": [
+{
+"feria": "enomaq27",
+"marca": "DONALDSON",
+"id": "enomaq27-donaldson",
+"oficio": "montaje",
+"texto": "Hoja cambiada: Portada"
+},
+{
+"feria": "enomaq27",
+"marca": "DONALDSON",
+"id": "enomaq27-donaldson",
+"oficio": "montaje",
+"texto": "Hoja cambiada: Alzados · fondo"
+},
+{
+"feria": "enomaq27",
+"marca": "DONALDSON",
+"id": "enomaq27-donaldson",
+"oficio": "electricidad",
+"texto": "Hoja cambiada: Electricidad"
+},
+{
+"feria": "enomaq27",
+"marca": "DONALDSON",
+"id": "enomaq27-donaldson",
+"oficio": "electricidad",
+"texto": "Hoja cambiada: Electricidad · alzado de la tv"
+},
+{
+"feria": "enomaq27",
+"marca": "DONALDSON",
+"id": "enomaq27-donaldson",
+"oficio": "rotulacion",
+"texto": "Hoja cambiada: Rotulación"
+},
+{
+"feria": "enomaq27",
+"marca": "DONALDSON",
+"id": "enomaq27-donaldson",
+"oficio": "electricidad",
+"texto": "Electricidad: «Foco LED 30 W» pasa de 4 a 3"
+},
+{
+"feria": "enomaq27",
+"marca": "FOSS IBERIA",
+"id": "enomaq27-foss-iberia",
+"oficio": "montaje",
+"texto": "Hoja cambiada: Portada"
+},
+{
+"feria": "enomaq27",
+"marca": "FOSS IBERIA",
+"id": "enomaq27-foss-iberia",
+"oficio": "montaje",
+"texto": "Hoja cambiada: Alzados · fondo"
+},
+{
+"feria": "enomaq27",
+"marca": "FOSS IBERIA",
+"id": "enomaq27-foss-iberia",
+"oficio": "montaje",
+"texto": "Hoja cambiada: Alzados · costado sur"
+},
+{
+"feria": "enomaq27",
+"marca": "FOSS IBERIA",
+"id": "enomaq27-foss-iberia",
+"oficio": "electricidad",
+"texto": "Hoja cambiada: Electricidad"
+},
+{
+"feria": "enomaq27",
+"marca": "FOSS IBERIA",
+"id": "enomaq27-foss-iberia",
+"oficio": "rotulacion",
+"texto": "Hoja cambiada: Rotulación"
+},
+{
+"feria": "enomaq27",
+"marca": "FOSS IBERIA",
+"id": "enomaq27-foss-iberia",
+"oficio": "electricidad",
+"texto": "Electricidad: «Foco LED 30 W» pasa de 4 a 5"
+},
+{
+"feria": "enomaq27",
+"marca": "CLC",
+"id": null,
+"oficio": "mobiliario",
+"texto": "Mobiliario: entra «Mostrador recto blanco 2 m (sustituye al semicircular del pedido, sin existencias)» (1)"
+},
+{
+"feria": "enomaq27",
+"marca": "CLC",
+"id": null,
+"oficio": "mobiliario",
+"texto": "Mobiliario: sale «Mostrador semicircular 2 m»"
+},
+{
+"feria": "enomaq27",
+"marca": "IPROMOR",
+"id": null,
+"oficio": "mobiliario",
+"texto": "Mobiliario: entra en el reparto (7 piezas)"
+},
+{
+"feria": "enomaq27",
+"marca": "MARKAS",
+"id": null,
+"oficio": "mobiliario",
+"texto": "Mobiliario: entra «Balda LACK blanca 110 × 26 × 5 · 3 por fila larga y 2 en la del medio» (16)"
+},
+{
+"feria": "enomaq27",
+"marca": "MARKAS",
+"id": null,
+"oficio": "mobiliario",
+"texto": "Mobiliario: entra «Balda LACK blanca 30 × 26 × 5 · remate de la fila del medio» (2)"
+}
+]
+},
 {
 "n": 2,
 "fecha": "2026-12-29 07:10",
