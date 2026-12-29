@@ -1,5 +1,5 @@
 {
-"generado": "2026-12-29 19:50",
+"generado": "2026-12-29 19:54",
 "ferias": [
 {
 "id": "enomaq27",
@@ -7490,408 +7490,103 @@
 }
 ],
 "control": {
-"version": 4,
-"fecha": "2026-12-29 19:52",
+"version": 1,
+"fecha": "2026-12-29 19:55",
 "versiones": [
 {
-"n": 4,
-"fecha": "2026-12-29 19:52",
+"n": 1,
+"fecha": "2026-12-29 19:55",
 "cambios": [
 {
 "feria": "enomaq27",
 "marca": "ACTYLAB",
 "id": "enomaq27-actylab",
 "oficio": "montaje",
-"texto": "Entra en la app con planos"
+"texto": "Entra en la app: 8 hojas de plano, 1 pieza de rotulación"
 },
 {
 "feria": "enomaq27",
 "marca": "AIS VISION",
 "id": "enomaq27-ais-vision",
 "oficio": "montaje",
-"texto": "Entra en la app con planos"
+"texto": "Entra en la app: 8 hojas de plano, 0 piezas de rotulación"
 },
 {
 "feria": "enomaq27",
 "marca": "ATEC",
 "id": "enomaq27-atec",
 "oficio": "montaje",
-"texto": "Entra en la app con planos"
+"texto": "Entra en la app: 5 hojas de plano, 7 piezas de rotulación"
 },
 {
 "feria": "enomaq27",
 "marca": "BERCALSA",
 "id": "enomaq27-bercalsa",
 "oficio": "montaje",
-"texto": "Entra en la app con planos"
+"texto": "Entra en la app: 10 hojas de plano, 1 pieza de rotulación"
 },
 {
 "feria": "enomaq27",
 "marca": "BEVZERO",
 "id": "enomaq27-bevzero",
 "oficio": "montaje",
-"texto": "Entra en la app con planos"
+"texto": "Entra en la app: 5 hojas de plano, 5 piezas de rotulación"
 },
 {
 "feria": "enomaq27",
 "marca": "BIEK KAPA",
 "id": "enomaq27-biek-kapa",
 "oficio": "montaje",
-"texto": "Entra en la app con planos"
+"texto": "Entra en la app: 8 hojas de plano, 6 piezas de rotulación"
 },
 {
 "feria": "enomaq27",
 "marca": "CLC",
 "id": "enomaq27-clc",
 "oficio": "montaje",
-"texto": "Entra en la app con planos"
+"texto": "Entra en la app: 10 hojas de plano, 0 piezas de rotulación"
 },
 {
 "feria": "enomaq27",
 "marca": "DOBOT",
 "id": "enomaq27-dobot",
 "oficio": "montaje",
-"texto": "Entra en la app con planos"
+"texto": "Entra en la app: 5 hojas de plano, 5 piezas de rotulación"
 },
-{
-"feria": "enomaq27",
-"marca": "ENOVENETA",
-"id": "enomaq27-enoveneta",
-"oficio": "montaje",
-"texto": "Entra en la app con planos"
-},
-{
-"feria": "enomaq27",
-"marca": "FOSS IBERIA (ACEITUNA)",
-"id": "enomaq27-foss-iberia-aceituna",
-"oficio": "montaje",
-"texto": "Entra en la app con planos"
-},
-{
-"feria": "enomaq27",
-"marca": "IHRESS",
-"id": "enomaq27-ihress",
-"oficio": "montaje",
-"texto": "Entra en la app con planos"
-},
-{
-"feria": "enomaq27",
-"marca": "INTRAFLUID",
-"id": "enomaq27-intrafluid",
-"oficio": "montaje",
-"texto": "Entra en la app con planos"
-},
-{
-"feria": "enomaq27",
-"marca": "KETE GROUP",
-"id": "enomaq27-kete-group",
-"oficio": "montaje",
-"texto": "Entra en la app con planos"
-},
-{
-"feria": "enomaq27",
-"marca": "MARKAS",
-"id": "enomaq27-markas",
-"oficio": "montaje",
-"texto": "Entra en la app con planos"
-},
-{
-"feria": "enomaq27",
-"marca": "MECYPLASTEC",
-"id": "enomaq27-mecyplastec",
-"oficio": "montaje",
-"texto": "Entra en la app con planos"
-},
-{
-"feria": "enomaq27",
-"marca": "MURECO",
-"id": "enomaq27-mureco",
-"oficio": "montaje",
-"texto": "Entra en la app con planos"
-},
-{
-"feria": "enomaq27",
-"marca": "ORISHA",
-"id": "enomaq27-orisha",
-"oficio": "montaje",
-"texto": "Entra en la app con planos"
-},
-{
-"feria": "enomaq27",
-"marca": "SAFI",
-"id": "enomaq27-safi",
-"oficio": "montaje",
-"texto": "Entra en la app con planos"
-},
-{
-"feria": "enomaq27",
-"marca": "SAHER",
-"id": "enomaq27-saher",
-"oficio": "montaje",
-"texto": "Entra en la app con planos"
-},
-{
-"feria": "enomaq27",
-"marca": "SEFILTRA",
-"id": "enomaq27-sefiltra",
-"oficio": "montaje",
-"texto": "Entra en la app con planos"
-},
-{
-"feria": "enomaq27",
-"marca": "SRAML",
-"id": "enomaq27-sraml",
-"oficio": "montaje",
-"texto": "Entra en la app con planos"
-},
-{
-"feria": "enomaq27",
-"marca": "TECNILAB",
-"id": "enomaq27-tecnilab",
-"oficio": "montaje",
-"texto": "Entra en la app con planos"
-},
-{
-"feria": "enomaq27",
-"marca": "UBSCODE",
-"id": "enomaq27-ubscode",
-"oficio": "montaje",
-"texto": "Entra en la app con planos"
-}
-]
-},
-{
-"n": 3,
-"fecha": "2026-12-29 19:32",
-"cambios": [
-{
-"feria": "enomaq27",
-"marca": "DONALDSON",
-"id": "enomaq27-donaldson",
-"oficio": "montaje",
-"texto": "Hoja cambiada: Portada"
-},
-{
-"feria": "enomaq27",
-"marca": "DONALDSON",
-"id": "enomaq27-donaldson",
-"oficio": "montaje",
-"texto": "Hoja cambiada: Alzados · fondo"
-},
-{
-"feria": "enomaq27",
-"marca": "DONALDSON",
-"id": "enomaq27-donaldson",
-"oficio": "electricidad",
-"texto": "Hoja cambiada: Electricidad"
-},
-{
-"feria": "enomaq27",
-"marca": "DONALDSON",
-"id": "enomaq27-donaldson",
-"oficio": "electricidad",
-"texto": "Hoja cambiada: Electricidad · alzado de la tv"
-},
-{
-"feria": "enomaq27",
-"marca": "DONALDSON",
-"id": "enomaq27-donaldson",
-"oficio": "rotulacion",
-"texto": "Hoja cambiada: Rotulación"
-},
-{
-"feria": "enomaq27",
-"marca": "DONALDSON",
-"id": "enomaq27-donaldson",
-"oficio": "electricidad",
-"texto": "Electricidad: «Foco LED 30 W» pasa de 4 a 3"
-},
-{
-"feria": "enomaq27",
-"marca": "FOSS IBERIA",
-"id": "enomaq27-foss-iberia",
-"oficio": "montaje",
-"texto": "Hoja cambiada: Portada"
-},
-{
-"feria": "enomaq27",
-"marca": "FOSS IBERIA",
-"id": "enomaq27-foss-iberia",
-"oficio": "montaje",
-"texto": "Hoja cambiada: Alzados · fondo"
-},
-{
-"feria": "enomaq27",
-"marca": "FOSS IBERIA",
-"id": "enomaq27-foss-iberia",
-"oficio": "montaje",
-"texto": "Hoja cambiada: Alzados · costado sur"
-},
-{
-"feria": "enomaq27",
-"marca": "FOSS IBERIA",
-"id": "enomaq27-foss-iberia",
-"oficio": "electricidad",
-"texto": "Hoja cambiada: Electricidad"
-},
-{
-"feria": "enomaq27",
-"marca": "FOSS IBERIA",
-"id": "enomaq27-foss-iberia",
-"oficio": "rotulacion",
-"texto": "Hoja cambiada: Rotulación"
-},
-{
-"feria": "enomaq27",
-"marca": "FOSS IBERIA",
-"id": "enomaq27-foss-iberia",
-"oficio": "electricidad",
-"texto": "Electricidad: «Foco LED 30 W» pasa de 4 a 5"
-},
-{
-"feria": "enomaq27",
-"marca": "CLC",
-"id": null,
-"oficio": "mobiliario",
-"texto": "Mobiliario: entra «Mostrador recto blanco 2 m (sustituye al semicircular del pedido, sin existencias)» (1)"
-},
-{
-"feria": "enomaq27",
-"marca": "CLC",
-"id": null,
-"oficio": "mobiliario",
-"texto": "Mobiliario: sale «Mostrador semicircular 2 m»"
-},
-{
-"feria": "enomaq27",
-"marca": "IPROMOR",
-"id": null,
-"oficio": "mobiliario",
-"texto": "Mobiliario: entra en el reparto (7 piezas)"
-},
-{
-"feria": "enomaq27",
-"marca": "MARKAS",
-"id": null,
-"oficio": "mobiliario",
-"texto": "Mobiliario: entra «Balda LACK blanca 110 × 26 × 5 · 3 por fila larga y 2 en la del medio» (16)"
-},
-{
-"feria": "enomaq27",
-"marca": "MARKAS",
-"id": null,
-"oficio": "mobiliario",
-"texto": "Mobiliario: entra «Balda LACK blanca 30 × 26 × 5 · remate de la fila del medio» (2)"
-}
-]
-},
-{
-"n": 2,
-"fecha": "2026-12-29 07:10",
-"cambios": [
-{
-"feria": "enomaq27",
-"marca": "DONALDSON",
-"id": "enomaq27-donaldson",
-"oficio": "montaje",
-"texto": "Hoja cambiada: Muros, moqueta y almacén"
-},
-{
-"feria": "enomaq27",
-"marca": "DONALDSON",
-"id": "enomaq27-donaldson",
-"oficio": "montaje",
-"texto": "Hoja cambiada: Alzados · fondo"
-},
-{
-"feria": "enomaq27",
-"marca": "DONALDSON",
-"id": "enomaq27-donaldson",
-"oficio": "montaje",
-"texto": "Hoja cambiada: Alzados · costado sur"
-},
-{
-"feria": "enomaq27",
-"marca": "DONALDSON",
-"id": "enomaq27-donaldson",
-"oficio": "montaje",
-"texto": "Estructura: entra «Puerta de almacén 72 × 200 · izquierda exterior» (1)"
-},
-{
-"feria": "enomaq27",
-"marca": "DONALDSON",
-"id": "enomaq27-donaldson",
-"oficio": "montaje",
-"texto": "Estructura: sale «Puerta de almacén 72 × 200»"
-},
-{
-"feria": "enomaq27",
-"marca": "INOXPA",
-"id": "enomaq27-inoxpa",
-"oficio": "montaje",
-"texto": "Hoja cambiada: Muros, moqueta y almacén"
-},
-{
-"feria": "enomaq27",
-"marca": "INOXPA",
-"id": "enomaq27-inoxpa",
-"oficio": "montaje",
-"texto": "Hoja cambiada: Alzados · costados"
-},
-{
-"feria": "enomaq27",
-"marca": "INOXPA",
-"id": "enomaq27-inoxpa",
-"oficio": "montaje",
-"texto": "Estructura: entra «Puerta de almacén 72 × 200 · izquierda exterior» (1)"
-},
-{
-"feria": "enomaq27",
-"marca": "INOXPA",
-"id": "enomaq27-inoxpa",
-"oficio": "montaje",
-"texto": "Estructura: sale «Puerta de almacén 72 × 200»"
-},
-{
-"feria": "enomaq27",
-"marca": "FOSS IBERIA",
-"id": "enomaq27-foss-iberia",
-"oficio": "montaje",
-"texto": "Hoja cambiada: Muros, moqueta, almacén y frontis"
-},
-{
-"feria": "enomaq27",
-"marca": "FOSS IBERIA",
-"id": "enomaq27-foss-iberia",
-"oficio": "montaje",
-"texto": "Hoja cambiada: Alzados · fondo"
-},
-{
-"feria": "enomaq27",
-"marca": "FOSS IBERIA",
-"id": "enomaq27-foss-iberia",
-"oficio": "montaje",
-"texto": "Estructura: entra «Puerta de almacén 72 × 200 · izquierda exterior» (1)"
-},
-{
-"feria": "enomaq27",
-"marca": "FOSS IBERIA",
-"id": "enomaq27-foss-iberia",
-"oficio": "montaje",
-"texto": "Estructura: sale «Puerta de almacén 72 × 200»"
-}
-]
-},
-{
-"n": 1,
-"fecha": "2026-12-29 04:20",
-"cambios": [
 {
 "feria": "enomaq27",
 "marca": "DONALDSON",
 "id": "enomaq27-donaldson",
 "oficio": "montaje",
 "texto": "Entra en la app: 8 hojas de plano, visor 3D, 6 piezas de rotulación"
+},
+{
+"feria": "enomaq27",
+"marca": "ENOVENETA",
+"id": "enomaq27-enoveneta",
+"oficio": "montaje",
+"texto": "Entra en la app: 6 hojas de plano, 0 piezas de rotulación"
+},
+{
+"feria": "enomaq27",
+"marca": "FOSS IBERIA",
+"id": "enomaq27-foss-iberia",
+"oficio": "montaje",
+"texto": "Entra en la app: 11 hojas de plano, visor 3D, 7 piezas de rotulación"
+},
+{
+"feria": "enomaq27",
+"marca": "FOSS IBERIA (ACEITUNA)",
+"id": "enomaq27-foss-iberia-aceituna",
+"oficio": "montaje",
+"texto": "Entra en la app: 8 hojas de plano, 5 piezas de rotulación"
+},
+{
+"feria": "enomaq27",
+"marca": "IHRESS",
+"id": "enomaq27-ihress",
+"oficio": "montaje",
+"texto": "Entra en la app: 8 hojas de plano, 9 piezas de rotulación"
 },
 {
 "feria": "enomaq27",
@@ -7902,10 +7597,87 @@
 },
 {
 "feria": "enomaq27",
-"marca": "FOSS IBERIA",
-"id": "enomaq27-foss-iberia",
+"marca": "INTRAFLUID",
+"id": "enomaq27-intrafluid",
 "oficio": "montaje",
-"texto": "Entra en la app: 11 hojas de plano, visor 3D, 7 piezas de rotulación"
+"texto": "Entra en la app: 6 hojas de plano, 0 piezas de rotulación"
+},
+{
+"feria": "enomaq27",
+"marca": "KETE GROUP",
+"id": "enomaq27-kete-group",
+"oficio": "montaje",
+"texto": "Entra en la app: 7 hojas de plano, 5 piezas de rotulación"
+},
+{
+"feria": "enomaq27",
+"marca": "MARKAS",
+"id": "enomaq27-markas",
+"oficio": "montaje",
+"texto": "Entra en la app: 9 hojas de plano, 7 piezas de rotulación"
+},
+{
+"feria": "enomaq27",
+"marca": "MECYPLASTEC",
+"id": "enomaq27-mecyplastec",
+"oficio": "montaje",
+"texto": "Entra en la app: 6 hojas de plano, 6 piezas de rotulación"
+},
+{
+"feria": "enomaq27",
+"marca": "MURECO",
+"id": "enomaq27-mureco",
+"oficio": "montaje",
+"texto": "Entra en la app: 6 hojas de plano, 2 piezas de rotulación"
+},
+{
+"feria": "enomaq27",
+"marca": "ORISHA",
+"id": "enomaq27-orisha",
+"oficio": "montaje",
+"texto": "Entra en la app: 10 hojas de plano, 6 piezas de rotulación"
+},
+{
+"feria": "enomaq27",
+"marca": "SAFI",
+"id": "enomaq27-safi",
+"oficio": "montaje",
+"texto": "Entra en la app: 12 hojas de plano, 0 piezas de rotulación"
+},
+{
+"feria": "enomaq27",
+"marca": "SAHER",
+"id": "enomaq27-saher",
+"oficio": "montaje",
+"texto": "Entra en la app: 7 hojas de plano, 6 piezas de rotulación"
+},
+{
+"feria": "enomaq27",
+"marca": "SEFILTRA",
+"id": "enomaq27-sefiltra",
+"oficio": "montaje",
+"texto": "Entra en la app: 13 hojas de plano, 0 piezas de rotulación"
+},
+{
+"feria": "enomaq27",
+"marca": "SRAML",
+"id": "enomaq27-sraml",
+"oficio": "montaje",
+"texto": "Entra en la app: 9 hojas de plano, 0 piezas de rotulación"
+},
+{
+"feria": "enomaq27",
+"marca": "TECNILAB",
+"id": "enomaq27-tecnilab",
+"oficio": "montaje",
+"texto": "Entra en la app: 7 hojas de plano, 0 piezas de rotulación"
+},
+{
+"feria": "enomaq27",
+"marca": "UBSCODE",
+"id": "enomaq27-ubscode",
+"oficio": "montaje",
+"texto": "Entra en la app: 7 hojas de plano, 7 piezas de rotulación"
 },
 {
 "feria": "smagua27",
@@ -7940,7 +7712,7 @@
 "marca": null,
 "id": null,
 "oficio": "mobiliario",
-"texto": "Reparto de mobiliario de 47 stands con el plano firmado"
+"texto": "Reparto de mobiliario de 25 stands con el plano firmado"
 }
 ]
 }
