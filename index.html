@@ -107,6 +107,7 @@ tr:last-child td{border-bottom:0}
 .capa .tit small{font-weight:500;opacity:.8;margin-left:8px;transition:opacity .6s}
 .capa iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#8a8a88}
 .capa .lienzo{position:absolute;inset:0;overflow:hidden;background:#fff;touch-action:none;cursor:grab}
+.capa .cnt{display:inline-flex;align-items:center;padding:0 10px;font-size:14px;font-weight:700;cursor:default;pointer-events:none}
 .capa .pag{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:44px;height:64px;border:0;border-radius:12px;background:rgba(18,20,23,.55);color:#fff;font-size:34px;line-height:1;cursor:pointer}
 .capa .pag.ant{left:calc(6px + env(safe-area-inset-left,0px))}.capa .pag.sig{right:calc(6px + env(safe-area-inset-right,0px))}
 .capa .lienzo img{transition:opacity .15s;position:absolute;left:0;top:0;transform-origin:0 0;max-width:none;user-select:none;-webkit-user-select:none;-webkit-user-drag:none}
@@ -385,7 +386,7 @@ function lienzo(c, girar, hojas, i0, alCambiar) {
   return { ir: d => cargar(i + d) };
 }
 let docActual = null;
-function abrir(html) { capa.innerHTML = html; capa.hidden = false; document.body.style.overflow = 'hidden'; capa.querySelector('.x').focus(); }
+function abrir(html) { capa.innerHTML = html; capa.hidden = false; document.body.style.overflow = 'hidden'; capa.querySelector('button.x')?.focus(); }
 function cerrar() { docActual = null; if (document.fullscreenElement === capa) document.exitFullscreen().catch(() => {}); capa.hidden = true; capa.innerHTML = ''; document.body.style.overflow = ''; }
 
 app.addEventListener('click', e => {
@@ -394,10 +395,10 @@ app.addEventListener('click', e => {
   const v = e.target.closest('[data-visor]'), hj = e.target.closest('[data-hoja]');
   if (v) { const of = v.dataset.of; abrir(`<iframe src="${esc(v.dataset.visor)}" title="Visor 3D"></iframe><div class="tit">Visor · ${esc(OF.find(o => o[0] === of)?.[1] || '')}<small>arrastra para girar · dos dedos para mover</small></div><div class="flota">${aparte(v.dataset.visor)}<button class="x" aria-label="Cerrar">×</button></div>`); if (v.dataset.pc) completa(capa); }
   if (hj) { const st = D.stands.find(z => z.id === hj.dataset.st), hs = st.hojas;
-    abrir(`<div class="lienzo"><img alt="Hoja de plano" draggable="false"></div><div class="tit"><span class="tt"></span><small>desliza para pasar de hoja · pellizca para ampliar</small></div><div class="flota"><button class="x gir" aria-label="Girar el plano" title="Girar el plano">⟳</button>${aparte('')}<button class="x" aria-label="Cerrar">×</button></div><button class="pag ant" aria-label="Hoja anterior">‹</button><button class="pag sig" aria-label="Hoja siguiente">›</button>`);
+    abrir(`<div class="lienzo"><img alt="Hoja de plano" draggable="false"></div><div class="flota"><span class="x cnt tt"></span><button class="x gir" aria-label="Girar el plano" title="Girar el plano">⟳</button>${aparte('')}<button class="x" aria-label="Cerrar">×</button></div><button class="pag ant" aria-label="Hoja anterior">‹</button><button class="pag sig" aria-label="Hoja siguiente">›</button>`);
     const tt = capa.querySelector('.tt'), ant = capa.querySelector('.ant'), sig = capa.querySelector('.sig');
     docActual = lienzo(capa.querySelector('.lienzo'), capa.querySelector('.gir'), hs, +hj.dataset.i, k => {
-      tt.textContent = `${k + 1}/${hs.length} · ${hs[k].titulo}`; ant.hidden = k === 0; sig.hidden = k === hs.length - 1; });
+      tt.textContent = `${k + 1}/${hs.length}`; tt.title = hs[k].titulo; ant.hidden = k === 0; sig.hidden = k === hs.length - 1; });
     ant.onclick = () => docActual.ir(-1); sig.onclick = () => docActual.ir(1); }
   if (v || hj) setTimeout(() => { const t = capa.querySelector('.tit small'); if (t) t.style.opacity = 0; }, 2800);
 });
