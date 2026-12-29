@@ -1,5 +1,5 @@
 {
-"generado": "2026-12-29 19:31",
+"generado": "2026-12-29 19:50",
 "ferias": [
 {
 "id": "enomaq27",
@@ -24,6 +24,1407 @@
 }
 ],
 "stands": [
+{
+"id": "enomaq27-actylab",
+"feria": "enomaq27",
+"marca": "ACTYLAB",
+"pab": "P4",
+"ubic": "E 54-56",
+"modelo": "madera",
+"ancho": 6.0,
+"fondo": 4.0,
+"altura": 2.8,
+"muros": "E+S",
+"cuadro": "SE",
+"moqueta": "gris antracita",
+"pintura": "blanco",
+"horario": "24 h",
+"hojas": [
+{
+"f": "planos/enomaq27-actylab-01.jpg",
+"oficio": "portada",
+"titulo": "Portada",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-actylab-02.jpg",
+"oficio": "montaje",
+"titulo": "Muros, moqueta, almacén y frontis",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-actylab-03.jpg",
+"oficio": "montaje",
+"titulo": "Ensamblaje · arco calle e",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-actylab-04.jpg",
+"oficio": "montaje",
+"titulo": "Ensamblaje · arco pasillo",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-actylab-05.jpg",
+"oficio": "montaje",
+"titulo": "Ensamblaje · columna",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-actylab-06.jpg",
+"oficio": "montaje",
+"titulo": "Alzados",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-actylab-07.jpg",
+"oficio": "electricidad",
+"titulo": "Electricidad",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-actylab-08.jpg",
+"oficio": "rotulacion",
+"titulo": "Rotulación",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+}
+],
+"visor": {},
+"rot": [
+{
+"pieza": "Cartela",
+"w": 200.0,
+"h": 50.0,
+"material": "Carton pluma 5mm",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-actylab-arte-01.jpg"
+}
+],
+"est": [
+{
+"concepto": "Frontis con columnas",
+"uds": 1.0
+},
+{
+"concepto": "Almacén 2 × 1 m",
+"uds": 1.0
+},
+{
+"concepto": "Moqueta gris antracita",
+"uds": 24.0
+},
+{
+"concepto": "Plancha 100 cm",
+"uds": 9.0
+},
+{
+"concepto": "Plancha 83 cm",
+"uds": 1.0
+},
+{
+"concepto": "H (columna)",
+"uds": 12.0
+},
+{
+"concepto": "Columna de frontis 20 × 20",
+"uds": 1.0
+},
+{
+"concepto": "Arco de frontis 20 × 30",
+"uds": 2.0
+},
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 2.0
+},
+{
+"concepto": "Rastrel aglomerado · 12 × 280",
+"uds": 10.0
+},
+{
+"concepto": "Panel de almacén 100 cm",
+"uds": 2.0
+},
+{
+"concepto": "Puerta de almacén 72 × 200 · derecha exterior",
+"uds": 1.0
+}
+],
+"ele": [
+{
+"concepto": "Cuadro 2,2 kW",
+"uds": 1.0
+},
+{
+"concepto": "Enchufe 230 V",
+"uds": 2.0
+},
+{
+"concepto": "Suministro eléctrico 2.200 W II · 24 h",
+"uds": 1.0
+},
+{
+"concepto": "Foco LED 30 W",
+"uds": 6.0
+}
+],
+"acab": [
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 2.0
+},
+{
+"concepto": "Pintura blanca",
+"uds": 25.6
+}
+],
+"avisos": []
+},
+{
+"id": "enomaq27-ais-vision",
+"feria": "enomaq27",
+"marca": "AIS VISION",
+"pab": "P8",
+"ubic": "B/24-26",
+"modelo": "diseño",
+"ancho": 12.0,
+"fondo": 6.5,
+"altura": 2.8,
+"muros": "S+E",
+"cuadro": "S",
+"moqueta": "azul ducados",
+"pintura": "blanco",
+"horario": "certamen",
+"hojas": [
+{
+"f": "planos/enomaq27-ais-vision-01.jpg",
+"oficio": "portada",
+"titulo": "Portada",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-ais-vision-02.jpg",
+"oficio": "montaje",
+"titulo": "Muros, moqueta y almacén",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-ais-vision-03.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · fondo",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-ais-vision-04.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · lateral",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-ais-vision-05.jpg",
+"oficio": "electricidad",
+"titulo": "Electricidad",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-ais-vision-06.jpg",
+"oficio": "montaje",
+"titulo": "Rigging",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-ais-vision-07.jpg",
+"oficio": "montaje",
+"titulo": "Rigging · alzados",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-ais-vision-08.jpg",
+"oficio": "rotulacion",
+"titulo": "Rotulación",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+}
+],
+"visor": {},
+"rot": [],
+"est": [
+{
+"concepto": "Almacén 2 × 1 m",
+"uds": 1.0
+},
+{
+"concepto": "Moqueta azul ducados",
+"uds": 78.0
+},
+{
+"concepto": "Rastrel aglomerado · 12 × 280",
+"uds": 17.0
+},
+{
+"concepto": "Plancha 100 cm",
+"uds": 18.0
+},
+{
+"concepto": "Plancha 33 cm",
+"uds": 1.0
+},
+{
+"concepto": "H (columna)",
+"uds": 21.0
+},
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 2.0
+},
+{
+"concepto": "Panel de almacén 100 cm",
+"uds": 4.0
+},
+{
+"concepto": "Puerta de almacén 72 × 200 · izquierda exterior",
+"uds": 1.0
+}
+],
+"ele": [
+{
+"concepto": "Cuadro 4,4 kW",
+"uds": 1.0
+},
+{
+"concepto": "Cuadro 3,3 kW",
+"uds": 1.0
+},
+{
+"concepto": "Enchufe 230 V",
+"uds": 4.0
+},
+{
+"concepto": "Suministro eléctrico 4.400 W II + 3.300 W II · horario de certamen",
+"uds": 1.0
+},
+{
+"concepto": "Foco LED 30 W",
+"uds": 10.0
+}
+],
+"acab": [
+{
+"concepto": "Pintura blanco",
+"uds": 51.8
+},
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 2.0
+}
+],
+"avisos": []
+},
+{
+"id": "enomaq27-atec",
+"feria": "enomaq27",
+"marca": "ATEC",
+"pab": "P4",
+"ubic": "E/8-10",
+"modelo": "eco",
+"ancho": 6.0,
+"fondo": 4.0,
+"altura": 2.44,
+"muros": "N+E",
+"cuadro": "NE",
+"moqueta": null,
+"pintura": null,
+"horario": null,
+"hojas": [
+{
+"f": "planos/enomaq27-atec-01.jpg",
+"oficio": "portada",
+"titulo": "Portada",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-atec-02.jpg",
+"oficio": "montaje",
+"titulo": "Muros, moqueta y almacén",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-atec-03.jpg",
+"oficio": "montaje",
+"titulo": "Alzados",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-atec-04.jpg",
+"oficio": "electricidad",
+"titulo": "Electricidad",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-atec-05.jpg",
+"oficio": "rotulacion",
+"titulo": "Rotulación",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+}
+],
+"visor": {},
+"rot": [
+{
+"pieza": "Almacen cara al stand",
+"w": 201.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-atec-arte-01.jpg"
+},
+{
+"pieza": "Almacen cara de la puerta",
+"w": 100.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-atec-arte-02.jpg"
+},
+{
+"pieza": "Mostrador",
+"w": 120.0,
+"h": 100.0,
+"material": "Microcanal MOSTRADOR ECO",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-atec-arte-03.jpg"
+},
+{
+"pieza": "Mostrador lat der",
+"w": 40.0,
+"h": 100.0,
+"material": "Microcanal MOSTRADOR ECO",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-atec-arte-04.jpg"
+},
+{
+"pieza": "Mostrador lat izq",
+"w": 40.0,
+"h": 100.0,
+"material": "Microcanal MOSTRADOR ECO",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-atec-arte-05.jpg"
+},
+{
+"pieza": "Frontal",
+"w": 382.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-atec-arte-06.jpg"
+},
+{
+"pieza": "Lateral izquierda",
+"w": 283.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-atec-arte-07.jpg"
+}
+],
+"est": [
+{
+"concepto": "Almacén 2 × 1 m",
+"uds": 1.0
+},
+{
+"concepto": "Moqueta gris medio",
+"uds": 24.0
+},
+{
+"concepto": "Plancha 100 cm",
+"uds": 9.0
+},
+{
+"concepto": "Plancha 83 cm",
+"uds": 1.0
+},
+{
+"concepto": "H (columna)",
+"uds": 12.0
+},
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 2.0
+},
+{
+"concepto": "Panel de almacén 100 cm",
+"uds": 3.0
+},
+{
+"concepto": "Rastrel aglomerado · 12 × 280",
+"uds": 10.0
+},
+{
+"concepto": "Puerta de almacén 72 × 200 · derecha exterior",
+"uds": 1.0
+}
+],
+"ele": [
+{
+"concepto": "Cuadro 2,2 kW",
+"uds": 1.0
+},
+{
+"concepto": "Suministro eléctrico 2.200 W II · horario de certamen",
+"uds": 1.0
+},
+{
+"concepto": "Foco LED 30 W",
+"uds": 6.0
+}
+],
+"acab": [
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 2.0
+}
+],
+"avisos": []
+},
+{
+"id": "enomaq27-bercalsa",
+"feria": "enomaq27",
+"marca": "BERCALSA",
+"pab": "P8",
+"ubic": "073-074",
+"modelo": "madera",
+"ancho": 6.0,
+"fondo": 4.0,
+"altura": 2.4,
+"muros": "S",
+"cuadro": "SE",
+"moqueta": "naranja",
+"pintura": null,
+"horario": "24 h",
+"hojas": [
+{
+"f": "planos/enomaq27-bercalsa-01.jpg",
+"oficio": "portada",
+"titulo": "Portada",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-bercalsa-02.jpg",
+"oficio": "montaje",
+"titulo": "Muros, moqueta, almacén y frontis",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-bercalsa-03.jpg",
+"oficio": "montaje",
+"titulo": "Ensamblaje · arco norte",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-bercalsa-04.jpg",
+"oficio": "montaje",
+"titulo": "Ensamblaje · arco oeste",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-bercalsa-05.jpg",
+"oficio": "montaje",
+"titulo": "Ensamblaje · arco este",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-bercalsa-06.jpg",
+"oficio": "montaje",
+"titulo": "Ensamblaje · columnas",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-bercalsa-07.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · fondo",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-bercalsa-08.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · costados",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-bercalsa-09.jpg",
+"oficio": "electricidad",
+"titulo": "Electricidad",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-bercalsa-10.jpg",
+"oficio": "rotulacion",
+"titulo": "Rotulación",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+}
+],
+"visor": {},
+"rot": [
+{
+"pieza": "Cartela",
+"w": 200.0,
+"h": 50.0,
+"material": "Carton Pluma",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-bercalsa-arte-01.jpg"
+}
+],
+"est": [
+{
+"concepto": "Frontis con columnas",
+"uds": 1.0
+},
+{
+"concepto": "Almacén 2 × 1 m",
+"uds": 1.0
+},
+{
+"concepto": "Moqueta naranja",
+"uds": 24.0
+},
+{
+"concepto": "Rastrel aglomerado · 12 × 280",
+"uds": 8.0
+},
+{
+"concepto": "Plancha 100 cm",
+"uds": 6.0
+},
+{
+"concepto": "H (columna)",
+"uds": 7.0
+},
+{
+"concepto": "Tapa de 17 cm · OSB",
+"uds": 2.0
+},
+{
+"concepto": "Panel de almacén 100 cm",
+"uds": 4.0
+},
+{
+"concepto": "Columna de frontis 20 × 20",
+"uds": 2.0
+},
+{
+"concepto": "Arco de frontis 20 × 30",
+"uds": 3.0
+},
+{
+"concepto": "Puerta de almacén 72 × 200 · derecha exterior",
+"uds": 1.0
+}
+],
+"ele": [
+{
+"concepto": "Cuadro 2,2 kW",
+"uds": 1.0
+},
+{
+"concepto": "TV 50\"",
+"uds": 1.0
+},
+{
+"concepto": "Suministro eléctrico 2.200 W II · 24 h",
+"uds": 1.0
+},
+{
+"concepto": "Foco LED 30 W",
+"uds": 4.0
+}
+],
+"acab": [],
+"avisos": []
+},
+{
+"id": "enomaq27-bevzero",
+"feria": "enomaq27",
+"marca": "BEVZERO",
+"pab": "P4",
+"ubic": "A/49",
+"modelo": "eco",
+"ancho": 4.0,
+"fondo": 4.0,
+"altura": 2.44,
+"muros": "O+N",
+"cuadro": "NE",
+"moqueta": "gris antracita",
+"pintura": null,
+"horario": null,
+"hojas": [
+{
+"f": "planos/enomaq27-bevzero-01.jpg",
+"oficio": "portada",
+"titulo": "Portada",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-bevzero-02.jpg",
+"oficio": "montaje",
+"titulo": "Muros y moqueta",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-bevzero-03.jpg",
+"oficio": "montaje",
+"titulo": "Alzados",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-bevzero-04.jpg",
+"oficio": "electricidad",
+"titulo": "Electricidad",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-bevzero-05.jpg",
+"oficio": "rotulacion",
+"titulo": "Rotulación",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+}
+],
+"visor": {},
+"rot": [
+{
+"pieza": "Frontal",
+"w": 383.0,
+"h": 244.0,
+"material": "Microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-bevzero-arte-01.jpg"
+},
+{
+"pieza": "Lateral",
+"w": 383.0,
+"h": 244.0,
+"material": "Microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-bevzero-arte-02.jpg"
+},
+{
+"pieza": "Mostrador",
+"w": 200.0,
+"h": 100.0,
+"material": "Vinilo Micropunto",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-bevzero-arte-03.jpg"
+},
+{
+"pieza": "Mostrador lat izq",
+"w": 50.0,
+"h": 100.0,
+"material": "Vinilo Micropunto",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-bevzero-arte-04.jpg"
+},
+{
+"pieza": "Mostrador lat der",
+"w": 50.0,
+"h": 100.0,
+"material": "Vinilo Micropunto",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-bevzero-arte-05.jpg"
+}
+],
+"est": [
+{
+"concepto": "Moqueta gris antracita",
+"uds": 16.0
+},
+{
+"concepto": "Plancha 100 cm",
+"uds": 7.0
+},
+{
+"concepto": "Plancha 83 cm",
+"uds": 1.0
+},
+{
+"concepto": "H (columna)",
+"uds": 10.0
+},
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 2.0
+},
+{
+"concepto": "Rastrel aglomerado · 12 × 280",
+"uds": 6.0
+}
+],
+"ele": [
+{
+"concepto": "Cuadro 2,2 kW",
+"uds": 1.0
+},
+{
+"concepto": "Cuadro 10 kW",
+"uds": 1.0
+},
+{
+"concepto": "Enchufe 230 V",
+"uds": 1.0
+},
+{
+"concepto": "TV 50\" con pie móvil",
+"uds": 1.0
+},
+{
+"concepto": "Suministro eléctrico 2.200 W II + 10.000 W III · horario de certamen",
+"uds": 1.0
+},
+{
+"concepto": "Foco LED 30 W",
+"uds": 4.0
+}
+],
+"acab": [
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 2.0
+}
+],
+"avisos": []
+},
+{
+"id": "enomaq27-biek-kapa",
+"feria": "enomaq27",
+"marca": "BIEK KAPA",
+"pab": "P6",
+"ubic": "02-04",
+"modelo": "madera",
+"ancho": 8.0,
+"fondo": 4.0,
+"altura": 2.8,
+"muros": "N+O+E",
+"cuadro": "NO",
+"moqueta": "gris antracita",
+"pintura": null,
+"horario": "24 h",
+"hojas": [
+{
+"f": "planos/enomaq27-biek-kapa-01.jpg",
+"oficio": "portada",
+"titulo": "Portada",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-biek-kapa-02.jpg",
+"oficio": "montaje",
+"titulo": "Muros, moqueta, almacén y frontis",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-biek-kapa-03.jpg",
+"oficio": "montaje",
+"titulo": "Ensamblaje · arco",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-biek-kapa-04.jpg",
+"oficio": "montaje",
+"titulo": "Ensamblaje · columna",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-biek-kapa-05.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · fondo",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-biek-kapa-06.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · laterales",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-biek-kapa-07.jpg",
+"oficio": "electricidad",
+"titulo": "Electricidad",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-biek-kapa-08.jpg",
+"oficio": "rotulacion",
+"titulo": "Rotulación",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+}
+],
+"visor": {},
+"rot": [
+{
+"pieza": "Cartela",
+"w": 800.0,
+"h": 50.0,
+"material": "Carton pluma 5 mm",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-biek-kapa-arte-01.jpg"
+},
+{
+"pieza": "Almacen pared",
+"w": 201.0,
+"h": 280.0,
+"material": "Lona frontlit",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-biek-kapa-arte-02.jpg"
+},
+{
+"pieza": "Mostrador",
+"w": 100.0,
+"h": 100.0,
+"material": "Vinilo micropunto",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-biek-kapa-arte-03.jpg"
+},
+{
+"pieza": "Frontal",
+"w": 565.0,
+"h": 280.0,
+"material": "Lona frontlit",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-biek-kapa-arte-04.jpg"
+},
+{
+"pieza": "Lateral derecha",
+"w": 383.0,
+"h": 280.0,
+"material": "Lona frontlit",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-biek-kapa-arte-05.jpg"
+},
+{
+"pieza": "Lateral izquierda",
+"w": 232.0,
+"h": 280.0,
+"material": "Lona frontlit",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-biek-kapa-arte-06.jpg"
+}
+],
+"est": [
+{
+"concepto": "Frontis con columnas",
+"uds": 1.0
+},
+{
+"concepto": "Almacén 1,5 × 2 m",
+"uds": 1.0
+},
+{
+"concepto": "Moqueta gris antracita",
+"uds": 32.0
+},
+{
+"concepto": "Rastrel aglomerado · 12 × 280",
+"uds": 15.0
+},
+{
+"concepto": "Plancha 100 cm (muros y paneles del almacén)",
+"uds": 16.0
+},
+{
+"concepto": "Plancha 83 cm",
+"uds": 2.0
+},
+{
+"concepto": "Plancha 50 cm",
+"uds": 1.0
+},
+{
+"concepto": "H (columna)",
+"uds": 19.0
+},
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 2.0
+},
+{
+"concepto": "Columna de frontis 20 × 20 × 250 (central)",
+"uds": 1.0
+},
+{
+"concepto": "Arco de frontis 20 × 30 × 766",
+"uds": 1.0
+},
+{
+"concepto": "Puerta de almacén 72 × 200 · derecha exterior",
+"uds": 1.0
+}
+],
+"ele": [
+{
+"concepto": "Cuadro 2,2 kW",
+"uds": 1.0
+},
+{
+"concepto": "Enchufe 230 V",
+"uds": 1.0
+},
+{
+"concepto": "Suministro eléctrico 2.200 W II · 24 h",
+"uds": 1.0
+},
+{
+"concepto": "Foco LED 30 W",
+"uds": 8.0
+}
+],
+"acab": [
+{
+"concepto": "Pintura blanco",
+"uds": 41.4
+},
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 2.0
+}
+],
+"avisos": []
+},
+{
+"id": "enomaq27-clc",
+"feria": "enomaq27",
+"marca": "CLC",
+"pab": "P4",
+"ubic": "044-046",
+"modelo": "madera",
+"ancho": 10.0,
+"fondo": 4.0,
+"altura": 2.8,
+"muros": "S+O",
+"cuadro": "SO",
+"moqueta": null,
+"pintura": null,
+"horario": null,
+"hojas": [
+{
+"f": "planos/enomaq27-clc-01.jpg",
+"oficio": "portada",
+"titulo": "Portada",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-clc-02.jpg",
+"oficio": "montaje",
+"titulo": "Muros, moqueta, almacén y frontis",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-clc-03.jpg",
+"oficio": "montaje",
+"titulo": "Ensamblaje · arco pasillo norte",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-clc-04.jpg",
+"oficio": "montaje",
+"titulo": "Ensamblaje · arco pasillo este",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-clc-05.jpg",
+"oficio": "montaje",
+"titulo": "Ensamblaje · columna de esquina",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-clc-06.jpg",
+"oficio": "montaje",
+"titulo": "Ensamblaje · columna intermedia",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-clc-07.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · fondo",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-clc-08.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · lateral",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-clc-09.jpg",
+"oficio": "electricidad",
+"titulo": "Electricidad",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-clc-10.jpg",
+"oficio": "rotulacion",
+"titulo": "Rotulación",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+}
+],
+"visor": {},
+"rot": [],
+"est": [
+{
+"concepto": "Frontis con columnas",
+"uds": 1.0
+},
+{
+"concepto": "Almacén 2 × 2 m",
+"uds": 1.0
+},
+{
+"concepto": "Moqueta gris antracita",
+"uds": 40.0
+},
+{
+"concepto": "Plancha 100 cm",
+"uds": 13.0
+},
+{
+"concepto": "Plancha 83 cm",
+"uds": 1.0
+},
+{
+"concepto": "H (columna)",
+"uds": 16.0
+},
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 2.0
+},
+{
+"concepto": "Panel de almacén 100 cm",
+"uds": 3.0
+},
+{
+"concepto": "Arco de frontis 20 × 30 (983 y 363)",
+"uds": 2.0
+},
+{
+"concepto": "Rastrel aglomerado · 12 × 280",
+"uds": 13.0
+},
+{
+"concepto": "Puerta de almacén 72 × 200 con cerradura · izquierda exterior",
+"uds": 1.0
+},
+{
+"concepto": "Columna de frontis 20 × 20 × 250 (la de esquina y la intermedia)",
+"uds": 2.0
+}
+],
+"ele": [
+{
+"concepto": "Cuadro 2,2 kW",
+"uds": 1.0
+},
+{
+"concepto": "Foco LED 30 W",
+"uds": 2.0
+},
+{
+"concepto": "Enchufe 230 V",
+"uds": 1.0
+},
+{
+"concepto": "Suministro eléctrico 2.200 W II · 24 h",
+"uds": 1.0
+},
+{
+"concepto": "Foco LED 30 W (de serie; los 2 adicionales, en el pedido)",
+"uds": 7.0
+}
+],
+"acab": [
+{
+"concepto": "Pintura blanco",
+"uds": 39.2
+},
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 2.0
+}
+],
+"avisos": []
+},
+{
+"id": "enomaq27-dobot",
+"feria": "enomaq27",
+"marca": "DOBOT",
+"pab": "P8",
+"ubic": "066-067",
+"modelo": "eco",
+"ancho": 6.0,
+"fondo": 4.0,
+"altura": 2.44,
+"muros": "S+O",
+"cuadro": "SO",
+"moqueta": "gris antracita",
+"pintura": null,
+"horario": "certamen",
+"hojas": [
+{
+"f": "planos/enomaq27-dobot-01.jpg",
+"oficio": "portada",
+"titulo": "Portada",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-dobot-02.jpg",
+"oficio": "montaje",
+"titulo": "Muros, moqueta y almacén",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-dobot-03.jpg",
+"oficio": "montaje",
+"titulo": "Alzados",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-dobot-04.jpg",
+"oficio": "electricidad",
+"titulo": "Electricidad",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-dobot-05.jpg",
+"oficio": "rotulacion",
+"titulo": "Rotulación",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+}
+],
+"visor": {},
+"rot": [
+{
+"pieza": "Almacen cara de la puerta",
+"w": 100.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-dobot-arte-01.jpg"
+},
+{
+"pieza": "Almacen frente",
+"w": 201.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-dobot-arte-02.jpg"
+},
+{
+"pieza": "Mostrador",
+"w": 100.0,
+"h": 100.0,
+"material": "Vinilo micropunto",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-dobot-arte-03.jpg"
+},
+{
+"pieza": "Frontal",
+"w": 382.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-dobot-arte-04.jpg"
+},
+{
+"pieza": "Lateral derecha",
+"w": 283.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-dobot-arte-05.jpg"
+}
+],
+"est": [
+{
+"concepto": "Almacén 2 × 1 m · interior pintado",
+"uds": 1.0
+},
+{
+"concepto": "Moqueta gris antracita",
+"uds": 24.0
+},
+{
+"concepto": "Rastrel aglomerado · 12 × 280",
+"uds": 10.0
+},
+{
+"concepto": "Plancha 100 cm (muros y paneles del almacén)",
+"uds": 11.0
+},
+{
+"concepto": "Plancha 83 cm",
+"uds": 1.0
+},
+{
+"concepto": "H (columna)",
+"uds": 12.0
+},
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 2.0
+},
+{
+"concepto": "Puerta de almacén 72 × 200 · izquierda exterior",
+"uds": 1.0
+}
+],
+"ele": [
+{
+"concepto": "Cuadro 6,6 kW",
+"uds": 1.0
+},
+{
+"concepto": "Enchufe 230 V",
+"uds": 4.0
+},
+{
+"concepto": "TV 55\" con soporte",
+"uds": 1.0
+},
+{
+"concepto": "Suministro eléctrico 6.600 W II · horario de certamen",
+"uds": 1.0
+},
+{
+"concepto": "Foco LED 30 W",
+"uds": 6.0
+}
+],
+"acab": [
+{
+"concepto": "Almacén 2 × 1 m · interior pintado",
+"uds": 1.0
+},
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 2.0
+}
+],
+"avisos": []
+},
 {
 "id": "enomaq27-donaldson",
 "feria": "enomaq27",
@@ -239,23 +1640,23 @@
 "visor_fecha": "2026-12-02"
 },
 {
-"id": "enomaq27-inoxpa",
+"id": "enomaq27-enoveneta",
 "feria": "enomaq27",
-"marca": "INOXPA",
+"marca": "ENOVENETA",
 "pab": "P4",
-"ubic": "A/10-12",
-"modelo": "eco",
-"ancho": 6.0,
-"fondo": 5.0,
-"altura": 2.44,
-"muros": "E",
-"cuadro": "E",
+"ubic": "C 30-34",
+"modelo": "madera",
+"ancho": 6.5,
+"fondo": 8.0,
+"altura": 2.8,
+"muros": "E+S",
+"cuadro": "SE",
 "moqueta": "gris antracita",
-"pintura": null,
+"pintura": "blanco",
 "horario": "24 h",
 "hojas": [
 {
-"f": "planos/enomaq27-inoxpa-01.jpg",
+"f": "planos/enomaq27-enoveneta-01.jpg",
 "oficio": "portada",
 "titulo": "Portada",
 "w": 1754,
@@ -263,7 +1664,7 @@
 "fecha": "2026-12-29"
 },
 {
-"f": "planos/enomaq27-inoxpa-02.jpg",
+"f": "planos/enomaq27-enoveneta-02.jpg",
 "oficio": "montaje",
 "titulo": "Muros, moqueta y almacén",
 "w": 1754,
@@ -271,7 +1672,7 @@
 "fecha": "2026-12-29"
 },
 {
-"f": "planos/enomaq27-inoxpa-03.jpg",
+"f": "planos/enomaq27-enoveneta-03.jpg",
 "oficio": "montaje",
 "titulo": "Alzados · fondo",
 "w": 1754,
@@ -279,15 +1680,15 @@
 "fecha": "2026-12-29"
 },
 {
-"f": "planos/enomaq27-inoxpa-04.jpg",
+"f": "planos/enomaq27-enoveneta-04.jpg",
 "oficio": "montaje",
-"titulo": "Alzados · costados",
+"titulo": "Alzados · lateral",
 "w": 1754,
 "h": 1241,
 "fecha": "2026-12-29"
 },
 {
-"f": "planos/enomaq27-inoxpa-05.jpg",
+"f": "planos/enomaq27-enoveneta-05.jpg",
 "oficio": "electricidad",
 "titulo": "Electricidad",
 "w": 1754,
@@ -295,130 +1696,40 @@
 "fecha": "2026-12-29"
 },
 {
-"f": "planos/enomaq27-inoxpa-06.jpg",
-"oficio": "electricidad",
-"titulo": "Electricidad · alzado de la tv",
-"w": 1754,
-"h": 1241,
-"fecha": "2026-12-29"
-},
-{
-"f": "planos/enomaq27-inoxpa-07.jpg",
+"f": "planos/enomaq27-enoveneta-06.jpg",
 "oficio": "rotulacion",
-"titulo": "Rotulación",
+"titulo": "Rotulación (del expositor)",
 "w": 1754,
 "h": 1241,
 "fecha": "2026-12-29"
 }
 ],
-"visor": {
-"montaje": {
-"f": "visores/enomaq27-inoxpa-montaje.html",
-"kb": 4818
-},
-"pintura": {
-"f": "visores/enomaq27-inoxpa-pintura.html",
-"kb": 1124
-},
-"rotulacion": {
-"f": "visores/enomaq27-inoxpa-rotulacion.html",
-"kb": 1655
-},
-"electricidad": {
-"f": "visores/enomaq27-inoxpa-electricidad.html",
-"kb": 1125
-}
-},
-"rot": [
-{
-"pieza": "Almacen cara al stand",
-"w": 202.0,
-"h": 244.0,
-"material": "Carton microcanal",
-"estado": "ok imprenta",
-"img": "planos/enomaq27-inoxpa-arte-01.jpg"
-},
-{
-"pieza": "Almacen cara de la puerta",
-"w": 100.0,
-"h": 244.0,
-"material": "Carton microcanal",
-"estado": "ok imprenta",
-"img": "planos/enomaq27-inoxpa-arte-02.jpg"
-},
-{
-"pieza": "Almacen cara sur",
-"w": 100.0,
-"h": 244.0,
-"material": "Carton microcanal",
-"estado": "ok imprenta",
-"img": "planos/enomaq27-inoxpa-arte-03.jpg"
-},
-{
-"pieza": "Almacen pared lado norte del",
-"w": 199.0,
-"h": 244.0,
-"material": "Carton microcanal",
-"estado": "ok imprenta",
-"img": "planos/enomaq27-inoxpa-arte-04.jpg"
-},
-{
-"pieza": "Almacen pared lado sur del",
-"w": 199.0,
-"h": 244.0,
-"material": "Carton microcanal",
-"estado": "ok imprenta",
-"img": "planos/enomaq27-inoxpa-arte-05.jpg"
-},
-{
-"pieza": "Mostrador",
-"w": 103.0,
-"h": 102.0,
-"material": "Vinilo micropunto",
-"estado": "ok imprenta",
-"img": "planos/enomaq27-inoxpa-arte-06.jpg"
-},
-{
-"pieza": "Podium 100 frontal",
-"w": 100.0,
-"h": 100.0,
-"material": "Corte de vinilo",
-"estado": "ok imprenta",
-"img": "planos/enomaq27-inoxpa-arte-07.jpg"
-},
-{
-"pieza": "Podium 80 frontal",
-"w": 80.0,
-"h": 100.0,
-"material": "Corte de vinilo",
-"estado": "ok imprenta",
-"img": "planos/enomaq27-inoxpa-arte-08.jpg"
-}
-],
+"visor": {},
+"rot": [],
 "est": [
 {
-"concepto": "Almacén 2 × 1 m",
+"concepto": "Almacén 2 × 2 m",
 "uds": 1.0
 },
 {
 "concepto": "Moqueta gris antracita",
-"uds": 30.0
+"uds": 52.0
 },
 {
 "concepto": "Rastrel aglomerado · 12 × 280",
-"uds": 8.0
+"uds": 14.0
 },
 {
-"concepto": "Plancha 100 cm",
-"uds": 6.0
+"concepto": "Plancha 100 cm (muros y paneles del almacén)",
+"uds": 17.0
 },
 {
-"concepto": "Panel de almacén 100 cm",
-"uds": 3.0
+"concepto": "Plancha 33 cm",
+"uds": 1.0
 },
 {
 "concepto": "H (columna)",
-"uds": 7.0
+"uds": 17.0
 },
 {
 "concepto": "Tapa 17 cm · pintura blanca",
@@ -431,34 +1742,29 @@
 ],
 "ele": [
 {
-"concepto": "Cuadro 3,3 kW",
+"concepto": "Cuadro 2,2 kW",
 "uds": 1.0
 },
 {
-"concepto": "Enchufe 230 V",
-"uds": 5.0
-},
-{
-"concepto": "TV 60\"",
-"uds": 1.0
-},
-{
-"concepto": "Suministro eléctrico 3.300 W II · 24 h",
+"concepto": "Suministro eléctrico 2.200 W II · 24 h",
 "uds": 1.0
 },
 {
 "concepto": "Foco LED 30 W",
-"uds": 3.0
+"uds": 9.0
 }
 ],
 "acab": [
+{
+"concepto": "Pintura blanco",
+"uds": 40.6
+},
 {
 "concepto": "Tapa 17 cm · pintura blanca",
 "uds": 2.0
 }
 ],
-"avisos": [],
-"visor_fecha": "2026-12-29"
+"avisos": []
 },
 {
 "id": "enomaq27-foss-iberia",
@@ -708,6 +2014,2850 @@
 "acab": [],
 "avisos": [],
 "visor_fecha": "2026-12-29"
+},
+{
+"id": "enomaq27-foss-iberia-aceituna",
+"feria": "enomaq27",
+"marca": "FOSS IBERIA (ACEITUNA)",
+"pab": "P5",
+"ubic": "017-018",
+"modelo": "madera",
+"ancho": 7.0,
+"fondo": 3.0,
+"altura": 2.8,
+"muros": "N+E",
+"cuadro": "NE",
+"moqueta": "azul eléctrico",
+"pintura": "blanco + RAL 5002",
+"horario": "certamen",
+"hojas": [
+{
+"f": "planos/enomaq27-foss-iberia-aceituna-01.jpg",
+"oficio": "portada",
+"titulo": "Portada",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-foss-iberia-aceituna-02.jpg",
+"oficio": "montaje",
+"titulo": "Muros, moqueta, almacén y frontis",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-foss-iberia-aceituna-03.jpg",
+"oficio": "montaje",
+"titulo": "Ensamblaje · arco pasillo sur",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-foss-iberia-aceituna-04.jpg",
+"oficio": "montaje",
+"titulo": "Ensamblaje · arco pasillo oeste",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-foss-iberia-aceituna-05.jpg",
+"oficio": "montaje",
+"titulo": "Ensamblaje · columna",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-foss-iberia-aceituna-06.jpg",
+"oficio": "montaje",
+"titulo": "Alzados",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-foss-iberia-aceituna-07.jpg",
+"oficio": "electricidad",
+"titulo": "Electricidad",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-foss-iberia-aceituna-08.jpg",
+"oficio": "rotulacion",
+"titulo": "Rotulación",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+}
+],
+"visor": {},
+"rot": [
+{
+"pieza": "Cartela",
+"w": 200.0,
+"h": 50.0,
+"material": "Carton pluma 5 mm",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-foss-iberia-aceituna-arte-01.jpg"
+},
+{
+"pieza": "Logotipo",
+"w": 200.0,
+"h": 50.0,
+"material": "PVC 3mm RECORTADO",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-foss-iberia-aceituna-arte-02.jpg"
+},
+{
+"pieza": "Mostrador 1 nirs ds2500 l",
+"w": 100.0,
+"h": 100.0,
+"material": "Vinilo micropunto",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-foss-iberia-aceituna-arte-03.jpg"
+},
+{
+"pieza": "Mostrador 2 olivescan 2",
+"w": 100.0,
+"h": 100.0,
+"material": "Vinilo micropunto",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-foss-iberia-aceituna-arte-04.jpg"
+},
+{
+"pieza": "Frontal",
+"w": 482.0,
+"h": 280.0,
+"material": "Lona frontlit",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-foss-iberia-aceituna-arte-05.jpg"
+}
+],
+"est": [
+{
+"concepto": "Almacén 2 × 1 m",
+"uds": 1.0
+},
+{
+"concepto": "Frontis con columnas",
+"uds": 1.0
+},
+{
+"concepto": "Moqueta azul eléctrico",
+"uds": 21.0
+},
+{
+"concepto": "Plancha 100 cm",
+"uds": 9.0
+},
+{
+"concepto": "Plancha 83 cm",
+"uds": 1.0
+},
+{
+"concepto": "H (columna)",
+"uds": 12.0
+},
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 2.0
+},
+{
+"concepto": "Panel de almacén 100 cm",
+"uds": 2.0
+},
+{
+"concepto": "Columna de frontis 20 × 20",
+"uds": 1.0
+},
+{
+"concepto": "Arco de frontis 20 × 30",
+"uds": 2.0
+},
+{
+"concepto": "Rastrel aglomerado · 12 × 280",
+"uds": 10.0
+},
+{
+"concepto": "Puerta de almacén 72 × 200 · izquierda exterior",
+"uds": 1.0
+}
+],
+"ele": [
+{
+"concepto": "Cuadro 2,2 kW",
+"uds": 1.0
+},
+{
+"concepto": "Enchufe 230 V",
+"uds": 3.0
+},
+{
+"concepto": "Suministro eléctrico 2.200 W II · horario de certamen",
+"uds": 1.0
+},
+{
+"concepto": "Foco LED 30 W",
+"uds": 5.0
+}
+],
+"acab": [
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 2.0
+},
+{
+"concepto": "Pintura blanco",
+"uds": 5.1
+},
+{
+"concepto": "Pintura azul RAL 5002",
+"uds": 16.6
+}
+],
+"avisos": []
+},
+{
+"id": "enomaq27-ihress",
+"feria": "enomaq27",
+"marca": "IHRESS",
+"pab": "P8",
+"ubic": "L-M/35-40",
+"modelo": "eco",
+"ancho": 6.0,
+"fondo": 7.0,
+"altura": 2.44,
+"muros": "S",
+"cuadro": "SO",
+"moqueta": null,
+"pintura": null,
+"horario": null,
+"hojas": [
+{
+"f": "planos/enomaq27-ihress-01.jpg",
+"oficio": "portada",
+"titulo": "Portada",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-ihress-02.jpg",
+"oficio": "montaje",
+"titulo": "Muros, moqueta y almacén",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-ihress-03.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · fondo",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-ihress-04.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · costado calle m",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-ihress-05.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · costado calle l",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-ihress-06.jpg",
+"oficio": "electricidad",
+"titulo": "Electricidad y rigging",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-ihress-07.jpg",
+"oficio": "montaje",
+"titulo": "Rigging · alzados",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-ihress-08.jpg",
+"oficio": "rotulacion",
+"titulo": "Rotulación",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+}
+],
+"visor": {},
+"rot": [
+{
+"pieza": "Almacen cara a la calle l",
+"w": 117.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-ihress-arte-01.jpg"
+},
+{
+"pieza": "Almacen cara al stand",
+"w": 202.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-ihress-arte-02.jpg"
+},
+{
+"pieza": "Almacen cara de la puerta",
+"w": 100.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-ihress-arte-03.jpg"
+},
+{
+"pieza": "Lateral",
+"w": 399.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-ihress-arte-04.jpg"
+},
+{
+"pieza": "Aereo cara exterior",
+"w": 1100.0,
+"h": 100.0,
+"material": "PP alveolar 3mm",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-ihress-arte-05.jpg"
+},
+{
+"pieza": "Aereo cara interior",
+"w": 1100.0,
+"h": 100.0,
+"material": "PP alveolar 3mm",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-ihress-arte-06.jpg"
+},
+{
+"pieza": "Mostrador",
+"w": 120.0,
+"h": 100.0,
+"material": "Microcanal MOSTRADOR ECO",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-ihress-arte-07.jpg"
+},
+{
+"pieza": "Mostrador lateral 1",
+"w": 40.0,
+"h": 100.0,
+"material": "Microcanal MOSTRADOR ECO",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-ihress-arte-08.jpg"
+},
+{
+"pieza": "Mostrador lateral 2",
+"w": 40.0,
+"h": 100.0,
+"material": "Microcanal MOSTRADOR ECO",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-ihress-arte-09.jpg"
+}
+],
+"est": [
+{
+"concepto": "Almacén 2 × 1 m",
+"uds": 1.0
+},
+{
+"concepto": "Moqueta gris antracita",
+"uds": 42.0
+},
+{
+"concepto": "Plancha 100 cm",
+"uds": 6.0
+},
+{
+"concepto": "Panel de almacén 100 cm",
+"uds": 3.0
+},
+{
+"concepto": "H (columna)",
+"uds": 7.0
+},
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 1.0
+},
+{
+"concepto": "Rastrel aglomerado · 12 × 280",
+"uds": 8.0
+},
+{
+"concepto": "Puerta de almacén 72 × 200 · izquierda exterior",
+"uds": 1.0
+}
+],
+"ele": [
+{
+"concepto": "Suministro eléctrico 3.300 W II · horario de certamen",
+"uds": 1.0
+},
+{
+"concepto": "Cuadro 3,3 kW · stand y rigging (en el almacén)",
+"uds": 1.0
+},
+{
+"concepto": "Regleta en el cuadro (2 enchufes 230 V del almacén)",
+"uds": 1.0
+},
+{
+"concepto": "Foco LED 30 W",
+"uds": 4.0
+}
+],
+"acab": [
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 1.0
+}
+],
+"avisos": []
+},
+{
+"id": "enomaq27-inoxpa",
+"feria": "enomaq27",
+"marca": "INOXPA",
+"pab": "P4",
+"ubic": "A/10-12",
+"modelo": "eco",
+"ancho": 6.0,
+"fondo": 5.0,
+"altura": 2.44,
+"muros": "E",
+"cuadro": "E",
+"moqueta": "gris antracita",
+"pintura": null,
+"horario": "24 h",
+"hojas": [
+{
+"f": "planos/enomaq27-inoxpa-01.jpg",
+"oficio": "portada",
+"titulo": "Portada",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-inoxpa-02.jpg",
+"oficio": "montaje",
+"titulo": "Muros, moqueta y almacén",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-inoxpa-03.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · fondo",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-inoxpa-04.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · costados",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-inoxpa-05.jpg",
+"oficio": "electricidad",
+"titulo": "Electricidad",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-inoxpa-06.jpg",
+"oficio": "electricidad",
+"titulo": "Electricidad · alzado de la tv",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-inoxpa-07.jpg",
+"oficio": "rotulacion",
+"titulo": "Rotulación",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+}
+],
+"visor": {
+"montaje": {
+"f": "visores/enomaq27-inoxpa-montaje.html",
+"kb": 4818
+},
+"pintura": {
+"f": "visores/enomaq27-inoxpa-pintura.html",
+"kb": 1124
+},
+"rotulacion": {
+"f": "visores/enomaq27-inoxpa-rotulacion.html",
+"kb": 1655
+},
+"electricidad": {
+"f": "visores/enomaq27-inoxpa-electricidad.html",
+"kb": 1125
+}
+},
+"rot": [
+{
+"pieza": "Almacen cara al stand",
+"w": 202.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-inoxpa-arte-01.jpg"
+},
+{
+"pieza": "Almacen cara de la puerta",
+"w": 100.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-inoxpa-arte-02.jpg"
+},
+{
+"pieza": "Almacen cara sur",
+"w": 100.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-inoxpa-arte-03.jpg"
+},
+{
+"pieza": "Almacen pared lado norte del",
+"w": 199.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-inoxpa-arte-04.jpg"
+},
+{
+"pieza": "Almacen pared lado sur del",
+"w": 199.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-inoxpa-arte-05.jpg"
+},
+{
+"pieza": "Mostrador",
+"w": 103.0,
+"h": 102.0,
+"material": "Vinilo micropunto",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-inoxpa-arte-06.jpg"
+},
+{
+"pieza": "Podium 100 frontal",
+"w": 100.0,
+"h": 100.0,
+"material": "Corte de vinilo",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-inoxpa-arte-07.jpg"
+},
+{
+"pieza": "Podium 80 frontal",
+"w": 80.0,
+"h": 100.0,
+"material": "Corte de vinilo",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-inoxpa-arte-08.jpg"
+}
+],
+"est": [
+{
+"concepto": "Almacén 2 × 1 m",
+"uds": 1.0
+},
+{
+"concepto": "Moqueta gris antracita",
+"uds": 30.0
+},
+{
+"concepto": "Rastrel aglomerado · 12 × 280",
+"uds": 8.0
+},
+{
+"concepto": "Plancha 100 cm",
+"uds": 6.0
+},
+{
+"concepto": "Panel de almacén 100 cm",
+"uds": 3.0
+},
+{
+"concepto": "H (columna)",
+"uds": 7.0
+},
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 2.0
+},
+{
+"concepto": "Puerta de almacén 72 × 200 · izquierda exterior",
+"uds": 1.0
+}
+],
+"ele": [
+{
+"concepto": "Cuadro 3,3 kW",
+"uds": 1.0
+},
+{
+"concepto": "Enchufe 230 V",
+"uds": 5.0
+},
+{
+"concepto": "TV 60\"",
+"uds": 1.0
+},
+{
+"concepto": "Suministro eléctrico 3.300 W II · 24 h",
+"uds": 1.0
+},
+{
+"concepto": "Foco LED 30 W",
+"uds": 3.0
+}
+],
+"acab": [
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 2.0
+}
+],
+"avisos": [],
+"visor_fecha": "2026-12-29"
+},
+{
+"id": "enomaq27-intrafluid",
+"feria": "enomaq27",
+"marca": "INTRAFLUID",
+"pab": "P4",
+"ubic": "C/1",
+"modelo": "eco",
+"ancho": 7.0,
+"fondo": 3.0,
+"altura": 2.44,
+"muros": "S+O",
+"cuadro": "SO",
+"moqueta": null,
+"pintura": null,
+"horario": null,
+"hojas": [
+{
+"f": "planos/enomaq27-intrafluid-01.jpg",
+"oficio": "portada",
+"titulo": "Portada",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-intrafluid-02.jpg",
+"oficio": "montaje",
+"titulo": "Muros, moqueta y almacén",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-intrafluid-03.jpg",
+"oficio": "montaje",
+"titulo": "Alzados",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-intrafluid-04.jpg",
+"oficio": "montaje",
+"titulo": "Almacén · trasera en perspectiva",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-intrafluid-05.jpg",
+"oficio": "electricidad",
+"titulo": "Electricidad",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-intrafluid-06.jpg",
+"oficio": "rotulacion",
+"titulo": "Rotulación (artes pendientes)",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+}
+],
+"visor": {},
+"rot": [],
+"est": [
+{
+"concepto": "Almacén 2 × 1 m",
+"uds": 1.0
+},
+{
+"concepto": "Moqueta burdeos",
+"uds": 21.0
+},
+{
+"concepto": "Plancha 83 cm",
+"uds": 1.0
+},
+{
+"concepto": "H (columna)",
+"uds": 12.0
+},
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 2.0
+},
+{
+"concepto": "Panel de almacén 100 × 280",
+"uds": 2.0
+},
+{
+"concepto": "Rastrel aglomerado · 12 × 280",
+"uds": 10.0
+},
+{
+"concepto": "Puerta de almacén 72 × 200 · panel de 100 × 280 · izquierda exterior",
+"uds": 1.0
+},
+{
+"concepto": "Plancha 100 cm",
+"uds": 11.0
+}
+],
+"ele": [
+{
+"concepto": "Cuadro 2,2 kW",
+"uds": 1.0
+},
+{
+"concepto": "Suministro eléctrico 2.200 W II · 24 h",
+"uds": 1.0
+},
+{
+"concepto": "Foco LED 30 W",
+"uds": 5.0
+}
+],
+"acab": [
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 2.0
+},
+{
+"concepto": "Pintura blanca · traseras del almacén, la cara que da al vecino (asoma sobre los muros de 244)",
+"uds": 1.1
+}
+],
+"avisos": []
+},
+{
+"id": "enomaq27-kete-group",
+"feria": "enomaq27",
+"marca": "KETE GROUP",
+"pab": "P8",
+"ubic": "N-O/39-42",
+"modelo": "eco",
+"ancho": 5.0,
+"fondo": 4.0,
+"altura": 2.44,
+"muros": "N",
+"cuadro": "NE",
+"moqueta": "gris antracita",
+"pintura": null,
+"horario": "certamen",
+"hojas": [
+{
+"f": "planos/enomaq27-kete-group-01.jpg",
+"oficio": "portada",
+"titulo": "Portada",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-kete-group-02.jpg",
+"oficio": "montaje",
+"titulo": "Muros, moqueta y almacén",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-kete-group-03.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · fondo",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-kete-group-04.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · costados",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-kete-group-05.jpg",
+"oficio": "electricidad",
+"titulo": "Electricidad",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-kete-group-06.jpg",
+"oficio": "electricidad",
+"titulo": "Electricidad · alzado de la tv",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-kete-group-07.jpg",
+"oficio": "rotulacion",
+"titulo": "Rotulación",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+}
+],
+"visor": {},
+"rot": [
+{
+"pieza": "Lateral",
+"w": 399.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-kete-group-arte-01.jpg"
+},
+{
+"pieza": "Almacen cara de la puerta",
+"w": 100.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-kete-group-arte-02.jpg"
+},
+{
+"pieza": "Almacen cara al stand",
+"w": 102.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-kete-group-arte-03.jpg"
+},
+{
+"pieza": "Almacen cara a la calle o",
+"w": 117.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-kete-group-arte-04.jpg"
+},
+{
+"pieza": "Mostrador",
+"w": 150.0,
+"h": 100.0,
+"material": "Vinilo micropunto",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-kete-group-arte-05.jpg"
+}
+],
+"est": [
+{
+"concepto": "Almacén 1 × 1 m",
+"uds": 1.0
+},
+{
+"concepto": "Moqueta gris antracita",
+"uds": 20.0
+},
+{
+"concepto": "Rastrel aglomerado · 12 × 280",
+"uds": 6.0
+},
+{
+"concepto": "Plancha 100 cm",
+"uds": 5.0
+},
+{
+"concepto": "Panel de almacén 100 cm",
+"uds": 2.0
+},
+{
+"concepto": "H (columna)",
+"uds": 6.0
+},
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 1.0
+},
+{
+"concepto": "Puerta de almacén 72 × 200 · izquierda exterior",
+"uds": 1.0
+}
+],
+"ele": [
+{
+"concepto": "Cuadro 2,2 kW",
+"uds": 1.0
+},
+{
+"concepto": "Enchufe 230 V",
+"uds": 1.0
+},
+{
+"concepto": "TV 65\"",
+"uds": 1.0
+},
+{
+"concepto": "Suministro eléctrico 2.200 W II · horario de certamen",
+"uds": 1.0
+},
+{
+"concepto": "Foco LED 30 W",
+"uds": 4.0
+}
+],
+"acab": [
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 1.0
+}
+],
+"avisos": []
+},
+{
+"id": "enomaq27-markas",
+"feria": "enomaq27",
+"marca": "MARKAS",
+"pab": "P5",
+"ubic": "B/6-8",
+"modelo": "madera",
+"ancho": 4.5,
+"fondo": 5.5,
+"altura": 2.8,
+"muros": "N+E",
+"cuadro": "NE",
+"moqueta": null,
+"pintura": null,
+"horario": null,
+"hojas": [
+{
+"f": "planos/enomaq27-markas-01.jpg",
+"oficio": "portada",
+"titulo": "Portada",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-markas-02.jpg",
+"oficio": "montaje",
+"titulo": "Muros, moqueta, almacén y frontis",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-markas-03.jpg",
+"oficio": "montaje",
+"titulo": "Ensamblaje · arco calle b",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-markas-04.jpg",
+"oficio": "montaje",
+"titulo": "Ensamblaje · arco pasillo",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-markas-05.jpg",
+"oficio": "montaje",
+"titulo": "Ensamblaje · columna",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-markas-06.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · almacén",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-markas-07.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · lateral",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-markas-08.jpg",
+"oficio": "electricidad",
+"titulo": "Electricidad",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-markas-09.jpg",
+"oficio": "rotulacion",
+"titulo": "Rotulación",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+}
+],
+"visor": {},
+"rot": [
+{
+"pieza": "Mostrador",
+"w": 100.0,
+"h": 100.0,
+"material": "Vinilo micropunto",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-markas-arte-01.jpg"
+},
+{
+"pieza": "Mostrador lat der",
+"w": 50.0,
+"h": 100.0,
+"material": "Vinilo micropunto",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-markas-arte-02.jpg"
+},
+{
+"pieza": "Mostrador lat izq",
+"w": 50.0,
+"h": 100.0,
+"material": "Vinilo micropunto",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-markas-arte-03.jpg"
+},
+{
+"pieza": "Lateral",
+"w": 433.0,
+"h": 280.0,
+"material": "Lona frontlit",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-markas-arte-04.jpg"
+},
+{
+"pieza": "Almacen cara al stand",
+"w": 434.0,
+"h": 280.0,
+"material": "Lona frontlit",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-markas-arte-05.jpg"
+},
+{
+"pieza": "Cartela calle b",
+"w": 550.0,
+"h": 50.0,
+"material": "Carton pluma 5mm",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-markas-arte-06.jpg"
+},
+{
+"pieza": "Cartela pasillo",
+"w": 450.0,
+"h": 50.0,
+"material": "Carton pluma 5mm",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-markas-arte-07.jpg"
+}
+],
+"est": [
+{
+"concepto": "Frontis con columnas",
+"uds": 1.0
+},
+{
+"concepto": "Almacén 1 × 4,5 m",
+"uds": 1.0
+},
+{
+"concepto": "Moqueta gris antracita",
+"uds": 24.75
+},
+{
+"concepto": "Plancha 100 cm",
+"uds": 9.0
+},
+{
+"concepto": "Plancha 50 cm",
+"uds": 1.0
+},
+{
+"concepto": "Plancha 33 cm",
+"uds": 1.0
+},
+{
+"concepto": "H (columna)",
+"uds": 13.0
+},
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 2.0
+},
+{
+"concepto": "Panel de almacén 33 cm",
+"uds": 1.0
+},
+{
+"concepto": "Columna de frontis 20 × 20",
+"uds": 1.0
+},
+{
+"concepto": "Arco de frontis 20 × 30",
+"uds": 2.0
+},
+{
+"concepto": "Rastrel aglomerado · 12 × 280",
+"uds": 13.0
+},
+{
+"concepto": "Panel de almacén 100 cm",
+"uds": 4.0
+},
+{
+"concepto": "Puerta de almacén 72 × 200 · izquierda interior",
+"uds": 1.0
+}
+],
+"ele": [
+{
+"concepto": "Cuadro 2,2 kW",
+"uds": 1.0
+},
+{
+"concepto": "Foco LED adicional (proyector)",
+"uds": 6.0
+},
+{
+"concepto": "Suministro eléctrico 2.200 W II · horario de certamen",
+"uds": 1.0
+},
+{
+"concepto": "Foco LED 30 W (de serie)",
+"uds": 4.0
+}
+],
+"acab": [
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 2.0
+},
+{
+"concepto": "Pintura blanca · cara de la puerta del almacén",
+"uds": 1.4
+}
+],
+"avisos": []
+},
+{
+"id": "enomaq27-mecyplastec",
+"feria": "enomaq27",
+"marca": "MECYPLASTEC",
+"pab": "P8",
+"ubic": "93",
+"modelo": "eco",
+"ancho": 4.0,
+"fondo": 4.0,
+"altura": 2.44,
+"muros": "O+S+E",
+"cuadro": "SE",
+"moqueta": "gris antracita",
+"pintura": null,
+"horario": "certamen",
+"hojas": [
+{
+"f": "planos/enomaq27-mecyplastec-01.jpg",
+"oficio": "portada",
+"titulo": "Portada",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-mecyplastec-02.jpg",
+"oficio": "montaje",
+"titulo": "Muros, moqueta y almacén",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-mecyplastec-03.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · fondo",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-mecyplastec-04.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · laterales",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-mecyplastec-05.jpg",
+"oficio": "electricidad",
+"titulo": "Electricidad",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-mecyplastec-06.jpg",
+"oficio": "rotulacion",
+"titulo": "Rotulación",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+}
+],
+"visor": {},
+"rot": [
+{
+"pieza": "Almacen cara al stand",
+"w": 101.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-mecyplastec-arte-01.jpg"
+},
+{
+"pieza": "Almacen cara de la puerta",
+"w": 100.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-mecyplastec-arte-02.jpg"
+},
+{
+"pieza": "Mostrador",
+"w": 100.0,
+"h": 100.0,
+"material": "Vinilo micropunto",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-mecyplastec-arte-03.jpg"
+},
+{
+"pieza": "Frontal",
+"w": 265.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-mecyplastec-arte-04.jpg"
+},
+{
+"pieza": "Lateral derecha",
+"w": 383.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-mecyplastec-arte-05.jpg"
+},
+{
+"pieza": "Lateral izquierda",
+"w": 283.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-mecyplastec-arte-06.jpg"
+}
+],
+"est": [
+{
+"concepto": "Almacén 1 × 1 m",
+"uds": 1.0
+},
+{
+"concepto": "Moqueta gris antracita",
+"uds": 16.0
+},
+{
+"concepto": "Plancha 100 cm",
+"uds": 10.0
+},
+{
+"concepto": "Plancha 83 cm",
+"uds": 2.0
+},
+{
+"concepto": "H (columna)",
+"uds": 15.0
+},
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 2.0
+},
+{
+"concepto": "Panel de almacén 100 cm",
+"uds": 1.0
+},
+{
+"concepto": "Rastrel aglomerado · 12 × 280",
+"uds": 10.0
+},
+{
+"concepto": "Puerta de almacén 72 × 200 · derecha exterior",
+"uds": 1.0
+}
+],
+"ele": [
+{
+"concepto": "Cuadro 2,2 kW",
+"uds": 1.0
+},
+{
+"concepto": "Enchufe 230 V",
+"uds": 1.0
+},
+{
+"concepto": "Suministro eléctrico 2.200 W II · horario de certamen",
+"uds": 1.0
+},
+{
+"concepto": "Foco LED 30 W",
+"uds": 5.0
+}
+],
+"acab": [
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 2.0
+}
+],
+"avisos": []
+},
+{
+"id": "enomaq27-mureco",
+"feria": "enomaq27",
+"marca": "MURECO",
+"pab": "P8",
+"ubic": "E-F/13-18",
+"modelo": "diseño",
+"ancho": 10.0,
+"fondo": 9.0,
+"altura": 3.6,
+"muros": "N",
+"cuadro": "NO",
+"moqueta": "azul ducados + negro + burdeos + gris medio",
+"pintura": "RAL 9005",
+"horario": "24 h",
+"hojas": [
+{
+"f": "planos/enomaq27-mureco-01.jpg",
+"oficio": "portada",
+"titulo": "Portada",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-mureco-02.jpg",
+"oficio": "montaje",
+"titulo": "Muros, moquetas y almacén",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-mureco-03.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · frontal y trasera",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-mureco-04.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · sección y extremo",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-mureco-05.jpg",
+"oficio": "electricidad",
+"titulo": "Electricidad",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-mureco-06.jpg",
+"oficio": "rotulacion",
+"titulo": "Rotulación",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+}
+],
+"visor": {},
+"rot": [
+{
+"pieza": "Franja de logotipos",
+"w": 1000.0,
+"h": 160.0,
+"material": "Lona frontlit",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-mureco-arte-01.jpg"
+},
+{
+"pieza": "Letras mureco",
+"w": 423.0,
+"h": 62.0,
+"material": "PVC recortado",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-mureco-arte-02.jpg"
+}
+],
+"est": [
+{
+"concepto": "Pared trasera de 10 m a 4,80 m",
+"uds": 1.0
+},
+{
+"concepto": "Pared frontal de 10 m a 3,60 m con 2 puertas",
+"uds": 1.0
+},
+{
+"concepto": "Almacén 10 × 1 m",
+"uds": 1.0
+},
+{
+"concepto": "Moqueta en 4 colores (azul ducados, negro, burdeos y gris medio)",
+"uds": 90.0
+},
+{
+"concepto": "Rastrel aglomerado · 12 × 280",
+"uds": 20.0
+},
+{
+"concepto": "Plancha 100 × 280 (trasera, tramo bajo)",
+"uds": 10.0
+},
+{
+"concepto": "Plancha 100 × 200 (trasera, tramo alto)",
+"uds": 10.0
+},
+{
+"concepto": "Plancha 100 × 366 (frontal 8 y cierres 2, con rastreles, sin H)",
+"uds": 10.0
+},
+{
+"concepto": "H de 480 (trasera)",
+"uds": 11.0
+},
+{
+"concepto": "Tapa 17 × 480 · RAL 9005",
+"uds": 2.0
+},
+{
+"concepto": "Puerta 72 × 200 · panel de 100 × 366 · 1 izquierda exterior y 1 derecha exterior",
+"uds": 2.0
+}
+],
+"ele": [
+{
+"concepto": "Cuadro 2,2 kW",
+"uds": 1.0
+},
+{
+"concepto": "Enchufe 230 V",
+"uds": 3.0
+},
+{
+"concepto": "TV 65\" con soporte",
+"uds": 1.0
+},
+{
+"concepto": "Suministro eléctrico 2.200 W II · 24 h",
+"uds": 1.0
+},
+{
+"concepto": "Foco LED 30 W",
+"uds": 7.0
+}
+],
+"acab": [],
+"avisos": []
+},
+{
+"id": "enomaq27-orisha",
+"feria": "enomaq27",
+"marca": "ORISHA",
+"pab": "P5",
+"ubic": "A-B 7-8",
+"modelo": "diseño",
+"ancho": 9.0,
+"fondo": 3.0,
+"altura": 2.44,
+"muros": null,
+"cuadro": "NO",
+"moqueta": "gris medio + morado",
+"pintura": null,
+"horario": null,
+"hojas": [
+{
+"f": "planos/enomaq27-orisha-01.jpg",
+"oficio": "portada",
+"titulo": "Portada",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-orisha-02.jpg",
+"oficio": "montaje",
+"titulo": "Almacén y moquetas",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-orisha-03.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · frente (pasillo sur)",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-orisha-04.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · cara norte (pasillo norte)",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-orisha-05.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · testeros (calles a y b)",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-orisha-06.jpg",
+"oficio": "electricidad",
+"titulo": "Electricidad",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-orisha-07.jpg",
+"oficio": "electricidad",
+"titulo": "Electricidad · alzado de la tv",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-orisha-08.jpg",
+"oficio": "montaje",
+"titulo": "Rigging",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-orisha-09.jpg",
+"oficio": "montaje",
+"titulo": "Rigging · alzados",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-orisha-10.jpg",
+"oficio": "rotulacion",
+"titulo": "Rotulación",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+}
+],
+"visor": {},
+"rot": [
+{
+"pieza": "Almacen 1 testero calle a",
+"w": 102.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-orisha-arte-01.jpg"
+},
+{
+"pieza": "Almacen 2 cara norte",
+"w": 500.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-orisha-arte-02.jpg"
+},
+{
+"pieza": "Almacen 3 testero calle b",
+"w": 102.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-orisha-arte-03.jpg"
+},
+{
+"pieza": "Almacen 4 frente",
+"w": 500.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-orisha-arte-04.jpg"
+},
+{
+"pieza": "Mostrador",
+"w": 200.0,
+"h": 100.0,
+"material": "Vinilo micropunto",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-orisha-arte-05.jpg"
+},
+{
+"pieza": "Aereo 6 banner del truss",
+"w": 500.0,
+"h": 100.0,
+"material": "Textil opacado",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-orisha-arte-06.jpg"
+}
+],
+"est": [
+{
+"concepto": "Almacén 5 × 1 m",
+"uds": 1.0
+},
+{
+"concepto": "Pared modular ECO 2,44 m",
+"uds": 12.0
+},
+{
+"concepto": "Moqueta en 2 colores (gris medio y morado)",
+"uds": 27.0
+},
+{
+"concepto": "Moqueta en 2 colores (gris medio y morado)",
+"uds": 27.0
+},
+{
+"concepto": "Panel de almacén 100 cm",
+"uds": 11.0
+},
+{
+"concepto": "Rastrel aglomerado · 12 × 280",
+"uds": 12.0
+},
+{
+"concepto": "Puerta de almacén 72 × 200 con cerradura · derecha interior",
+"uds": 1.0
+},
+{
+"concepto": "Peana 260 × 30 × 35 cm · pintura blanca",
+"uds": 1.0
+}
+],
+"ele": [
+{
+"concepto": "Cuadro 3,3 kW",
+"uds": 1.0
+},
+{
+"concepto": "Enchufe 230 V",
+"uds": 1.0
+},
+{
+"concepto": "TV 75\" con soporte",
+"uds": 1.0
+},
+{
+"concepto": "Suministro eléctrico 3.300 W II · horario de certamen",
+"uds": 1.0
+},
+{
+"concepto": "Foco LED 30 W (4 por cara larga)",
+"uds": 8.0
+}
+],
+"acab": [
+{
+"concepto": "Peana 260 × 30 × 35 cm · pintura blanca",
+"uds": 1.0
+}
+],
+"avisos": []
+},
+{
+"id": "enomaq27-safi",
+"feria": "enomaq27",
+"marca": "SAFI",
+"pab": "P5",
+"ubic": "C-D/17-22",
+"modelo": "diseño",
+"ancho": 9.0,
+"fondo": 9.0,
+"altura": 2.8,
+"muros": null,
+"cuadro": "NO",
+"moqueta": null,
+"pintura": null,
+"horario": null,
+"hojas": [
+{
+"f": "planos/enomaq27-safi-01.jpg",
+"oficio": "portada",
+"titulo": "Portada",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-safi-02.jpg",
+"oficio": "montaje",
+"titulo": "Estructura y moqueta",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-safi-03.jpg",
+"oficio": "montaje",
+"titulo": "Almacén · planta",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-safi-04.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · pasillo norte",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-safi-05.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · calle c",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-safi-06.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · pasillo sur",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-safi-07.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · calle d",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-safi-08.jpg",
+"oficio": "montaje",
+"titulo": "Almacén · caras al stand",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-safi-09.jpg",
+"oficio": "montaje",
+"titulo": "Estructura en l y listones",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-safi-10.jpg",
+"oficio": "electricidad",
+"titulo": "Electricidad",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-safi-11.jpg",
+"oficio": "electricidad",
+"titulo": "Electricidad · alzado de la tv",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-safi-12.jpg",
+"oficio": "rotulacion",
+"titulo": "Rotulación",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+}
+],
+"visor": {},
+"rot": [],
+"est": [
+{
+"concepto": "Estructura de madera perimetral en L · 2,50 × 1,50 × 1 h",
+"uds": 1.0
+},
+{
+"concepto": "Moqueta gris medio",
+"uds": 81.0
+},
+{
+"concepto": "Almacén 3 × 3 m a 2,80 · chaflán al interior · interior pintado en blanco · puerta con cerradura",
+"uds": 1.0
+},
+{
+"concepto": "H (columna)",
+"uds": 7.0
+},
+{
+"concepto": "Panel de almacén 100 cm (2 del chaflán y el corto de la calle D)",
+"uds": 3.0
+},
+{
+"concepto": "Panel de almacén 83 cm (chaflán)",
+"uds": 1.0
+},
+{
+"concepto": "Puerta de almacén 72 × 200 con cerradura · panel de 100 (14 + 72 + 14) · izquierda interior",
+"uds": 1.0
+},
+{
+"concepto": "Rastrel aglomerado · 12 × 280",
+"uds": 10.0
+},
+{
+"concepto": "Plancha 100 cm (muros del almacén: 6 por fuera y 3 por dentro)",
+"uds": 9.0
+},
+{
+"concepto": "Plancha 83 cm (muros del almacén, por dentro, al rincón)",
+"uds": 2.0
+},
+{
+"concepto": "Listón de contrachapado de chopo de 15 mm, 6,5 de alto (almacén 37, estructura en L 24)",
+"uds": 61.0
+}
+],
+"ele": [
+{
+"concepto": "Cuadro 3,3 kW",
+"uds": 1.0
+},
+{
+"concepto": "Enchufe 230 V",
+"uds": 1.0
+},
+{
+"concepto": "TV 65\" anclada a la pared",
+"uds": 1.0
+},
+{
+"concepto": "Suministro eléctrico 3.300 W II · 24 h",
+"uds": 1.0
+},
+{
+"concepto": "Foco LED 30 W",
+"uds": 4.0
+}
+],
+"acab": [
+{
+"concepto": "Almacén 3 × 3 m a 2,80 · chaflán al interior · interior pintado en blanco · puerta con cerradura",
+"uds": 1.0
+},
+{
+"concepto": "Pintura blanca · todo el almacén: por fuera 28,9 m² y por dentro 27,5 m²",
+"uds": 56.4
+}
+],
+"avisos": []
+},
+{
+"id": "enomaq27-saher",
+"feria": "enomaq27",
+"marca": "SAHER",
+"pab": "P6",
+"ubic": "C-D/15-26",
+"modelo": "madera",
+"ancho": 8.0,
+"fondo": 14.0,
+"altura": 2.8,
+"muros": "S(4 m)+E(4 m)",
+"cuadro": "SE",
+"moqueta": "gris antracita",
+"pintura": null,
+"horario": "certamen",
+"hojas": [
+{
+"f": "planos/enomaq27-saher-01.jpg",
+"oficio": "portada",
+"titulo": "Portada",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-saher-02.jpg",
+"oficio": "montaje",
+"titulo": "Situación en la isla y moqueta",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-saher-03.jpg",
+"oficio": "montaje",
+"titulo": "Muros y almacén",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-saher-04.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · desde el stand",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-saher-05.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · traseras",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-saher-06.jpg",
+"oficio": "electricidad",
+"titulo": "Electricidad",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-saher-07.jpg",
+"oficio": "rotulacion",
+"titulo": "Rotulación",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+}
+],
+"visor": {},
+"rot": [
+{
+"pieza": "Almacen 3 cara de la puerta",
+"w": 200.0,
+"h": 280.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-saher-arte-01.jpg"
+},
+{
+"pieza": "Almacen 2 frente",
+"w": 201.0,
+"h": 280.0,
+"material": "Lona frontlit",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-saher-arte-02.jpg"
+},
+{
+"pieza": "Lateral 1 este interior",
+"w": 200.0,
+"h": 280.0,
+"material": "Lona frontlit",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-saher-arte-03.jpg"
+},
+{
+"pieza": "Lateral 4 sur interior",
+"w": 200.0,
+"h": 280.0,
+"material": "Lona frontlit",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-saher-arte-04.jpg"
+},
+{
+"pieza": "Frontal 5 sur",
+"w": 418.0,
+"h": 280.0,
+"material": "Lona frontlit",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-saher-arte-05.jpg"
+},
+{
+"pieza": "Frontal 6 este",
+"w": 417.0,
+"h": 280.0,
+"material": "Lona frontlit",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-saher-arte-06.jpg"
+}
+],
+"est": [
+{
+"concepto": "Almacén 2 × 2 m",
+"uds": 1.0
+},
+{
+"concepto": "Moqueta gris antracita",
+"uds": 112.0
+},
+{
+"concepto": "H (columna)",
+"uds": 10.0
+},
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 3.0
+},
+{
+"concepto": "Panel de almacén 100 cm",
+"uds": 3.0
+},
+{
+"concepto": "Rastrel aglomerado · 12 × 280",
+"uds": 9.0
+},
+{
+"concepto": "Plancha 100 cm (traseras de doble plancha, 8 por cara)",
+"uds": 16.0
+},
+{
+"concepto": "Puerta de almacén 72 × 200 · izquierda exterior",
+"uds": 1.0
+}
+],
+"ele": [
+{
+"concepto": "Cuadro 6,6 kW",
+"uds": 1.0
+},
+{
+"concepto": "Enchufe 230 V",
+"uds": 1.0
+},
+{
+"concepto": "Suministro eléctrico 6.600 W II · horario de certamen",
+"uds": 1.0
+},
+{
+"concepto": "Foco LED 30 W",
+"uds": 4.0
+}
+],
+"acab": [
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 3.0
+}
+],
+"avisos": []
+},
+{
+"id": "enomaq27-sefiltra",
+"feria": "enomaq27",
+"marca": "SEFILTRA",
+"pab": "P4",
+"ubic": "B-C/21-26",
+"modelo": "diseño",
+"ancho": 13.0,
+"fondo": 10.0,
+"altura": 2.8,
+"muros": "N",
+"cuadro": "N",
+"moqueta": null,
+"pintura": null,
+"horario": null,
+"hojas": [
+{
+"f": "planos/enomaq27-sefiltra-01.jpg",
+"oficio": "portada",
+"titulo": "Portada",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-sefiltra-02.jpg",
+"oficio": "montaje",
+"titulo": "Muros, moqueta y torre",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-sefiltra-03.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · fondo y torre",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-sefiltra-04.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · costado",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-sefiltra-05.jpg",
+"oficio": "montaje",
+"titulo": "Torre · sección y trasera",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-sefiltra-06.jpg",
+"oficio": "montaje",
+"titulo": "Torre · trasera en perspectiva",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-sefiltra-07.jpg",
+"oficio": "montaje",
+"titulo": "Ensamblaje · corona · estructura",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-sefiltra-08.jpg",
+"oficio": "montaje",
+"titulo": "Ensamblaje · corona · sección y costillas",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-sefiltra-09.jpg",
+"oficio": "montaje",
+"titulo": "Ensamblaje · corona · piezas",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-sefiltra-10.jpg",
+"oficio": "montaje",
+"titulo": "Ensamblaje · corona · conjuntos",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-sefiltra-11.jpg",
+"oficio": "montaje",
+"titulo": "Ensamblaje · corona · montaje",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-sefiltra-12.jpg",
+"oficio": "electricidad",
+"titulo": "Electricidad",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-sefiltra-13.jpg",
+"oficio": "rotulacion",
+"titulo": "Rotulación",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+}
+],
+"visor": {},
+"rot": [],
+"est": [
+{
+"concepto": "Pared trasera de 13 m a 2,80 m",
+"uds": 1.0
+},
+{
+"concepto": "Torre-almacén 3 × 2 m con corona a 5 m · puerta con cerradura",
+"uds": 1.0
+},
+{
+"concepto": "Moqueta azul ducados",
+"uds": 130.0
+},
+{
+"concepto": "Pódium 50 × 50 × 100 cm",
+"uds": 1.0
+},
+{
+"concepto": "Pódium 50 × 50 × 70 cm",
+"uds": 1.0
+},
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 2.0
+},
+{
+"concepto": "H (columna)",
+"uds": 14.0
+},
+{
+"concepto": "Plancha 100 × 280 (fondo)",
+"uds": 13.0
+},
+{
+"concepto": "Plancha 100 × 366 (torre, primer nivel; la séptima es la de la puerta)",
+"uds": 6.0
+},
+{
+"concepto": "Plancha 100 × 134 (torre, segundo nivel, hasta 5 m)",
+"uds": 7.0
+},
+{
+"concepto": "Plancha 100 × 244 (traseras de la torre, ancladas al fondo de 280)",
+"uds": 3.0
+},
+{
+"concepto": "Puerta de almacén 72 × 200 con cerradura · panel de 100 × 366 · derecha interior",
+"uds": 1.0
+},
+{
+"concepto": "Rastrel aglomerado · 12 × 280",
+"uds": 31.0
+},
+{
+"concepto": "Corona 360 × 230 × 122: L y costillas en T de chopo de 15, caras enteras de MDF de 5 (despiece en el plano)",
+"uds": 1.0
+}
+],
+"ele": [
+{
+"concepto": "Cuadro 3,3 kW",
+"uds": 1.0
+},
+{
+"concepto": "Enchufe 230 V",
+"uds": 3.0
+},
+{
+"concepto": "Foco LED empotrado",
+"uds": 10.0
+},
+{
+"concepto": "Suministro eléctrico 3.300 W II · horario de certamen",
+"uds": 1.0
+},
+{
+"concepto": "Foco LED 30 W (fondo, 3 + 3)",
+"uds": 6.0
+}
+],
+"acab": [
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 2.0
+},
+{
+"concepto": "Pintura blanca · puerta, planchas traseras y tapas de las alas de la corona",
+"uds": 8.8
+},
+{
+"concepto": "Pintura azul RAL 5005 · sofito de la corona",
+"uds": 2.2
+}
+],
+"avisos": []
+},
+{
+"id": "enomaq27-sraml",
+"feria": "enomaq27",
+"marca": "SRAML",
+"pab": "P4",
+"ubic": "A-B/45-48",
+"modelo": "diseño",
+"ancho": 13.0,
+"fondo": 6.0,
+"altura": 5.0,
+"muros": null,
+"cuadro": "SO",
+"moqueta": "rojo",
+"pintura": null,
+"horario": "certamen",
+"hojas": [
+{
+"f": "planos/enomaq27-sraml-01.jpg",
+"oficio": "portada",
+"titulo": "Portada",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-sraml-02.jpg",
+"oficio": "montaje",
+"titulo": "Torre y moqueta",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-sraml-03.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · frente de la torre",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-sraml-04.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · lados oeste y sur",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-sraml-05.jpg",
+"oficio": "electricidad",
+"titulo": "Electricidad",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-sraml-06.jpg",
+"oficio": "electricidad",
+"titulo": "Electricidad · alzado de la tv",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-sraml-07.jpg",
+"oficio": "montaje",
+"titulo": "Rigging",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-sraml-08.jpg",
+"oficio": "montaje",
+"titulo": "Rigging · alzados",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-sraml-09.jpg",
+"oficio": "rotulacion",
+"titulo": "Rotulación",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+}
+],
+"visor": {},
+"rot": [],
+"est": [
+{
+"concepto": "Torre-almacén triangular 3 × 3,3 m a 5 m · puerta con cerradura",
+"uds": 1.0
+},
+{
+"concepto": "Moqueta rojo",
+"uds": 78.0
+},
+{
+"concepto": "Puerta de almacén 72 × 200 · derecha exterior",
+"uds": 1.0
+},
+{
+"concepto": "Panel de almacén 100 × 366 (nivel bajo)",
+"uds": 8.0
+},
+{
+"concepto": "Panel de almacén 100 × 134 (recorte alto, hasta 5 m)",
+"uds": 9.0
+},
+{
+"concepto": "Panel de almacén cortado a medida (frente: 54 y 70, en 366 + 134)",
+"uds": 2.0
+},
+{
+"concepto": "Rastrel aglomerado · 12 × 280",
+"uds": 26.0
+}
+],
+"ele": [
+{
+"concepto": "Cuadro 10 kW",
+"uds": 1.0
+},
+{
+"concepto": "Cuadro 2,2 kW",
+"uds": 1.0
+},
+{
+"concepto": "Enchufe 230 V",
+"uds": 3.0
+},
+{
+"concepto": "Enchufe 400 V trifásico",
+"uds": 2.0
+},
+{
+"concepto": "TV 65\" con soporte",
+"uds": 1.0
+},
+{
+"concepto": "Suministro eléctrico 2.200 W II + 10.000 W III · horario de certamen",
+"uds": 1.0
+},
+{
+"concepto": "Foco LED 30 W",
+"uds": 9.0
+}
+],
+"acab": [
+{
+"concepto": "Pintura blanca · frente de la torre (de 280 a 500 si al final va microcanal)",
+"uds": 21.2
+}
+],
+"avisos": []
+},
+{
+"id": "enomaq27-tecnilab",
+"feria": "enomaq27",
+"marca": "TECNILAB",
+"pab": "P5",
+"ubic": "C/12-14",
+"modelo": "madera",
+"ancho": 7.0,
+"fondo": 4.0,
+"altura": 2.8,
+"muros": "E",
+"cuadro": "SE",
+"moqueta": "gris antracita",
+"pintura": "blanco",
+"horario": "24 h",
+"hojas": [
+{
+"f": "planos/enomaq27-tecnilab-01.jpg",
+"oficio": "portada",
+"titulo": "Portada",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-tecnilab-02.jpg",
+"oficio": "montaje",
+"titulo": "Muros, moqueta y almacén",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-tecnilab-03.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · fondo",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-tecnilab-04.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · costados",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-tecnilab-05.jpg",
+"oficio": "electricidad",
+"titulo": "Electricidad",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-tecnilab-06.jpg",
+"oficio": "electricidad",
+"titulo": "Electricidad · alzado de la tv",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-tecnilab-07.jpg",
+"oficio": "rotulacion",
+"titulo": "Rotulación",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+}
+],
+"visor": {},
+"rot": [],
+"est": [
+{
+"concepto": "Almacén 2 × 2 m",
+"uds": 1.0
+},
+{
+"concepto": "Moqueta gris antracita",
+"uds": 28.0
+},
+{
+"concepto": "Rastrel aglomerado · 12 × 280",
+"uds": 10.0
+},
+{
+"concepto": "Plancha 100 cm",
+"uds": 7.0
+},
+{
+"concepto": "Panel de almacén 100 cm",
+"uds": 5.0
+},
+{
+"concepto": "H (columna)",
+"uds": 8.0
+},
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 2.0
+},
+{
+"concepto": "Listón 1,5 × 4 a paso 12 (29 de 250, 29 de 30, 6 de 200 y 6 de 80)",
+"uds": 70.0
+},
+{
+"concepto": "Puerta de almacén 72 × 200 · izquierda exterior",
+"uds": 1.0
+}
+],
+"ele": [
+{
+"concepto": "Cuadro 3,3 kW",
+"uds": 1.0
+},
+{
+"concepto": "Enchufe 230 V",
+"uds": 3.0
+},
+{
+"concepto": "Suministro eléctrico 3.300 W II · 24 h",
+"uds": 1.0
+},
+{
+"concepto": "Foco LED 30 W",
+"uds": 6.0
+}
+],
+"acab": [
+{
+"concepto": "Pintura blanco",
+"uds": 19.6
+},
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 2.0
+}
+],
+"avisos": []
+},
+{
+"id": "enomaq27-ubscode",
+"feria": "enomaq27",
+"marca": "UBSCODE",
+"pab": "P8",
+"ubic": "K-L/7-8",
+"modelo": "eco",
+"ancho": 7.0,
+"fondo": 4.0,
+"altura": 2.44,
+"muros": "N",
+"cuadro": null,
+"moqueta": null,
+"pintura": null,
+"horario": null,
+"hojas": [
+{
+"f": "planos/enomaq27-ubscode-01.jpg",
+"oficio": "portada",
+"titulo": "Portada",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-ubscode-02.jpg",
+"oficio": "montaje",
+"titulo": "Muros, moqueta y almacén",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-ubscode-03.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · fondo",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-ubscode-04.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · costados",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-ubscode-05.jpg",
+"oficio": "montaje",
+"titulo": "Alzados · trasera",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-ubscode-06.jpg",
+"oficio": "electricidad",
+"titulo": "Electricidad",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+},
+{
+"f": "planos/enomaq27-ubscode-07.jpg",
+"oficio": "rotulacion",
+"titulo": "Rotulación",
+"w": 1754,
+"h": 1241,
+"fecha": "2026-12-29"
+}
+],
+"visor": {},
+"rot": [
+{
+"pieza": "Almacen 2 cara izquierda",
+"w": 100.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-ubscode-arte-01.jpg"
+},
+{
+"pieza": "Almacen 3 cara al stand",
+"w": 202.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-ubscode-arte-02.jpg"
+},
+{
+"pieza": "Almacen 4 cara de la puerta",
+"w": 100.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-ubscode-arte-03.jpg"
+},
+{
+"pieza": "Frontal",
+"w": 300.0,
+"h": 47.0,
+"material": "PVC 3mm RECORTADO",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-ubscode-arte-04.jpg"
+},
+{
+"pieza": "Mostrador",
+"w": 120.0,
+"h": 100.0,
+"material": "Vinilo micropunto",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-ubscode-arte-05.jpg"
+},
+{
+"pieza": "Frontal 1 izquierda",
+"w": 249.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-ubscode-arte-06.jpg"
+},
+{
+"pieza": "Frontal 5 derecha",
+"w": 249.0,
+"h": 244.0,
+"material": "Carton microcanal",
+"estado": "ok imprenta",
+"img": "planos/enomaq27-ubscode-arte-07.jpg"
+}
+],
+"est": [
+{
+"concepto": "Almacén 2 × 1 m",
+"uds": 1.0
+},
+{
+"concepto": "Moqueta gris antracita",
+"uds": 28.0
+},
+{
+"concepto": "Rastrel aglomerado · 12 × 280",
+"uds": 8.0
+},
+{
+"concepto": "Plancha 100 cm (muro de doble plancha, 7 por cara)",
+"uds": 14.0
+},
+{
+"concepto": "H (columna)",
+"uds": 8.0
+},
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 2.0
+},
+{
+"concepto": "Panel de almacén 100 cm",
+"uds": 3.0
+},
+{
+"concepto": "Puerta de almacén 72 × 200 · derecha exterior",
+"uds": 1.0
+}
+],
+"ele": [
+{
+"concepto": "Cuadro 2,2 kW",
+"uds": 1.0
+},
+{
+"concepto": "Cuadro 6,6 kW",
+"uds": 1.0
+},
+{
+"concepto": "Enchufe 230 V",
+"uds": 3.0
+},
+{
+"concepto": "Suministro eléctrico 2.200 W II · 24 h",
+"uds": 1.0
+},
+{
+"concepto": "Suministro eléctrico 6.600 W II · horario de certamen",
+"uds": 1.0
+},
+{
+"concepto": "Foco LED 30 W",
+"uds": 5.0
+}
+],
+"acab": [
+{
+"concepto": "Tapa 17 cm · pintura blanca",
+"uds": 2.0
+},
+{
+"concepto": "Pintura blanca · trasera de la pared",
+"uds": 17.1
+}
+],
+"avisos": []
 },
 {
 "id": "smagua27-porteca",
@@ -3340,9 +7490,176 @@
 }
 ],
 "control": {
-"version": 3,
-"fecha": "2026-12-29 19:32",
+"version": 4,
+"fecha": "2026-12-29 19:52",
 "versiones": [
+{
+"n": 4,
+"fecha": "2026-12-29 19:52",
+"cambios": [
+{
+"feria": "enomaq27",
+"marca": "ACTYLAB",
+"id": "enomaq27-actylab",
+"oficio": "montaje",
+"texto": "Entra en la app con planos"
+},
+{
+"feria": "enomaq27",
+"marca": "AIS VISION",
+"id": "enomaq27-ais-vision",
+"oficio": "montaje",
+"texto": "Entra en la app con planos"
+},
+{
+"feria": "enomaq27",
+"marca": "ATEC",
+"id": "enomaq27-atec",
+"oficio": "montaje",
+"texto": "Entra en la app con planos"
+},
+{
+"feria": "enomaq27",
+"marca": "BERCALSA",
+"id": "enomaq27-bercalsa",
+"oficio": "montaje",
+"texto": "Entra en la app con planos"
+},
+{
+"feria": "enomaq27",
+"marca": "BEVZERO",
+"id": "enomaq27-bevzero",
+"oficio": "montaje",
+"texto": "Entra en la app con planos"
+},
+{
+"feria": "enomaq27",
+"marca": "BIEK KAPA",
+"id": "enomaq27-biek-kapa",
+"oficio": "montaje",
+"texto": "Entra en la app con planos"
+},
+{
+"feria": "enomaq27",
+"marca": "CLC",
+"id": "enomaq27-clc",
+"oficio": "montaje",
+"texto": "Entra en la app con planos"
+},
+{
+"feria": "enomaq27",
+"marca": "DOBOT",
+"id": "enomaq27-dobot",
+"oficio": "montaje",
+"texto": "Entra en la app con planos"
+},
+{
+"feria": "enomaq27",
+"marca": "ENOVENETA",
+"id": "enomaq27-enoveneta",
+"oficio": "montaje",
+"texto": "Entra en la app con planos"
+},
+{
+"feria": "enomaq27",
+"marca": "FOSS IBERIA (ACEITUNA)",
+"id": "enomaq27-foss-iberia-aceituna",
+"oficio": "montaje",
+"texto": "Entra en la app con planos"
+},
+{
+"feria": "enomaq27",
+"marca": "IHRESS",
+"id": "enomaq27-ihress",
+"oficio": "montaje",
+"texto": "Entra en la app con planos"
+},
+{
+"feria": "enomaq27",
+"marca": "INTRAFLUID",
+"id": "enomaq27-intrafluid",
+"oficio": "montaje",
+"texto": "Entra en la app con planos"
+},
+{
+"feria": "enomaq27",
+"marca": "KETE GROUP",
+"id": "enomaq27-kete-group",
+"oficio": "montaje",
+"texto": "Entra en la app con planos"
+},
+{
+"feria": "enomaq27",
+"marca": "MARKAS",
+"id": "enomaq27-markas",
+"oficio": "montaje",
+"texto": "Entra en la app con planos"
+},
+{
+"feria": "enomaq27",
+"marca": "MECYPLASTEC",
+"id": "enomaq27-mecyplastec",
+"oficio": "montaje",
+"texto": "Entra en la app con planos"
+},
+{
+"feria": "enomaq27",
+"marca": "MURECO",
+"id": "enomaq27-mureco",
+"oficio": "montaje",
+"texto": "Entra en la app con planos"
+},
+{
+"feria": "enomaq27",
+"marca": "ORISHA",
+"id": "enomaq27-orisha",
+"oficio": "montaje",
+"texto": "Entra en la app con planos"
+},
+{
+"feria": "enomaq27",
+"marca": "SAFI",
+"id": "enomaq27-safi",
+"oficio": "montaje",
+"texto": "Entra en la app con planos"
+},
+{
+"feria": "enomaq27",
+"marca": "SAHER",
+"id": "enomaq27-saher",
+"oficio": "montaje",
+"texto": "Entra en la app con planos"
+},
+{
+"feria": "enomaq27",
+"marca": "SEFILTRA",
+"id": "enomaq27-sefiltra",
+"oficio": "montaje",
+"texto": "Entra en la app con planos"
+},
+{
+"feria": "enomaq27",
+"marca": "SRAML",
+"id": "enomaq27-sraml",
+"oficio": "montaje",
+"texto": "Entra en la app con planos"
+},
+{
+"feria": "enomaq27",
+"marca": "TECNILAB",
+"id": "enomaq27-tecnilab",
+"oficio": "montaje",
+"texto": "Entra en la app con planos"
+},
+{
+"feria": "enomaq27",
+"marca": "UBSCODE",
+"id": "enomaq27-ubscode",
+"oficio": "montaje",
+"texto": "Entra en la app con planos"
+}
+]
+},
 {
 "n": 3,
 "fecha": "2026-12-29 19:32",

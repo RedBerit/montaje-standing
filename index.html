@@ -236,7 +236,7 @@ function portada() {
     <span class="n"><span class="pill">${n} ${n === 1 ? 'stand' : 'stands'}</span><span class="pill">${D.ferias.map(f => esc(f.nombre)).join(' · ')}</span></span></a>`; }).join('')}</div>
   <h2>Ferias</h2><div class="lista">${D.ferias.map(f => `<a class="stand" href="#${f.id}"><b>${esc(f.nombre)} ${f.anyo}</b><span class="u">${fecha(f.inicio, f.fin)} · ${stands(f.id).length} stands · ${pabs(f.id).map(p => esc(p)).join(' · ')}</span></a>`).join('')}</div>
   ${window.MONTAJE_OFFLINE ? '<h2>Sin cobertura</h2><p><button class="btn sec" id="guardar">Guardar todo en el móvil</button></p><p class="nota" id="guardar-n">Planos y visores quedan en el teléfono para el pabellón.</p>' : ''}
-  <p class="nota" style="margin-top:22px">Previo: siete stands de prueba. El mobiliario lista todos los stands con el plano firmado.</p>`;
+  <p class="nota" style="margin-top:22px">ENOMAQ: todos los stands con el plano del montador confirmado. SMAGUA y CITY 360: stands de prueba. El mobiliario lista todos los stands con el plano firmado.</p>`;
   conBuscador(null);
 }
 
